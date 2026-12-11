@@ -1,0 +1,497 @@
+{
+    "chapter_id": "paf0",
+    "characters": [
+        {
+            "id": "alban wellis",
+            "names": [
+                "Lieutenant Alban Wellis",
+                "Wellis"
+            ]
+        },
+        {
+            "id": "chetter hummin",
+            "names": [
+                "Hummin"
+            ]
+        },
+        {
+            "id": "cléon",
+            "names": [
+                "CLÉON",
+                "Cléon"
+            ]
+        },
+        {
+            "id": "eto demerzel",
+            "names": [
+                "Demerzel",
+                "Eto Demerzel"
+            ]
+        },
+        {
+            "id": "hari seldon",
+            "names": [
+                "Hari Seldon",
+                "Seldon"
+            ]
+        }
+    ],
+    "occurrences": [
+        {
+            "character_id": "cléon",
+            "alias": "CLÉON",
+            "start_token": 1,
+            "end_token": 1
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari Seldon",
+            "start_token": 22,
+            "end_token": 23
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 32,
+            "end_token": 32
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 46,
+            "end_token": 46
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 48,
+            "end_token": 48
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 59,
+            "end_token": 59
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Eto Demerzel",
+            "start_token": 99,
+            "end_token": 100
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 122,
+            "end_token": 122
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 132,
+            "end_token": 132
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 134,
+            "end_token": 134
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari Seldon",
+            "start_token": 143,
+            "end_token": 144
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 145,
+            "end_token": 145
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari Seldon",
+            "start_token": 255,
+            "end_token": 256
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 291,
+            "end_token": 291
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 340,
+            "end_token": 340
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 484,
+            "end_token": 484
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 522,
+            "end_token": 522
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 556,
+            "end_token": 556
+        },
+        {
+            "character_id": "alban wellis",
+            "alias": "Lieutenant Alban Wellis",
+            "start_token": 572,
+            "end_token": 574
+        },
+        {
+            "character_id": "alban wellis",
+            "alias": "Wellis",
+            "start_token": 592,
+            "end_token": 592
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 605,
+            "end_token": 605
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 708,
+            "end_token": 708
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 785,
+            "end_token": 785
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 811,
+            "end_token": 811
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari Seldon",
+            "start_token": 868,
+            "end_token": 869
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 948,
+            "end_token": 948
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 952,
+            "end_token": 952
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1097,
+            "end_token": 1097
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari Seldon",
+            "start_token": 1132,
+            "end_token": 1133
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1139,
+            "end_token": 1139
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1203,
+            "end_token": 1203
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 1212,
+            "end_token": 1212
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 1255,
+            "end_token": 1255
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1287,
+            "end_token": 1287
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1307,
+            "end_token": 1307
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1798,
+            "end_token": 1798
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1804,
+            "end_token": 1804
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 1829,
+            "end_token": 1829
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 1902,
+            "end_token": 1902
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 1926,
+            "end_token": 1926
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 2060,
+            "end_token": 2060
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2072,
+            "end_token": 2072
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2203,
+            "end_token": 2203
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 2304,
+            "end_token": 2304
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2313,
+            "end_token": 2313
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 2357,
+            "end_token": 2357
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2450,
+            "end_token": 2450
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 2537,
+            "end_token": 2537
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2563,
+            "end_token": 2563
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 2573,
+            "end_token": 2573
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 2780,
+            "end_token": 2780
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 2912,
+            "end_token": 2912
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 2919,
+            "end_token": 2919
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3035,
+            "end_token": 3035
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 3068,
+            "end_token": 3068
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 3082,
+            "end_token": 3082
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 3171,
+            "end_token": 3171
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 3184,
+            "end_token": 3184
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 3312,
+            "end_token": 3312
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3313,
+            "end_token": 3313
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3624,
+            "end_token": 3624
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3695,
+            "end_token": 3695
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3726,
+            "end_token": 3726
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3767,
+            "end_token": 3767
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3841,
+            "end_token": 3841
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3865,
+            "end_token": 3865
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Hummin",
+            "start_token": 3867,
+            "end_token": 3867
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3893,
+            "end_token": 3893
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3948,
+            "end_token": 3948
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3985,
+            "end_token": 3985
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 4105,
+            "end_token": 4105
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 4140,
+            "end_token": 4140
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 4172,
+            "end_token": 4172
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Hummin",
+            "start_token": 4174,
+            "end_token": 4174
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Eto Demerzel",
+            "start_token": 4180,
+            "end_token": 4181
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Eto Demerzel",
+            "start_token": 4195,
+            "end_token": 4196
+        }
+    ]
+}

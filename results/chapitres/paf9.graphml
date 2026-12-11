@@ -1,0 +1,39 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="names" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="dors venabili">
+      <data key="d0">Dors;Dors Venabili</data>
+    </node>
+    <node id="goutte-de-pluie">
+      <data key="d0">Goutte-de-Pluie</data>
+    </node>
+    <node id="goutte-de-pluie quarante-cinq">
+      <data key="d0">Goutte-de-Pluie Quarante-cinq</data>
+    </node>
+    <node id="goutte-de-pluie quarante-trois">
+      <data key="d0">Goutte-de-Pluie Quarante-trois</data>
+    </node>
+    <node id="hari seldon">
+      <data key="d0">Hari;Hari Seldon;Seldon</data>
+    </node>
+    <edge source="dors venabili" target="goutte-de-pluie">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="dors venabili" target="goutte-de-pluie quarante-cinq">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="dors venabili" target="goutte-de-pluie quarante-trois">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="dors venabili" target="hari seldon">
+      <data key="d1">5</data>
+    </edge>
+    <edge source="goutte-de-pluie" target="hari seldon">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="goutte-de-pluie quarante-trois" target="hari seldon">
+      <data key="d1">5</data>
+    </edge>
+  </graph>
+</graphml>

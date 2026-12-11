@@ -1,0 +1,45 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="names" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="alem">
+      <data key="d0">Alem</data>
+    </node>
+    <node id="chetter hummin">
+      <data key="d0">Hummin</data>
+    </node>
+    <node id="cl&#233;on">
+      <data key="d0">Cl&#233;on</data>
+    </node>
+    <node id="eto demerzel">
+      <data key="d0">Demerzel</data>
+    </node>
+    <node id="hari seldon">
+      <data key="d0">Hari Seldon;Seldon</data>
+    </node>
+    <node id="marbie">
+      <data key="d0">Marbie</data>
+    </node>
+    <edge source="alem" target="chetter hummin">
+      <data key="d1">8</data>
+    </edge>
+    <edge source="alem" target="hari seldon">
+      <data key="d1">7</data>
+    </edge>
+    <edge source="alem" target="marbie">
+      <data key="d1">13</data>
+    </edge>
+    <edge source="chetter hummin" target="hari seldon">
+      <data key="d1">18</data>
+    </edge>
+    <edge source="chetter hummin" target="marbie">
+      <data key="d1">3</data>
+    </edge>
+    <edge source="eto demerzel" target="hari seldon">
+      <data key="d1">3</data>
+    </edge>
+    <edge source="hari seldon" target="marbie">
+      <data key="d1">3</data>
+    </edge>
+  </graph>
+</graphml>

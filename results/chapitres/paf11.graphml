@@ -1,0 +1,48 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="names" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="chetter hummin">
+      <data key="d0">Chetter;Hummin</data>
+    </node>
+    <node id="dors venabili">
+      <data key="d0">Dors;Dors Venabili;Venabili</data>
+    </node>
+    <node id="eto demerzel">
+      <data key="d0">Demerzel;Eto Demerzel</data>
+    </node>
+    <node id="hari seldon">
+      <data key="d0">Barbare Seldon;Hari;Hari Seldon;Seldon</data>
+    </node>
+    <node id="ma&#238;tre-du-soleil quatorze">
+      <data key="d0">Ma&#238;tre-du-Soleil;Ma&#238;tre-du-Soleil Quatorze</data>
+    </node>
+    <node id="myc&#233;lium soixante-douze">
+      <data key="d0">Myc&#233;lium Soixante-douze</data>
+    </node>
+    <edge source="chetter hummin" target="dors venabili">
+      <data key="d1">9</data>
+    </edge>
+    <edge source="chetter hummin" target="hari seldon">
+      <data key="d1">17</data>
+    </edge>
+    <edge source="chetter hummin" target="ma&#238;tre-du-soleil quatorze">
+      <data key="d1">4</data>
+    </edge>
+    <edge source="dors venabili" target="hari seldon">
+      <data key="d1">26</data>
+    </edge>
+    <edge source="dors venabili" target="ma&#238;tre-du-soleil quatorze">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="dors venabili" target="myc&#233;lium soixante-douze">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="hari seldon" target="ma&#238;tre-du-soleil quatorze">
+      <data key="d1">6</data>
+    </edge>
+    <edge source="hari seldon" target="myc&#233;lium soixante-douze">
+      <data key="d1">2</data>
+    </edge>
+  </graph>
+</graphml>

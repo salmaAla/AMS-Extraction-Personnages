@@ -1,0 +1,543 @@
+{
+    "chapter_id": "paf5",
+    "characters": [
+        {
+            "id": "benastra",
+            "names": [
+                "Benastra"
+            ]
+        },
+        {
+            "id": "dors venabili",
+            "names": [
+                "Dors",
+                "Dors Venabili",
+                "Venabili"
+            ]
+        },
+        {
+            "id": "hari seldon",
+            "names": [
+                "Hari",
+                "Hari Seldon",
+                "Seldon"
+            ]
+        },
+        {
+            "id": "jenarr leggen",
+            "names": [
+                "JENARR",
+                "Jenarr",
+                "Jenarr Leggen",
+                "LEGGEN",
+                "Leggen"
+            ]
+        }
+    ],
+    "occurrences": [
+        {
+            "character_id": "jenarr leggen",
+            "alias": "LEGGEN",
+            "start_token": 1,
+            "end_token": 1
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "JENARR",
+            "start_token": 2,
+            "end_token": 2
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 27,
+            "end_token": 27
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 40,
+            "end_token": 40
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 108,
+            "end_token": 108
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors Venabili",
+            "start_token": 126,
+            "end_token": 127
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Jenarr Leggen",
+            "start_token": 129,
+            "end_token": 130
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 159,
+            "end_token": 159
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 179,
+            "end_token": 179
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari Seldon",
+            "start_token": 182,
+            "end_token": 183
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 196,
+            "end_token": 196
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari Seldon",
+            "start_token": 248,
+            "end_token": 249
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 254,
+            "end_token": 254
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 289,
+            "end_token": 289
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 311,
+            "end_token": 311
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 327,
+            "end_token": 327
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 336,
+            "end_token": 336
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 350,
+            "end_token": 350
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 398,
+            "end_token": 398
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 425,
+            "end_token": 425
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 442,
+            "end_token": 442
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 510,
+            "end_token": 510
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 611,
+            "end_token": 611
+        },
+        {
+            "character_id": "benastra",
+            "alias": "Benastra",
+            "start_token": 633,
+            "end_token": 633
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 746,
+            "end_token": 746
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 773,
+            "end_token": 773
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 786,
+            "end_token": 786
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 897,
+            "end_token": 897
+        },
+        {
+            "character_id": "benastra",
+            "alias": "Benastra",
+            "start_token": 931,
+            "end_token": 931
+        },
+        {
+            "character_id": "benastra",
+            "alias": "Benastra",
+            "start_token": 1054,
+            "end_token": 1054
+        },
+        {
+            "character_id": "benastra",
+            "alias": "Benastra",
+            "start_token": 1110,
+            "end_token": 1110
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1137,
+            "end_token": 1137
+        },
+        {
+            "character_id": "benastra",
+            "alias": "Benastra",
+            "start_token": 1222,
+            "end_token": 1222
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1238,
+            "end_token": 1238
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 1309,
+            "end_token": 1309
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Jenarr",
+            "start_token": 1377,
+            "end_token": 1377
+        },
+        {
+            "character_id": "benastra",
+            "alias": "Benastra",
+            "start_token": 1381,
+            "end_token": 1381
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1385,
+            "end_token": 1385
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Jenarr",
+            "start_token": 1436,
+            "end_token": 1436
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Jenarr",
+            "start_token": 1489,
+            "end_token": 1489
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 1540,
+            "end_token": 1540
+        },
+        {
+            "character_id": "benastra",
+            "alias": "Benastra",
+            "start_token": 1557,
+            "end_token": 1557
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors Venabili",
+            "start_token": 1576,
+            "end_token": 1577
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 1619,
+            "end_token": 1619
+        },
+        {
+            "character_id": "benastra",
+            "alias": "Benastra",
+            "start_token": 1641,
+            "end_token": 1641
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1651,
+            "end_token": 1651
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 1682,
+            "end_token": 1682
+        },
+        {
+            "character_id": "benastra",
+            "alias": "Benastra",
+            "start_token": 1763,
+            "end_token": 1763
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1779,
+            "end_token": 1779
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1831,
+            "end_token": 1831
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1847,
+            "end_token": 1847
+        },
+        {
+            "character_id": "benastra",
+            "alias": "Benastra",
+            "start_token": 1856,
+            "end_token": 1856
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1858,
+            "end_token": 1858
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1895,
+            "end_token": 1895
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1913,
+            "end_token": 1913
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 1926,
+            "end_token": 1926
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1947,
+            "end_token": 1947
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 1971,
+            "end_token": 1971
+        },
+        {
+            "character_id": "benastra",
+            "alias": "Benastra",
+            "start_token": 2012,
+            "end_token": 2012
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2015,
+            "end_token": 2015
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2035,
+            "end_token": 2035
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 2041,
+            "end_token": 2041
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 2063,
+            "end_token": 2063
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 2119,
+            "end_token": 2119
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 2139,
+            "end_token": 2139
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 2158,
+            "end_token": 2158
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 2298,
+            "end_token": 2298
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Jenarr Leggen",
+            "start_token": 2331,
+            "end_token": 2332
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 2349,
+            "end_token": 2349
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2351,
+            "end_token": 2351
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2391,
+            "end_token": 2391
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Venabili",
+            "start_token": 2416,
+            "end_token": 2416
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 2449,
+            "end_token": 2449
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2557,
+            "end_token": 2557
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 2604,
+            "end_token": 2604
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 2608,
+            "end_token": 2608
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 2631,
+            "end_token": 2631
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 2644,
+            "end_token": 2644
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2674,
+            "end_token": 2674
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2915,
+            "end_token": 2915
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 2932,
+            "end_token": 2932
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 2938,
+            "end_token": 2938
+        },
+        {
+            "character_id": "jenarr leggen",
+            "alias": "Leggen",
+            "start_token": 2962,
+            "end_token": 2962
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Venabili",
+            "start_token": 2967,
+            "end_token": 2967
+        }
+    ]
+}

@@ -1,0 +1,327 @@
+{
+    "chapter_id": "lca5",
+    "characters": [
+        {
+            "id": "baley",
+            "names": [
+                "Baley"
+            ]
+        },
+        {
+            "id": "bentley baley",
+            "names": [
+                "Bentley"
+            ]
+        },
+        {
+            "id": "daneel olivaw",
+            "names": [
+                "Daneel",
+                "Daneel Olivaw"
+            ]
+        },
+        {
+            "id": "elijah baley",
+            "names": [
+                "Elijah Baley"
+            ]
+        },
+        {
+            "id": "jessie",
+            "names": [
+                "Jessie"
+            ]
+        },
+        {
+            "id": "julius enderby",
+            "names": [
+                "Enderby",
+                "Julius Enderby"
+            ]
+        },
+        {
+            "id": "lije baley",
+            "names": [
+                "Lije"
+            ]
+        },
+        {
+            "id": "new york",
+            "names": [
+                "New York"
+            ]
+        }
+    ],
+    "occurrences": [
+        {
+            "character_id": "new york",
+            "alias": "New York",
+            "start_token": 108,
+            "end_token": 109
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Elijah Baley",
+            "start_token": 122,
+            "end_token": 123
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 153,
+            "end_token": 153
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel Olivaw",
+            "start_token": 183,
+            "end_token": 184
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 188,
+            "end_token": 188
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 199,
+            "end_token": 199
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 204,
+            "end_token": 204
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 218,
+            "end_token": 218
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 250,
+            "end_token": 250
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 252,
+            "end_token": 252
+        },
+        {
+            "character_id": "lije baley",
+            "alias": "Lije",
+            "start_token": 286,
+            "end_token": 286
+        },
+        {
+            "character_id": "lije baley",
+            "alias": "Lije",
+            "start_token": 358,
+            "end_token": 358
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 359,
+            "end_token": 359
+        },
+        {
+            "character_id": "julius enderby",
+            "alias": "Julius Enderby",
+            "start_token": 395,
+            "end_token": 396
+        },
+        {
+            "character_id": "julius enderby",
+            "alias": "Enderby",
+            "start_token": 417,
+            "end_token": 417
+        },
+        {
+            "character_id": "lije baley",
+            "alias": "Lije",
+            "start_token": 437,
+            "end_token": 437
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 454,
+            "end_token": 454
+        },
+        {
+            "character_id": "julius enderby",
+            "alias": "Julius Enderby",
+            "start_token": 462,
+            "end_token": 463
+        },
+        {
+            "character_id": "julius enderby",
+            "alias": "Enderby",
+            "start_token": 473,
+            "end_token": 473
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 478,
+            "end_token": 478
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 495,
+            "end_token": 495
+        },
+        {
+            "character_id": "julius enderby",
+            "alias": "Julius Enderby",
+            "start_token": 523,
+            "end_token": 524
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 530,
+            "end_token": 530
+        },
+        {
+            "character_id": "julius enderby",
+            "alias": "Enderby",
+            "start_token": 533,
+            "end_token": 533
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 550,
+            "end_token": 550
+        },
+        {
+            "character_id": "julius enderby",
+            "alias": "Enderby",
+            "start_token": 570,
+            "end_token": 570
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 620,
+            "end_token": 620
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 690,
+            "end_token": 690
+        },
+        {
+            "character_id": "julius enderby",
+            "alias": "Enderby",
+            "start_token": 741,
+            "end_token": 741
+        },
+        {
+            "character_id": "lije baley",
+            "alias": "Lije",
+            "start_token": 807,
+            "end_token": 807
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 854,
+            "end_token": 854
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 876,
+            "end_token": 876
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 911,
+            "end_token": 911
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 941,
+            "end_token": 941
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 949,
+            "end_token": 949
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 976,
+            "end_token": 976
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 989,
+            "end_token": 989
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 1047,
+            "end_token": 1047
+        },
+        {
+            "character_id": "lije baley",
+            "alias": "Lije",
+            "start_token": 1114,
+            "end_token": 1114
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 1174,
+            "end_token": 1174
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1238,
+            "end_token": 1238
+        },
+        {
+            "character_id": "lije baley",
+            "alias": "Lije",
+            "start_token": 1297,
+            "end_token": 1297
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 1299,
+            "end_token": 1299
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 1309,
+            "end_token": 1309
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1357,
+            "end_token": 1357
+        }
+    ]
+}

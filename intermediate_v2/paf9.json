@@ -1,0 +1,334 @@
+{
+    "chapter_id": "paf9",
+    "characters": [
+        {
+            "id": "dors venabili",
+            "names": [
+                "Dors",
+                "Dors Venabili"
+            ]
+        },
+        {
+            "id": "goutte-de-pluie",
+            "names": [
+                "Goutte-de-Pluie"
+            ]
+        },
+        {
+            "id": "goutte-de-pluie quarante-cinq",
+            "names": [
+                "Goutte-de-Pluie Quarante-cinq"
+            ]
+        },
+        {
+            "id": "goutte-de-pluie quarante-trois",
+            "names": [
+                "Goutte-de-Pluie Quarante-trois"
+            ]
+        },
+        {
+            "id": "hari seldon",
+            "names": [
+                "Hari",
+                "Hari Seldon",
+                "Seldon"
+            ]
+        }
+    ],
+    "occurrences": [
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari Seldon",
+            "start_token": 12,
+            "end_token": 13
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 68,
+            "end_token": 68
+        },
+        {
+            "character_id": "goutte-de-pluie quarante-trois",
+            "alias": "Goutte-de-Pluie Quarante-trois",
+            "start_token": 71,
+            "end_token": 72
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 74,
+            "end_token": 74
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 89,
+            "end_token": 89
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 347,
+            "end_token": 347
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 394,
+            "end_token": 394
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 532,
+            "end_token": 532
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 553,
+            "end_token": 553
+        },
+        {
+            "character_id": "goutte-de-pluie quarante-trois",
+            "alias": "Goutte-de-Pluie Quarante-trois",
+            "start_token": 585,
+            "end_token": 586
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari Seldon",
+            "start_token": 613,
+            "end_token": 614
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 755,
+            "end_token": 755
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 826,
+            "end_token": 826
+        },
+        {
+            "character_id": "goutte-de-pluie quarante-trois",
+            "alias": "Goutte-de-Pluie Quarante-trois",
+            "start_token": 893,
+            "end_token": 894
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 905,
+            "end_token": 905
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 935,
+            "end_token": 935
+        },
+        {
+            "character_id": "goutte-de-pluie quarante-trois",
+            "alias": "Goutte-de-Pluie Quarante-trois",
+            "start_token": 946,
+            "end_token": 947
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors Venabili",
+            "start_token": 968,
+            "end_token": 969
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 983,
+            "end_token": 983
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1060,
+            "end_token": 1060
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1098,
+            "end_token": 1098
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1115,
+            "end_token": 1115
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1163,
+            "end_token": 1163
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 1188,
+            "end_token": 1188
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1928,
+            "end_token": 1928
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1998,
+            "end_token": 1998
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 2057,
+            "end_token": 2057
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 2222,
+            "end_token": 2222
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2411,
+            "end_token": 2411
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2455,
+            "end_token": 2455
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors Venabili",
+            "start_token": 2509,
+            "end_token": 2510
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2550,
+            "end_token": 2550
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 2581,
+            "end_token": 2581
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2610,
+            "end_token": 2610
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2673,
+            "end_token": 2673
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2787,
+            "end_token": 2787
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2837,
+            "end_token": 2837
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2922,
+            "end_token": 2922
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2955,
+            "end_token": 2955
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 3019,
+            "end_token": 3019
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3033,
+            "end_token": 3033
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3147,
+            "end_token": 3147
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3197,
+            "end_token": 3197
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 3217,
+            "end_token": 3217
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 3220,
+            "end_token": 3220
+        },
+        {
+            "character_id": "goutte-de-pluie",
+            "alias": "Goutte-de-Pluie",
+            "start_token": 3228,
+            "end_token": 3228
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 3250,
+            "end_token": 3250
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 3581,
+            "end_token": 3581
+        },
+        {
+            "character_id": "goutte-de-pluie quarante-cinq",
+            "alias": "Goutte-de-Pluie Quarante-cinq",
+            "start_token": 3588,
+            "end_token": 3589
+        }
+    ]
+}

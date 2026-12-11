@@ -1,0 +1,60 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="names" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="chetter hummin">
+      <data key="d0">Hummin</data>
+    </node>
+    <node id="cl&#233;on">
+      <data key="d0">Cl&#233;on</data>
+    </node>
+    <node id="dors venabili">
+      <data key="d0">Dors;Dors Venabili</data>
+    </node>
+    <node id="eto demerzel">
+      <data key="d0">Demerzel;Eto Demerzel</data>
+    </node>
+    <node id="hari seldon">
+      <data key="d0">Hari;Hari Seldon;Seldon</data>
+    </node>
+    <node id="jenarr leggen">
+      <data key="d0">Leggen</data>
+    </node>
+    <node id="randa">
+      <data key="d0">Randa</data>
+    </node>
+    <edge source="chetter hummin" target="dors venabili">
+      <data key="d1">6</data>
+    </edge>
+    <edge source="chetter hummin" target="eto demerzel">
+      <data key="d1">4</data>
+    </edge>
+    <edge source="chetter hummin" target="hari seldon">
+      <data key="d1">12</data>
+    </edge>
+    <edge source="chetter hummin" target="jenarr leggen">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="chetter hummin" target="randa">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="cl&#233;on" target="hari seldon">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="dors venabili" target="eto demerzel">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="dors venabili" target="hari seldon">
+      <data key="d1">18</data>
+    </edge>
+    <edge source="dors venabili" target="jenarr leggen">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="eto demerzel" target="hari seldon">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="hari seldon" target="jenarr leggen">
+      <data key="d1">5</data>
+    </edge>
+  </graph>
+</graphml>

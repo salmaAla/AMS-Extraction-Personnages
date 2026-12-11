@@ -1,0 +1,42 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="names" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="baley">
+      <data key="d0">Baley</data>
+    </node>
+    <node id="daneel olivaw">
+      <data key="d0">Daneel Olivaw</data>
+    </node>
+    <node id="jessie">
+      <data key="d0">Jessie</data>
+    </node>
+    <node id="julius enderby">
+      <data key="d0">Enderby;JULIUS ENDERBY;Julius</data>
+    </node>
+    <node id="lije baley">
+      <data key="d0">Lije</data>
+    </node>
+    <node id="new york">
+      <data key="d0">NEW YORK;New York</data>
+    </node>
+    <node id="sarton">
+      <data key="d0">Sarton</data>
+    </node>
+    <edge source="baley" target="julius enderby">
+      <data key="d1">4</data>
+    </edge>
+    <edge source="baley" target="lije baley">
+      <data key="d1">3</data>
+    </edge>
+    <edge source="baley" target="new york">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="julius enderby" target="lije baley">
+      <data key="d1">4</data>
+    </edge>
+    <edge source="julius enderby" target="new york">
+      <data key="d1">3</data>
+    </edge>
+  </graph>
+</graphml>

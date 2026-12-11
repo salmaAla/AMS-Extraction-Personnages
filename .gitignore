@@ -1,0 +1,8 @@
+.DS_Store
+__MACOSX/
+.venv/
+.venv_ancien/
+__pycache__/
+*.pyc
+corpus/
+reseaux-de-personnages-de-fondation-session-4/

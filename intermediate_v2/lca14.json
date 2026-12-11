@@ -1,0 +1,429 @@
+{
+    "chapter_id": "lca14",
+    "characters": [
+        {
+            "id": "baley",
+            "names": [
+                "Baley"
+            ]
+        },
+        {
+            "id": "daneel olivaw",
+            "names": [
+                "Daneel"
+            ]
+        },
+        {
+            "id": "elijah baley",
+            "names": [
+                "Elijah"
+            ]
+        },
+        {
+            "id": "francis clousarr",
+            "names": [
+                "Clousarr",
+                "Francis Clousarr"
+            ]
+        },
+        {
+            "id": "han fastolfe",
+            "names": [
+                "Dr Fastolfe"
+            ]
+        },
+        {
+            "id": "julius enderby",
+            "names": [
+                "Enderby"
+            ]
+        },
+        {
+            "id": "new york",
+            "names": [
+                "New",
+                "New York"
+            ]
+        }
+    ],
+    "occurrences": [
+        {
+            "character_id": "new york",
+            "alias": "New York",
+            "start_token": 82,
+            "end_token": 83
+        },
+        {
+            "character_id": "new york",
+            "alias": "New",
+            "start_token": 116,
+            "end_token": 116
+        },
+        {
+            "character_id": "new york",
+            "alias": "New",
+            "start_token": 137,
+            "end_token": 137
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 334,
+            "end_token": 334
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 390,
+            "end_token": 390
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 479,
+            "end_token": 479
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 506,
+            "end_token": 506
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 610,
+            "end_token": 610
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Francis Clousarr",
+            "start_token": 706,
+            "end_token": 707
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 768,
+            "end_token": 768
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 800,
+            "end_token": 800
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 810,
+            "end_token": 810
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 811,
+            "end_token": 811
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 846,
+            "end_token": 846
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 851,
+            "end_token": 851
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 905,
+            "end_token": 905
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 913,
+            "end_token": 913
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 1132,
+            "end_token": 1132
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1210,
+            "end_token": 1210
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 1307,
+            "end_token": 1307
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1322,
+            "end_token": 1322
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 1339,
+            "end_token": 1339
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1340,
+            "end_token": 1340
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Elijah",
+            "start_token": 1345,
+            "end_token": 1345
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Elijah",
+            "start_token": 1360,
+            "end_token": 1360
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 1384,
+            "end_token": 1384
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1389,
+            "end_token": 1389
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1391,
+            "end_token": 1391
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 1437,
+            "end_token": 1437
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 1439,
+            "end_token": 1439
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1442,
+            "end_token": 1442
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1462,
+            "end_token": 1462
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1466,
+            "end_token": 1466
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1468,
+            "end_token": 1468
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1480,
+            "end_token": 1480
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 1483,
+            "end_token": 1483
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1495,
+            "end_token": 1495
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1516,
+            "end_token": 1516
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1562,
+            "end_token": 1562
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1580,
+            "end_token": 1580
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1616,
+            "end_token": 1616
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1621,
+            "end_token": 1621
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 1625,
+            "end_token": 1625
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 1632,
+            "end_token": 1632
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 1659,
+            "end_token": 1659
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1673,
+            "end_token": 1673
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1768,
+            "end_token": 1768
+        },
+        {
+            "character_id": "han fastolfe",
+            "alias": "Dr Fastolfe",
+            "start_token": 1782,
+            "end_token": 1783
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 1807,
+            "end_token": 1807
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 1867,
+            "end_token": 1867
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2025,
+            "end_token": 2025
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 2038,
+            "end_token": 2038
+        },
+        {
+            "character_id": "julius enderby",
+            "alias": "Enderby",
+            "start_token": 2143,
+            "end_token": 2143
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Elijah",
+            "start_token": 2144,
+            "end_token": 2144
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2157,
+            "end_token": 2157
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2206,
+            "end_token": 2206
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 2231,
+            "end_token": 2231
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 2259,
+            "end_token": 2259
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2266,
+            "end_token": 2266
+        },
+        {
+            "character_id": "francis clousarr",
+            "alias": "Clousarr",
+            "start_token": 2293,
+            "end_token": 2293
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2301,
+            "end_token": 2301
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Elijah",
+            "start_token": 2331,
+            "end_token": 2331
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2367,
+            "end_token": 2367
+        }
+    ]
+}

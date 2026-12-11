@@ -1,0 +1,278 @@
+{
+    "chapter_id": "lca8",
+    "characters": [
+        {
+            "id": "baley",
+            "names": [
+                "Baley"
+            ]
+        },
+        {
+            "id": "daneel olivaw",
+            "names": [
+                "Daneel"
+            ]
+        },
+        {
+            "id": "elijah baley",
+            "names": [
+                "Elijah"
+            ]
+        },
+        {
+            "id": "han fastolfe",
+            "names": [
+                "Dr Fastolfe",
+                "Fastolfe"
+            ]
+        },
+        {
+            "id": "lije baley",
+            "names": [
+                "Lije"
+            ]
+        },
+        {
+            "id": "new york",
+            "names": [
+                "New York"
+            ]
+        }
+    ],
+    "occurrences": [
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 36,
+            "end_token": 36
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 45,
+            "end_token": 45
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 160,
+            "end_token": 160
+        },
+        {
+            "character_id": "han fastolfe",
+            "alias": "Dr Fastolfe",
+            "start_token": 169,
+            "end_token": 170
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 212,
+            "end_token": 212
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 306,
+            "end_token": 306
+        },
+        {
+            "character_id": "lije baley",
+            "alias": "Lije",
+            "start_token": 340,
+            "end_token": 340
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 396,
+            "end_token": 396
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 602,
+            "end_token": 602
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 742,
+            "end_token": 742
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 807,
+            "end_token": 807
+        },
+        {
+            "character_id": "han fastolfe",
+            "alias": "Dr Fastolfe",
+            "start_token": 825,
+            "end_token": 826
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 833,
+            "end_token": 833
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 943,
+            "end_token": 943
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 969,
+            "end_token": 969
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 971,
+            "end_token": 971
+        },
+        {
+            "character_id": "han fastolfe",
+            "alias": "Fastolfe",
+            "start_token": 1106,
+            "end_token": 1106
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1116,
+            "end_token": 1116
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1294,
+            "end_token": 1294
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1312,
+            "end_token": 1312
+        },
+        {
+            "character_id": "han fastolfe",
+            "alias": "Fastolfe",
+            "start_token": 1358,
+            "end_token": 1358
+        },
+        {
+            "character_id": "han fastolfe",
+            "alias": "Fastolfe",
+            "start_token": 1453,
+            "end_token": 1453
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1475,
+            "end_token": 1475
+        },
+        {
+            "character_id": "new york",
+            "alias": "New York",
+            "start_token": 1482,
+            "end_token": 1483
+        },
+        {
+            "character_id": "new york",
+            "alias": "New York",
+            "start_token": 1767,
+            "end_token": 1768
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1862,
+            "end_token": 1862
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1981,
+            "end_token": 1981
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2109,
+            "end_token": 2109
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 2115,
+            "end_token": 2115
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2199,
+            "end_token": 2199
+        },
+        {
+            "character_id": "han fastolfe",
+            "alias": "Fastolfe",
+            "start_token": 2268,
+            "end_token": 2268
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2292,
+            "end_token": 2292
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2378,
+            "end_token": 2378
+        },
+        {
+            "character_id": "han fastolfe",
+            "alias": "Dr Fastolfe",
+            "start_token": 2520,
+            "end_token": 2521
+        },
+        {
+            "character_id": "han fastolfe",
+            "alias": "Fastolfe",
+            "start_token": 2550,
+            "end_token": 2550
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 2861,
+            "end_token": 2861
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Elijah",
+            "start_token": 2864,
+            "end_token": 2864
+        },
+        {
+            "character_id": "han fastolfe",
+            "alias": "Dr Fastolfe",
+            "start_token": 2867,
+            "end_token": 2868
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Elijah",
+            "start_token": 2878,
+            "end_token": 2878
+        }
+    ]
+}

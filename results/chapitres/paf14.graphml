@@ -1,0 +1,87 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="names" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="amaryl">
+      <data key="d0">Amaryl</data>
+    </node>
+    <node id="chetter hummin">
+      <data key="d0">Hummin</data>
+    </node>
+    <node id="davan">
+      <data key="d0">DAVAN;Davan</data>
+    </node>
+    <node id="dors venabili">
+      <data key="d0">Dors;Dors Venabili;Ma&#238;tresse Venabili</data>
+    </node>
+    <node id="eto demerzel">
+      <data key="d0">Demerzel</data>
+    </node>
+    <node id="hari seldon">
+      <data key="d0">Hari Seldon;Seldon</data>
+    </node>
+    <node id="ma&#238;tre tisalver">
+      <data key="d0">Ma&#238;tre Tisalver</data>
+    </node>
+    <node id="ma&#238;tresse tisalver">
+      <data key="d0">Ma&#238;tresse Tisalver</data>
+    </node>
+    <node id="raych">
+      <data key="d0">Raych</data>
+    </node>
+    <node id="tisalver">
+      <data key="d0">Tisalver</data>
+    </node>
+    <edge source="amaryl" target="davan">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="amaryl" target="hari seldon">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="chetter hummin" target="davan">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="chetter hummin" target="hari seldon">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="davan" target="dors venabili">
+      <data key="d1">7</data>
+    </edge>
+    <edge source="davan" target="hari seldon">
+      <data key="d1">8</data>
+    </edge>
+    <edge source="davan" target="raych">
+      <data key="d1">7</data>
+    </edge>
+    <edge source="dors venabili" target="hari seldon">
+      <data key="d1">12</data>
+    </edge>
+    <edge source="dors venabili" target="ma&#238;tre tisalver">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="dors venabili" target="ma&#238;tresse tisalver">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="dors venabili" target="raych">
+      <data key="d1">12</data>
+    </edge>
+    <edge source="dors venabili" target="tisalver">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="eto demerzel" target="hari seldon">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="hari seldon" target="ma&#238;tre tisalver">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="hari seldon" target="raych">
+      <data key="d1">7</data>
+    </edge>
+    <edge source="hari seldon" target="tisalver">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="ma&#238;tre tisalver" target="tisalver">
+      <data key="d1">1</data>
+    </edge>
+  </graph>
+</graphml>

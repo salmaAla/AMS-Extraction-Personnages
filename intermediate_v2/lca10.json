@@ -1,0 +1,320 @@
+{
+    "chapter_id": "lca10",
+    "characters": [
+        {
+            "id": "baley",
+            "names": [
+                "Baley"
+            ]
+        },
+        {
+            "id": "daneel olivaw",
+            "names": [
+                "Daneel"
+            ]
+        },
+        {
+            "id": "elijah baley",
+            "names": [
+                "Elijah",
+                "Elijah Baley"
+            ]
+        },
+        {
+            "id": "jessie",
+            "names": [
+                "Jessie"
+            ]
+        },
+        {
+            "id": "lije baley",
+            "names": [
+                "Lije"
+            ]
+        }
+    ],
+    "occurrences": [
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 6,
+            "end_token": 6
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 31,
+            "end_token": 31
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 69,
+            "end_token": 69
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 133,
+            "end_token": 133
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 144,
+            "end_token": 144
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 185,
+            "end_token": 185
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 259,
+            "end_token": 259
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 374,
+            "end_token": 374
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 462,
+            "end_token": 462
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 514,
+            "end_token": 514
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 595,
+            "end_token": 595
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 661,
+            "end_token": 661
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Elijah",
+            "start_token": 665,
+            "end_token": 665
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 675,
+            "end_token": 675
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Elijah Baley",
+            "start_token": 841,
+            "end_token": 842
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 993,
+            "end_token": 993
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1078,
+            "end_token": 1078
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1088,
+            "end_token": 1088
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1100,
+            "end_token": 1100
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1215,
+            "end_token": 1215
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1230,
+            "end_token": 1230
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1309,
+            "end_token": 1309
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1312,
+            "end_token": 1312
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1351,
+            "end_token": 1351
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1509,
+            "end_token": 1509
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1564,
+            "end_token": 1564
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1582,
+            "end_token": 1582
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1618,
+            "end_token": 1618
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1700,
+            "end_token": 1700
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1711,
+            "end_token": 1711
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1762,
+            "end_token": 1762
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1765,
+            "end_token": 1765
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Elijah",
+            "start_token": 1773,
+            "end_token": 1773
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1786,
+            "end_token": 1786
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1921,
+            "end_token": 1921
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1950,
+            "end_token": 1950
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 1968,
+            "end_token": 1968
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2052,
+            "end_token": 2052
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2072,
+            "end_token": 2072
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2134,
+            "end_token": 2134
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2221,
+            "end_token": 2221
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 2334,
+            "end_token": 2334
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 2337,
+            "end_token": 2337
+        },
+        {
+            "character_id": "baley",
+            "alias": "Baley",
+            "start_token": 2354,
+            "end_token": 2354
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 2369,
+            "end_token": 2369
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 2414,
+            "end_token": 2414
+        },
+        {
+            "character_id": "lije baley",
+            "alias": "Lije",
+            "start_token": 2426,
+            "end_token": 2426
+        }
+    ]
+}

@@ -1,0 +1,579 @@
+{
+    "chapter_id": "paf3",
+    "characters": [
+        {
+            "id": "chetter hummin",
+            "names": [
+                "Chetter",
+                "Chetter Hummin",
+                "Hummin"
+            ]
+        },
+        {
+            "id": "cléon",
+            "names": [
+                "Cléon"
+            ]
+        },
+        {
+            "id": "dors venabili",
+            "names": [
+                "DORS",
+                "Dors",
+                "Dors Venabili",
+                "VENABILI",
+                "Venabili"
+            ]
+        },
+        {
+            "id": "eto demerzel",
+            "names": [
+                "Demerzel"
+            ]
+        },
+        {
+            "id": "hari seldon",
+            "names": [
+                "Hari",
+                "Hari Seldon",
+                "Seldon"
+            ]
+        }
+    ],
+    "occurrences": [
+        {
+            "character_id": "dors venabili",
+            "alias": "VENABILI",
+            "start_token": 1,
+            "end_token": 1
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "DORS",
+            "start_token": 2,
+            "end_token": 2
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari Seldon",
+            "start_token": 40,
+            "end_token": 41
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari Seldon",
+            "start_token": 52,
+            "end_token": 53
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Hummin",
+            "start_token": 61,
+            "end_token": 61
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 106,
+            "end_token": 106
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Hummin",
+            "start_token": 114,
+            "end_token": 114
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 132,
+            "end_token": 132
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Hummin",
+            "start_token": 150,
+            "end_token": 150
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 198,
+            "end_token": 198
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 253,
+            "end_token": 253
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 331,
+            "end_token": 331
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 415,
+            "end_token": 415
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 433,
+            "end_token": 433
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 508,
+            "end_token": 508
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Hummin",
+            "start_token": 540,
+            "end_token": 540
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 582,
+            "end_token": 582
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari Seldon",
+            "start_token": 585,
+            "end_token": 586
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Hummin",
+            "start_token": 773,
+            "end_token": 773
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 782,
+            "end_token": 782
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 901,
+            "end_token": 901
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 944,
+            "end_token": 944
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Hummin",
+            "start_token": 950,
+            "end_token": 950
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 962,
+            "end_token": 962
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors Venabili",
+            "start_token": 996,
+            "end_token": 997
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1019,
+            "end_token": 1019
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 1039,
+            "end_token": 1039
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 1070,
+            "end_token": 1070
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1128,
+            "end_token": 1128
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 1189,
+            "end_token": 1189
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Hummin",
+            "start_token": 1232,
+            "end_token": 1232
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Chetter Hummin",
+            "start_token": 1288,
+            "end_token": 1289
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Hummin",
+            "start_token": 1306,
+            "end_token": 1306
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1454,
+            "end_token": 1454
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1511,
+            "end_token": 1511
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1541,
+            "end_token": 1541
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 1569,
+            "end_token": 1569
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1606,
+            "end_token": 1606
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Chetter Hummin",
+            "start_token": 1670,
+            "end_token": 1671
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1699,
+            "end_token": 1699
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Chetter",
+            "start_token": 1799,
+            "end_token": 1799
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Chetter Hummin",
+            "start_token": 1971,
+            "end_token": 1972
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 1989,
+            "end_token": 1989
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2014,
+            "end_token": 2014
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 2032,
+            "end_token": 2032
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2211,
+            "end_token": 2211
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 2261,
+            "end_token": 2261
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 2307,
+            "end_token": 2307
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 2332,
+            "end_token": 2332
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2393,
+            "end_token": 2393
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 2394,
+            "end_token": 2394
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2498,
+            "end_token": 2498
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 2683,
+            "end_token": 2683
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Hummin",
+            "start_token": 2720,
+            "end_token": 2720
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 2769,
+            "end_token": 2769
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 2781,
+            "end_token": 2781
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 2789,
+            "end_token": 2789
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 2811,
+            "end_token": 2811
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 2837,
+            "end_token": 2837
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 2889,
+            "end_token": 2889
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 2911,
+            "end_token": 2911
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 2916,
+            "end_token": 2916
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 2954,
+            "end_token": 2954
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 2975,
+            "end_token": 2975
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 2978,
+            "end_token": 2978
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 3045,
+            "end_token": 3045
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 3055,
+            "end_token": 3055
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 3133,
+            "end_token": 3133
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 3167,
+            "end_token": 3167
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3170,
+            "end_token": 3170
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 3181,
+            "end_token": 3181
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 3229,
+            "end_token": 3229
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 3350,
+            "end_token": 3350
+        },
+        {
+            "character_id": "cléon",
+            "alias": "Cléon",
+            "start_token": 3360,
+            "end_token": 3360
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 3382,
+            "end_token": 3382
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3400,
+            "end_token": 3400
+        },
+        {
+            "character_id": "eto demerzel",
+            "alias": "Demerzel",
+            "start_token": 3409,
+            "end_token": 3409
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3428,
+            "end_token": 3428
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3474,
+            "end_token": 3474
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 3480,
+            "end_token": 3480
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3491,
+            "end_token": 3491
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Venabili",
+            "start_token": 3591,
+            "end_token": 3591
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 3818,
+            "end_token": 3818
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 3976,
+            "end_token": 3976
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Hari",
+            "start_token": 4023,
+            "end_token": 4023
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 4089,
+            "end_token": 4089
+        },
+        {
+            "character_id": "hari seldon",
+            "alias": "Seldon",
+            "start_token": 4129,
+            "end_token": 4129
+        },
+        {
+            "character_id": "dors venabili",
+            "alias": "Dors",
+            "start_token": 4149,
+            "end_token": 4149
+        },
+        {
+            "character_id": "chetter hummin",
+            "alias": "Hummin",
+            "start_token": 4178,
+            "end_token": 4178
+        }
+    ]
+}

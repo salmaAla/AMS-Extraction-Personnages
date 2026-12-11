@@ -1,0 +1,54 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="names" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="chetter hummin">
+      <data key="d0">Hummin</data>
+    </node>
+    <node id="dors venabili">
+      <data key="d0">Dors;Dors Venabili</data>
+    </node>
+    <node id="hari seldon">
+      <data key="d0">Hari;Hari Seldon;Seldon</data>
+    </node>
+    <node id="jenarr leggen">
+      <data key="d0">Jenarr Leggen;Leggen</data>
+    </node>
+    <node id="kiangtow randa">
+      <data key="d0">Kiangtow Randa</data>
+    </node>
+    <node id="lisung randa">
+      <data key="d0">Lisung;Lisung Randa</data>
+    </node>
+    <node id="randa">
+      <data key="d0">Randa</data>
+    </node>
+    <edge source="chetter hummin" target="hari seldon">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="dors venabili" target="hari seldon">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="dors venabili" target="lisung randa">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="dors venabili" target="randa">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="hari seldon" target="jenarr leggen">
+      <data key="d1">5</data>
+    </edge>
+    <edge source="hari seldon" target="kiangtow randa">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="hari seldon" target="lisung randa">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="hari seldon" target="randa">
+      <data key="d1">4</data>
+    </edge>
+    <edge source="lisung randa" target="randa">
+      <data key="d1">1</data>
+    </edge>
+  </graph>
+</graphml>
