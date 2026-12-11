@@ -1,0 +1,607 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d3" for="node" attr.name="names" attr.type="string" />
+  <key id="d2" for="graph" attr.name="source" attr.type="string" />
+  <key id="d1" for="graph" attr.name="occurrences" attr.type="long" />
+  <key id="d0" for="graph" attr.name="pages_source" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="amann">
+      <data key="d3">Amann</data>
+    </node>
+    <node id="bayta">
+      <data key="d3">Bayta</data>
+    </node>
+    <node id="bel riose">
+      <data key="d3">BEL RIOSE;Bel Riose;Riose</data>
+    </node>
+    <node id="brodrig">
+      <data key="d3">Brodrig</data>
+    </node>
+    <node id="cléon ii">
+      <data key="d3">Cléon;Cléon II;II</data>
+    </node>
+    <node id="continuez">
+      <data key="d3">Continuez</data>
+    </node>
+    <node id="ducem barr">
+      <data key="d3">Barr;Ducem Barr</data>
+    </node>
+    <node id="ebling mis">
+      <data key="d3">Docteur Mis;Ebling;Ebling Mis;Mis</data>
+    </node>
+    <node id="ecoutez">
+      <data key="d3">Ecoutez</data>
+    </node>
+    <node id="empire">
+      <data key="d3">Empire</data>
+    </node>
+    <node id="empire galactique">
+      <data key="d3">Empire Galactique</data>
+    </node>
+    <node id="empire universel">
+      <data key="d3">Empire Universel</data>
+    </node>
+    <node id="exactement">
+      <data key="d3">Exactement</data>
+    </node>
+    <node id="excellence">
+      <data key="d3">Excellence</data>
+    </node>
+    <node id="fran">
+      <data key="d3">Fran</data>
+    </node>
+    <node id="han pritcher">
+      <data key="d3">Capitaine Han Pritcher;Capitaine Pritcher;Han Pritcher;Pritcher</data>
+    </node>
+    <node id="hari seldon">
+      <data key="d3">Hari Seldon</data>
+    </node>
+    <node id="i">
+      <data key="d3">I</data>
+    </node>
+    <node id="inchney">
+      <data key="d3">Inchney</data>
+    </node>
+    <node id="indbur">
+      <data key="d3">Indbur;Maire Indbur</data>
+    </node>
+    <node id="jord commason">
+      <data key="d3">Commason;Jord Commason</data>
+    </node>
+    <node id="laisse-moi">
+      <data key="d3">Laisse-moi</data>
+    </node>
+    <node id="lathan devers">
+      <data key="d3">Devers;Lathan Devers</data>
+    </node>
+    <node id="lee senter">
+      <data key="d3">Lee;Lee Senter;Senter</data>
+    </node>
+    <node id="magnifico">
+      <data key="d3">Magnifico</data>
+    </node>
+    <node id="magnifiée">
+      <data key="d3">Magnifiée</data>
+    </node>
+    <node id="marchands indépendants">
+      <data key="d3">Marchands;Marchands Indépendants</data>
+    </node>
+    <node id="oh">
+      <data key="d3">Oh</data>
+    </node>
+    <node id="ovall gri">
+      <data key="d3">Ovall;Ovall Gri</data>
+    </node>
+    <node id="plan seldon">
+      <data key="d3">Plan;Plan Seldon</data>
+    </node>
+    <node id="randu">
+      <data key="d3">Randu</data>
+    </node>
+    <node id="seconde fondation">
+      <data key="d3">Fondation;Seconde Fondation</data>
+    </node>
+    <node id="seldon">
+      <data key="d3">Seldon</data>
+    </node>
+    <node id="sennett forell">
+      <data key="d3">Forell;Sennett Forell</data>
+    </node>
+    <node id="toran">
+      <data key="d3">Toran</data>
+    </node>
+    <node id="torie">
+      <data key="d3">Torie</data>
+    </node>
+    <node id="trantor">
+      <data key="d3">Trantor</data>
+    </node>
+    <edge source="amann" target="seconde fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="bayta" target="cléon ii">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="bayta" target="ebling mis">
+      <data key="d4">27</data>
+    </edge>
+    <edge source="bayta" target="empire">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="bayta" target="fran">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="bayta" target="han pritcher">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="bayta" target="jord commason">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bayta" target="laisse-moi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bayta" target="magnifico">
+      <data key="d4">31</data>
+    </edge>
+    <edge source="bayta" target="magnifiée">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="bayta" target="marchands indépendants">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bayta" target="oh">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="bayta" target="plan seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="bayta" target="seconde fondation">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="bayta" target="seldon">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="bayta" target="toran">
+      <data key="d4">48</data>
+    </edge>
+    <edge source="bayta" target="torie">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="bayta" target="trantor">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="bel riose" target="brodrig">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="bel riose" target="cléon ii">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="bel riose" target="ducem barr">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="bel riose" target="empire">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="bel riose" target="empire galactique">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bel riose" target="empire universel">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bel riose" target="exactement">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="bel riose" target="hari seldon">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="bel riose" target="i">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="bel riose" target="lathan devers">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="bel riose" target="seconde fondation">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="bel riose" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="brodrig" target="cléon ii">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="brodrig" target="ducem barr">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="brodrig" target="empire">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="brodrig" target="exactement">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="brodrig" target="lathan devers">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="brodrig" target="seconde fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="brodrig" target="seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="ducem barr">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="cléon ii" target="ebling mis">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cléon ii" target="empire">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="fran">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="cléon ii" target="han pritcher">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cléon ii" target="lathan devers">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="seconde fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="toran">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="continuez" target="excellence">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="continuez" target="lathan devers">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="continuez" target="randu">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="continuez" target="seconde fondation">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="ducem barr" target="ecoutez">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ducem barr" target="empire">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="ducem barr" target="hari seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ducem barr" target="lathan devers">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="ducem barr" target="seconde fondation">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ducem barr" target="seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ducem barr" target="sennett forell">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ducem barr" target="trantor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ebling mis" target="ecoutez">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ebling mis" target="han pritcher">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="ebling mis" target="indbur">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="ebling mis" target="jord commason">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ebling mis" target="magnifico">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="ebling mis" target="magnifiée">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ebling mis" target="marchands indépendants">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ebling mis" target="oh">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ebling mis" target="randu">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ebling mis" target="seconde fondation">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="ebling mis" target="seldon">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="ebling mis" target="toran">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="ebling mis" target="torie">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ebling mis" target="trantor">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ecoutez" target="lathan devers">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ecoutez" target="marchands indépendants">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ecoutez" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire" target="exactement">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="empire" target="lathan devers">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="empire" target="marchands indépendants">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="empire" target="seconde fondation">
+      <data key="d4">12</data>
+    </edge>
+    <edge source="empire" target="seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire" target="sennett forell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire" target="trantor">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="empire galactique" target="plan seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="empire universel" target="seconde fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="exactement" target="sennett forell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="excellence" target="han pritcher">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="excellence" target="indbur">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="excellence" target="marchands indépendants">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="excellence" target="randu">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="excellence" target="seconde fondation">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="excellence" target="seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fran" target="han pritcher">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fran" target="lathan devers">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fran" target="plan seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fran" target="randu">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fran" target="seconde fondation">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="fran" target="seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fran" target="toran">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="han pritcher" target="indbur">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="han pritcher" target="magnifico">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="han pritcher" target="oh">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="han pritcher" target="seconde fondation">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="han pritcher" target="toran">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="han pritcher" target="torie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="plan seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="hari seldon" target="toran">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="inchney" target="jord commason">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="inchney" target="seconde fondation">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="inchney" target="trantor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="indbur" target="magnifico">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="indbur" target="marchands indépendants">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="indbur" target="randu">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="indbur" target="seconde fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="indbur" target="seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="indbur" target="toran">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="jord commason" target="magnifico">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="jord commason" target="seconde fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="jord commason" target="trantor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="laisse-moi" target="toran">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="laisse-moi" target="torie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="lathan devers" target="marchands indépendants">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="lathan devers" target="randu">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="lathan devers" target="seconde fondation">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="lathan devers" target="sennett forell">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="lee senter" target="magnifiée">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="lee senter" target="trantor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="magnifico" target="oh">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="magnifico" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="magnifico" target="seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="magnifico" target="toran">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="magnifico" target="torie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="magnifiée" target="trantor">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="marchands indépendants" target="ovall gri">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="marchands indépendants" target="randu">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="marchands indépendants" target="seconde fondation">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="marchands indépendants" target="seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="marchands indépendants" target="toran">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="oh" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="oh" target="sennett forell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="oh" target="toran">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="oh" target="torie">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="oh" target="trantor">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ovall gri" target="randu">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="ovall gri" target="seconde fondation">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="plan seldon" target="seldon">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="randu" target="seconde fondation">
+      <data key="d4">12</data>
+    </edge>
+    <edge source="randu" target="seldon">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="randu" target="toran">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="randu" target="torie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="seconde fondation" target="seldon">
+      <data key="d4">14</data>
+    </edge>
+    <edge source="seconde fondation" target="sennett forell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="seconde fondation" target="toran">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="seconde fondation" target="torie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="seldon" target="sennett forell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="seldon" target="toran">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="toran" target="torie">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="toran" target="trantor">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="torie" target="trantor">
+      <data key="d4">2</data>
+    </edge>
+    <data key="d0">116</data>
+    <data key="d1">1090</data>
+    <data key="d2">Fondation_et_empire_impaires.pdf</data>
+  </graph>
+</graphml>

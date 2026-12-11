@@ -1,0 +1,1588 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d3" for="node" attr.name="names" attr.type="string" />
+  <key id="d2" for="graph" attr.name="source" attr.type="string" />
+  <key id="d1" for="graph" attr.name="occurrences" attr.type="long" />
+  <key id="d0" for="graph" attr.name="pages_source" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="apaisez seychelle">
+      <data key="d3">Apaisez Seychelle;SEYCHELLE;Seychelle</data>
+    </node>
+    <node id="appelez-moi trevize">
+      <data key="d3">Appelez-moi;Appelez-moi Trevize</data>
+    </node>
+    <node id="avez-vous">
+      <data key="d3">Avez-vous</data>
+    </node>
+    <node id="bayta darell">
+      <data key="d3">Bayta;Bayta Darell;Darell</data>
+    </node>
+    <node id="bizarre">
+      <data key="d3">Bizarre</data>
+    </node>
+    <node id="cherchieur gendibal">
+      <data key="d3">Cherchieur Gendibal;Maître Cherchieur</data>
+    </node>
+    <node id="cléon ii">
+      <data key="d3">Cléon;Cléon II;II</data>
+    </node>
+    <node id="compor">
+      <data key="d3">Compor</data>
+    </node>
+    <node id="connaissez-vous janov pelorat">
+      <data key="d3">Connaissez-vous Janov Pelorat</data>
+    </node>
+    <node id="conseiller">
+      <data key="d3">Conseiller</data>
+    </node>
+    <node id="conseiller compor">
+      <data key="d3">Conseiller Compor</data>
+    </node>
+    <node id="conseiller trevize">
+      <data key="d3">Conseiller Trevize</data>
+    </node>
+    <node id="delarmi">
+      <data key="d3">Delarmi</data>
+    </node>
+    <node id="delora delarmi">
+      <data key="d3">Delora Delarmi</data>
+    </node>
+    <node id="dom">
+      <data key="d3">Dom</data>
+    </node>
+    <node id="ecoute">
+      <data key="d3">Ecoute</data>
+    </node>
+    <node id="empire">
+      <data key="d3">Empire</data>
+    </node>
+    <node id="empire galactique">
+      <data key="d3">Empire Galactique;Galactique</data>
+    </node>
+    <node id="fondation">
+      <data key="d3">Fondation</data>
+    </node>
+    <node id="fondation foudroyee">
+      <data key="d3">FONDATION FOUDROYEE</data>
+    </node>
+    <node id="fondation foudroyee karoll">
+      <data key="d3">FONDATION FOUDROYEE Karoll</data>
+    </node>
+    <node id="fondation foudroyee trevize">
+      <data key="d3">FONDATION FOUDROYEE Trevize</data>
+    </node>
+    <node id="fondation foudroyée">
+      <data key="d3">FONDATION FOUDROYÉE</data>
+    </node>
+    <node id="franchement">
+      <data key="d3">Franchement</data>
+    </node>
+    <node id="galaxie">
+      <data key="d3">Galaxie</data>
+    </node>
+    <node id="gaïa">
+      <data key="d3">Gaïa</data>
+    </node>
+    <node id="gendibal">
+      <data key="d3">Gendibal</data>
+    </node>
+    <node id="golan trevize">
+      <data key="d3">Golan;Golan Trevize</data>
+    </node>
+    <node id="hari seldon">
+      <data key="d3">Hari Seldon</data>
+    </node>
+    <node id="harlan branno">
+      <data key="d3">Branno;Harlan Branno;Maire Branno;Maire Harlan Branno</data>
+    </node>
+    <node id="janov">
+      <data key="d3">Janov</data>
+    </node>
+    <node id="janov pelorat">
+      <data key="d3">Janov Pelorat</data>
+    </node>
+    <node id="joie">
+      <data key="d3">Joie;Mademoiselle Joie</data>
+    </node>
+    <node id="karoll">
+      <data key="d3">Karoll</data>
+    </node>
+    <node id="karoll rufirant">
+      <data key="d3">Karoll Rufirant;Rufirant</data>
+    </node>
+    <node id="liono kodell">
+      <data key="d3">Kodell;Liono;Liono Kodell</data>
+    </node>
+    <node id="mettons">
+      <data key="d3">Mettons</data>
+    </node>
+    <node id="mulet">
+      <data key="d3">Mulet</data>
+    </node>
+    <node id="munn li compor">
+      <data key="d3">Munn Li Compor</data>
+    </node>
+    <node id="orateur">
+      <data key="d3">Orateur</data>
+    </node>
+    <node id="orateur cheng">
+      <data key="d3">Cheng;Orateur Cheng</data>
+    </node>
+    <node id="orateur gendibal">
+      <data key="d3">Orateur Gendibal</data>
+    </node>
+    <node id="orateur stor gendibal">
+      <data key="d3">Orateur Stor Gendibal</data>
+    </node>
+    <node id="oratrice delarmi">
+      <data key="d3">Oratrice;Oratrice Delarmi</data>
+    </node>
+    <node id="pel">
+      <data key="d3">Pel</data>
+    </node>
+    <node id="pelorat">
+      <data key="d3">Pelorat</data>
+    </node>
+    <node id="plan seldon">
+      <data key="d3">Plan;Plan Seldon</data>
+    </node>
+    <node id="premier">
+      <data key="d3">Premier</data>
+    </node>
+    <node id="premier orateur">
+      <data key="d3">Premier Orateur</data>
+    </node>
+    <node id="premier radiant">
+      <data key="d3">Premier Radiant</data>
+    </node>
+    <node id="premiers orateurs">
+      <data key="d3">Orateurs;Premiers;Premiers Orateurs</data>
+    </node>
+    <node id="reposée">
+      <data key="d3">Reposée</data>
+    </node>
+    <node id="reste">
+      <data key="d3">Reste</data>
+    </node>
+    <node id="seconde fondation">
+      <data key="d3">Seconde;Seconde Fondation</data>
+    </node>
+    <node id="seldon">
+      <data key="d3">Seldon</data>
+    </node>
+    <node id="shandess">
+      <data key="d3">Shandess</data>
+    </node>
+    <node id="sotayn quintesetz abt">
+      <data key="d3">Abt;Quintesetz;SOTAYN QUINTESETZ ABT</data>
+    </node>
+    <node id="stor gendibal">
+      <data key="d3">Stor Gendibal</data>
+    </node>
+    <node id="sura novi">
+      <data key="d3">Novi;Sura;Sura Novi</data>
+    </node>
+    <node id="terminus">
+      <data key="d3">Terminus</data>
+    </node>
+    <node id="thoobing">
+      <data key="d3">Thoobing</data>
+    </node>
+    <node id="trev">
+      <data key="d3">Trev</data>
+    </node>
+    <node id="trevize">
+      <data key="d3">Trevize</data>
+    </node>
+    <node id="vaisseau">
+      <data key="d3">Vaisseau</data>
+    </node>
+    <node id="vieil empire">
+      <data key="d3">Vieil Empire</data>
+    </node>
+    <edge source="apaisez seychelle" target="avez-vous">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="apaisez seychelle" target="cléon ii">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="apaisez seychelle" target="compor">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="apaisez seychelle" target="empire">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="apaisez seychelle" target="empire galactique">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="apaisez seychelle" target="fondation">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="apaisez seychelle" target="fondation foudroyee">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="apaisez seychelle" target="galaxie">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="apaisez seychelle" target="gaïa">
+      <data key="d4">30</data>
+    </edge>
+    <edge source="apaisez seychelle" target="gendibal">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="apaisez seychelle" target="golan trevize">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="apaisez seychelle" target="harlan branno">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="apaisez seychelle" target="janov">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="apaisez seychelle" target="janov pelorat">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="apaisez seychelle" target="joie">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="apaisez seychelle" target="liono kodell">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="apaisez seychelle" target="mulet">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="apaisez seychelle" target="orateur">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="apaisez seychelle" target="pelorat">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="apaisez seychelle" target="seconde fondation">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="apaisez seychelle" target="sotayn quintesetz abt">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="apaisez seychelle" target="sura novi">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="apaisez seychelle" target="terminus">
+      <data key="d4">14</data>
+    </edge>
+    <edge source="apaisez seychelle" target="thoobing">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="apaisez seychelle" target="trevize">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="apaisez seychelle" target="vaisseau">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="appelez-moi trevize" target="cléon ii">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="appelez-moi trevize" target="gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="appelez-moi trevize" target="joie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="appelez-moi trevize" target="pelorat">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="appelez-moi trevize" target="sotayn quintesetz abt">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="appelez-moi trevize" target="trev">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="appelez-moi trevize" target="trevize">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="avez-vous" target="compor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="avez-vous" target="galaxie">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="avez-vous" target="gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="avez-vous" target="gendibal">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="avez-vous" target="harlan branno">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="avez-vous" target="janov">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="avez-vous" target="karoll rufirant">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="avez-vous" target="liono kodell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="avez-vous" target="orateur">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="avez-vous" target="orateur gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="avez-vous" target="plan seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="avez-vous" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="avez-vous" target="sura novi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="avez-vous" target="trevize">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="bayta darell" target="galaxie">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="bayta darell" target="liono kodell">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="bayta darell" target="mulet">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="bayta darell" target="pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bayta darell" target="premiers orateurs">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bayta darell" target="seconde fondation">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="bayta darell" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bizarre" target="pelorat">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="bizarre" target="sotayn quintesetz abt">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bizarre" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cherchieur gendibal" target="gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cherchieur gendibal" target="karoll rufirant">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cherchieur gendibal" target="stor gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cherchieur gendibal" target="sura novi">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="compor">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="delarmi">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="cléon ii" target="empire">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="cléon ii" target="fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cléon ii" target="fondation foudroyee">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="franchement">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="galaxie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cléon ii" target="gaïa">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="cléon ii" target="gendibal">
+      <data key="d4">12</data>
+    </edge>
+    <edge source="cléon ii" target="harlan branno">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="joie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cléon ii" target="karoll rufirant">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cléon ii" target="liono kodell">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="cléon ii" target="orateur">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="orateur cheng">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="orateur gendibal">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="cléon ii" target="oratrice delarmi">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="pelorat">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="cléon ii" target="plan seldon">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="cléon ii" target="premier orateur">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="cléon ii" target="premiers orateurs">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="reste">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cléon ii" target="seconde fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="seldon">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="cléon ii" target="shandess">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cléon ii" target="sura novi">
+      <data key="d4">12</data>
+    </edge>
+    <edge source="cléon ii" target="terminus">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cléon ii" target="thoobing">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cléon ii" target="trev">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cléon ii" target="trevize">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="compor" target="ecoute">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="compor" target="empire">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="compor" target="fondation">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="compor" target="galaxie">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="compor" target="gaïa">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="compor" target="gendibal">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="compor" target="golan trevize">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="compor" target="harlan branno">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="compor" target="janov">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="compor" target="joie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="compor" target="liono kodell">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="compor" target="orateur">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="compor" target="pelorat">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="compor" target="plan seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="compor" target="seconde fondation">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="compor" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="compor" target="stor gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="compor" target="sura novi">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="compor" target="terminus">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="compor" target="trevize">
+      <data key="d4">33</data>
+    </edge>
+    <edge source="conseiller" target="golan trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="conseiller" target="liono kodell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="conseiller" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="conseiller compor" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="conseiller compor" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="conseiller trevize" target="harlan branno">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="conseiller trevize" target="orateur gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="conseiller trevize" target="plan seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="conseiller trevize" target="sura novi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="conseiller trevize" target="terminus">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="delarmi" target="fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="delarmi" target="fondation foudroyee">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="delarmi" target="fondation foudroyee karoll">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="delarmi" target="galaxie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="delarmi" target="gendibal">
+      <data key="d4">14</data>
+    </edge>
+    <edge source="delarmi" target="karoll rufirant">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="delarmi" target="orateur">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="delarmi" target="orateur gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="delarmi" target="oratrice delarmi">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="delarmi" target="pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="delarmi" target="plan seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="delarmi" target="premier orateur">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="delarmi" target="premiers orateurs">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="delarmi" target="seconde fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="delarmi" target="seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="delarmi" target="shandess">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="delarmi" target="trevize">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="dom" target="gaïa">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="dom" target="golan trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dom" target="janov">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="dom" target="joie">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="dom" target="pel">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dom" target="pelorat">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="dom" target="stor gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dom" target="terminus">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dom" target="trev">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="dom" target="trevize">
+      <data key="d4">14</data>
+    </edge>
+    <edge source="empire" target="empire galactique">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="empire" target="fondation">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="empire" target="fondation foudroyee">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="empire" target="galaxie">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire" target="gendibal">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire" target="golan trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire" target="hari seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire" target="harlan branno">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire" target="mulet">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="empire" target="orateur cheng">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire" target="orateur gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire" target="pelorat">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire" target="plan seldon">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="empire" target="premier orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire" target="premier radiant">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire" target="premiers orateurs">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire" target="seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire" target="sotayn quintesetz abt">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire" target="sura novi">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="empire" target="terminus">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="empire" target="trevize">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire galactique" target="fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="galaxie">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire galactique" target="gaïa">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire galactique" target="gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="harlan branno">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="liono kodell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="mulet">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire galactique" target="pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="plan seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="empire galactique" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="sura novi">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="empire galactique" target="terminus">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="empire galactique" target="trev">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="fondation foudroyée">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="franchement">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="galaxie">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="fondation" target="gaïa">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="fondation" target="gendibal">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="fondation" target="golan trevize">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fondation" target="hari seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fondation" target="harlan branno">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="fondation" target="janov">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="joie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="liono kodell">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="fondation" target="mulet">
+      <data key="d4">14</data>
+    </edge>
+    <edge source="fondation" target="orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="orateur gendibal">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="fondation" target="pelorat">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fondation" target="plan seldon">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="fondation" target="premier orateur">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="fondation" target="premiers orateurs">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation" target="seconde fondation">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="fondation" target="seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fondation" target="sotayn quintesetz abt">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="fondation" target="sura novi">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="fondation" target="terminus">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="fondation" target="thoobing">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="fondation" target="trevize">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="fondation foudroyee" target="galaxie">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fondation foudroyee" target="gaïa">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation foudroyee" target="gendibal">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fondation foudroyee" target="hari seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation foudroyee" target="orateur gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation foudroyee" target="pelorat">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fondation foudroyee" target="plan seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation foudroyee" target="premier">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation foudroyee" target="premier orateur">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="fondation foudroyee" target="premiers orateurs">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation foudroyee" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation foudroyee" target="stor gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation foudroyee" target="sura novi">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fondation foudroyee" target="terminus">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="fondation foudroyee" target="trevize">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="fondation foudroyee karoll" target="karoll rufirant">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation foudroyee trevize" target="gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation foudroyée" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="franchement" target="gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="franchement" target="golan trevize">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="franchement" target="janov">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="franchement" target="janov pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="franchement" target="orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="franchement" target="pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="franchement" target="premier orateur">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="franchement" target="thoobing">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="franchement" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="galaxie" target="gaïa">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="galaxie" target="gendibal">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="galaxie" target="golan trevize">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="galaxie" target="hari seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="galaxie" target="harlan branno">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="galaxie" target="janov">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="galaxie" target="joie">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="galaxie" target="liono kodell">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="galaxie" target="mulet">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="galaxie" target="orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="galaxie" target="orateur gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="galaxie" target="pelorat">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="galaxie" target="plan seldon">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="galaxie" target="premiers orateurs">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="galaxie" target="seconde fondation">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="galaxie" target="seldon">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="galaxie" target="sotayn quintesetz abt">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="galaxie" target="terminus">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="galaxie" target="trevize">
+      <data key="d4">12</data>
+    </edge>
+    <edge source="gaïa" target="gendibal">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="gaïa" target="golan trevize">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="gaïa" target="harlan branno">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="gaïa" target="janov">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="gaïa" target="joie">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="gaïa" target="liono kodell">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="gaïa" target="mulet">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="gaïa" target="orateur">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="gaïa" target="orateur gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="gaïa" target="pel">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="gaïa" target="pelorat">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="gaïa" target="plan seldon">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="gaïa" target="premier orateur">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="gaïa" target="premiers orateurs">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="gaïa" target="seconde fondation">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="gaïa" target="sotayn quintesetz abt">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="gaïa" target="stor gendibal">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="gaïa" target="sura novi">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="gaïa" target="terminus">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="gaïa" target="thoobing">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="gaïa" target="trev">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="gaïa" target="trevize">
+      <data key="d4">39</data>
+    </edge>
+    <edge source="gendibal" target="golan trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="gendibal" target="hari seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="gendibal" target="harlan branno">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="gendibal" target="karoll">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="gendibal" target="karoll rufirant">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="gendibal" target="orateur">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="gendibal" target="orateur cheng">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="gendibal" target="orateur gendibal">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="gendibal" target="oratrice delarmi">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="gendibal" target="pelorat">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="gendibal" target="plan seldon">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="gendibal" target="premier orateur">
+      <data key="d4">51</data>
+    </edge>
+    <edge source="gendibal" target="premier radiant">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="gendibal" target="premiers orateurs">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="gendibal" target="seconde fondation">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="gendibal" target="seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="gendibal" target="shandess">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="gendibal" target="stor gendibal">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="gendibal" target="sura novi">
+      <data key="d4">34</data>
+    </edge>
+    <edge source="gendibal" target="terminus">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="gendibal" target="trevize">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="golan trevize" target="harlan branno">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="golan trevize" target="janov">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="golan trevize" target="janov pelorat">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="golan trevize" target="joie">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="golan trevize" target="liono kodell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="golan trevize" target="mulet">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="golan trevize" target="pelorat">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="golan trevize" target="plan seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="golan trevize" target="premier orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="golan trevize" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="golan trevize" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="golan trevize" target="terminus">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="golan trevize" target="trevize">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="hari seldon" target="harlan branno">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="pelorat">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="hari seldon" target="plan seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="hari seldon" target="premier orateur">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="hari seldon" target="seconde fondation">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="hari seldon" target="terminus">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="hari seldon" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="harlan branno" target="liono kodell">
+      <data key="d4">12</data>
+    </edge>
+    <edge source="harlan branno" target="mulet">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="harlan branno" target="munn li compor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="harlan branno" target="orateur gendibal">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="harlan branno" target="pelorat">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="harlan branno" target="plan seldon">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="harlan branno" target="seconde fondation">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="harlan branno" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="harlan branno" target="stor gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="harlan branno" target="sura novi">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="harlan branno" target="terminus">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="harlan branno" target="trev">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="harlan branno" target="trevize">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="janov" target="joie">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="janov" target="pel">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="janov" target="pelorat">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="janov" target="stor gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="janov" target="terminus">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="janov" target="trev">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="janov" target="trevize">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="janov pelorat" target="pelorat">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="janov pelorat" target="terminus">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="janov pelorat" target="trevize">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="joie" target="orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="joie" target="pel">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="joie" target="pelorat">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="joie" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="joie" target="sura novi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="joie" target="terminus">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="joie" target="trev">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="joie" target="trevize">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="karoll" target="karoll rufirant">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="karoll rufirant" target="stor gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="karoll rufirant" target="sura novi">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="liono kodell" target="mulet">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="liono kodell" target="munn li compor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="liono kodell" target="pelorat">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="liono kodell" target="plan seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="liono kodell" target="seconde fondation">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="liono kodell" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="liono kodell" target="sura novi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="liono kodell" target="terminus">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="liono kodell" target="thoobing">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="liono kodell" target="trevize">
+      <data key="d4">12</data>
+    </edge>
+    <edge source="mettons" target="terminus">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="mulet" target="pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="mulet" target="plan seldon">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="mulet" target="premier orateur">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="mulet" target="premiers orateurs">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="mulet" target="seconde fondation">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="mulet" target="seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="mulet" target="sotayn quintesetz abt">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="mulet" target="terminus">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="mulet" target="trev">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="mulet" target="trevize">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="munn li compor" target="pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="munn li compor" target="terminus">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="munn li compor" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="orateur" target="orateur gendibal">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="orateur" target="oratrice delarmi">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="orateur" target="plan seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="orateur" target="premier orateur">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="orateur" target="premiers orateurs">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="orateur" target="seconde fondation">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="orateur" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="orateur" target="shandess">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="orateur" target="sura novi">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="orateur" target="terminus">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="orateur" target="trevize">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="orateur cheng" target="premier orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="orateur gendibal" target="oratrice delarmi">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="orateur gendibal" target="premier orateur">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="orateur gendibal" target="premier radiant">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="orateur gendibal" target="premiers orateurs">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="orateur gendibal" target="shandess">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="orateur gendibal" target="sura novi">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="orateur gendibal" target="terminus">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="orateur gendibal" target="trevize">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="oratrice delarmi" target="premier orateur">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="oratrice delarmi" target="premiers orateurs">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="oratrice delarmi" target="seconde fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="oratrice delarmi" target="shandess">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="oratrice delarmi" target="sura novi">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="pel" target="pelorat">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="pel" target="sura novi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="pel" target="trev">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="pel" target="trevize">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="pelorat" target="premier orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="pelorat" target="seconde fondation">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="pelorat" target="seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="pelorat" target="sotayn quintesetz abt">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="pelorat" target="terminus">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="pelorat" target="trev">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="pelorat" target="trevize">
+      <data key="d4">75</data>
+    </edge>
+    <edge source="plan seldon" target="premier orateur">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="plan seldon" target="premier radiant">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="plan seldon" target="premiers orateurs">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="plan seldon" target="seconde fondation">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="plan seldon" target="seldon">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="plan seldon" target="shandess">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="plan seldon" target="sura novi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="plan seldon" target="terminus">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="plan seldon" target="trevize">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="premier" target="premiers orateurs">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="premier orateur" target="premier radiant">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="premier orateur" target="premiers orateurs">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="premier orateur" target="seconde fondation">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="premier orateur" target="seldon">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="premier orateur" target="shandess">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="premier orateur" target="stor gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="premier orateur" target="terminus">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="premier orateur" target="trevize">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="premier radiant" target="shandess">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="premiers orateurs" target="seconde fondation">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="premiers orateurs" target="seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="premiers orateurs" target="stor gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="premiers orateurs" target="sura novi">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="premiers orateurs" target="trevize">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="reposée" target="sura novi">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="reste" target="sura novi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="seconde fondation" target="seldon">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="seconde fondation" target="shandess">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="seconde fondation" target="sura novi">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="seconde fondation" target="terminus">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="seconde fondation" target="trevize">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="seldon" target="shandess">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="seldon" target="stor gendibal">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="seldon" target="terminus">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="seldon" target="trevize">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="shandess" target="stor gendibal">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="sotayn quintesetz abt" target="terminus">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="sotayn quintesetz abt" target="trevize">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="stor gendibal" target="sura novi">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="stor gendibal" target="trev">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="stor gendibal" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="sura novi" target="terminus">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="sura novi" target="vaisseau">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="sura novi" target="vieil empire">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="terminus" target="thoobing">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="terminus" target="trevize">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="thoobing" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="trev" target="trevize">
+      <data key="d4">6</data>
+    </edge>
+    <data key="d0">231</data>
+    <data key="d1">2626</data>
+    <data key="d2">Fondation_foudroyée_impaires.pdf</data>
+  </graph>
+</graphml>

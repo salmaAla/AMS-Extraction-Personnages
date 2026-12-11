@@ -1,0 +1,790 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d3" for="node" attr.name="names" attr.type="string" />
+  <key id="d2" for="graph" attr.name="source" attr.type="string" />
+  <key id="d1" for="graph" attr.name="occurrences" attr.type="long" />
+  <key id="d0" for="graph" attr.name="pages_source" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="arcadia darell">
+      <data key="d3">Arcadia;Arcadia Darell</data>
+    </node>
+    <node id="bail channis">
+      <data key="d3">Bail Channis</data>
+    </node>
+    <node id="bayta darell">
+      <data key="d3">Bayta Darell</data>
+    </node>
+    <node id="bel riose">
+      <data key="d3">Bel Riose</data>
+    </node>
+    <node id="channis">
+      <data key="d3">Channis</data>
+    </node>
+    <node id="commission seldon">
+      <data key="d3">Commission Seldon</data>
+    </node>
+    <node id="dame">
+      <data key="d3">Dame</data>
+    </node>
+    <node id="dame cailla">
+      <data key="d3">Dame Cailla</data>
+    </node>
+    <node id="dame callia">
+      <data key="d3">Callia;Dame Callia</data>
+    </node>
+    <node id="darell">
+      <data key="d3">Darell;Docteur Darell</data>
+    </node>
+    <node id="dirige">
+      <data key="d3">Dirige</data>
+    </node>
+    <node id="dixyl">
+      <data key="d3">Dixyl</data>
+    </node>
+    <node id="dépourvu">
+      <data key="d3">Dépourvu</data>
+    </node>
+    <node id="ebling mis">
+      <data key="d3">Ebling Mis;Mis</data>
+    </node>
+    <node id="elvett semic">
+      <data key="d3">Elvett;Elvett Semic;Semic</data>
+    </node>
+    <node id="empire galactique">
+      <data key="d3">Empire;Empire Galactique</data>
+    </node>
+    <node id="han pritcher">
+      <data key="d3">Han Pritcher;Pritcher</data>
+    </node>
+    <node id="hari seldon">
+      <data key="d3">Hari Seldon</data>
+    </node>
+    <node id="homir">
+      <data key="d3">Homir</data>
+    </node>
+    <node id="homir munn">
+      <data key="d3">Homir Munn</data>
+    </node>
+    <node id="hortnir munn">
+      <data key="d3">Hortnir Munn</data>
+    </node>
+    <node id="ii">
+      <data key="d3">II</data>
+    </node>
+    <node id="kalgan">
+      <data key="d3">Kalgan</data>
+    </node>
+    <node id="kleise">
+      <data key="d3">Kleise</data>
+    </node>
+    <node id="lev meirus">
+      <data key="d3">Lev Meirus;Meirus</data>
+    </node>
+    <node id="maman">
+      <data key="d3">Maman</data>
+    </node>
+    <node id="montrez-moi">
+      <data key="d3">Montrez-moi</data>
+    </node>
+    <node id="mulet">
+      <data key="d3">MULET;Mulet</data>
+    </node>
+    <node id="munn">
+      <data key="d3">Munn</data>
+    </node>
+    <node id="oncle homir">
+      <data key="d3">Oncle Homir</data>
+    </node>
+    <node id="papa">
+      <data key="d3">Papa</data>
+    </node>
+    <node id="partie bail channis">
+      <data key="d3">PARTIE BAIL CHANNIS</data>
+    </node>
+    <node id="pelleas anthor">
+      <data key="d3">Anthor;Pelleas;Pelleas Anthor</data>
+    </node>
+    <node id="plan">
+      <data key="d3">Plan</data>
+    </node>
+    <node id="plan sel">
+      <data key="d3">Plan Sel</data>
+    </node>
+    <node id="plan seldon">
+      <data key="d3">Plan Seldon</data>
+    </node>
+    <node id="preem palver">
+      <data key="d3">Palver;Preem Palver</data>
+    </node>
+    <node id="premier orateur">
+      <data key="d3">Orateur;Premier;Premier Orateur</data>
+    </node>
+    <node id="propre plan">
+      <data key="d3">Propre Plan</data>
+    </node>
+    <node id="seconde fondation">
+      <data key="d3">Fondation;Seconde;Seconde Fondation</data>
+    </node>
+    <node id="seldon">
+      <data key="d3">Seldon</data>
+    </node>
+    <node id="stellin">
+      <data key="d3">Stellin</data>
+    </node>
+    <node id="stettin">
+      <data key="d3">Seigneur Stettin;Stettin</data>
+    </node>
+    <node id="toran darell">
+      <data key="d3">Toran Darell</data>
+    </node>
+    <node id="trantor">
+      <data key="d3">Trantor</data>
+    </node>
+    <node id="turbor">
+      <data key="d3">Turbor</data>
+    </node>
+    <edge source="arcadia darell" target="dame callia">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="arcadia darell" target="darell">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="arcadia darell" target="dirige">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="arcadia darell" target="elvett semic">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="arcadia darell" target="homir">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="arcadia darell" target="hortnir munn">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="arcadia darell" target="ii">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="arcadia darell" target="kalgan">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="arcadia darell" target="maman">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="arcadia darell" target="mulet">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="arcadia darell" target="munn">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="arcadia darell" target="oncle homir">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="arcadia darell" target="papa">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="arcadia darell" target="pelleas anthor">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="arcadia darell" target="plan">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="arcadia darell" target="plan seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="arcadia darell" target="preem palver">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="arcadia darell" target="premier orateur">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="arcadia darell" target="seconde fondation">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="arcadia darell" target="trantor">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="arcadia darell" target="turbor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bail channis" target="han pritcher">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="bail channis" target="ii">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="bail channis" target="mulet">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="bail channis" target="premier orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bail channis" target="seconde fondation">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="bayta darell" target="trantor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bel riose" target="empire galactique">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bel riose" target="plan seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bel riose" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="channis" target="han pritcher">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="channis" target="ii">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="channis" target="mulet">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="channis" target="plan">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="channis" target="premier orateur">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="channis" target="seconde fondation">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="channis" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="channis" target="trantor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="commission seldon" target="ebling mis">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dame" target="premier orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dame cailla" target="lev meirus">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dame cailla" target="stettin">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dame callia" target="darell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dame callia" target="empire galactique">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dame callia" target="homir">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dame callia" target="ii">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="dame callia" target="kalgan">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="dame callia" target="lev meirus">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="dame callia" target="maman">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dame callia" target="mulet">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="dame callia" target="munn">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="dame callia" target="pelleas anthor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dame callia" target="plan seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="dame callia" target="premier orateur">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="dame callia" target="seconde fondation">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="dame callia" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dame callia" target="stettin">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="darell" target="dirige">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="darell" target="elvett semic">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="darell" target="homir">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="darell" target="homir munn">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="darell" target="ii">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="darell" target="kalgan">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="darell" target="kleise">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="darell" target="mulet">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="darell" target="munn">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="darell" target="pelleas anthor">
+      <data key="d4">31</data>
+    </edge>
+    <edge source="darell" target="plan seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="darell" target="premier orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="darell" target="propre plan">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="darell" target="seconde fondation">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="darell" target="trantor">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="darell" target="turbor">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="dirige" target="elvett semic">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dirige" target="homir munn">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dirige" target="kalgan">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="dirige" target="mulet">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dirige" target="pelleas anthor">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="dixyl" target="ii">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ebling mis" target="han pritcher">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ebling mis" target="mulet">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="ebling mis" target="premier orateur">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ebling mis" target="seconde fondation">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="elvett semic" target="kalgan">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="elvett semic" target="kleise">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="elvett semic" target="mulet">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="elvett semic" target="munn">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="elvett semic" target="pelleas anthor">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="elvett semic" target="seconde fondation">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="elvett semic" target="turbor">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire galactique" target="han pritcher">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="hari seldon">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="empire galactique" target="ii">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="empire galactique" target="kalgan">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="empire galactique" target="mulet">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="empire galactique" target="plan">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="plan seldon">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="empire galactique" target="seconde fondation">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="empire galactique" target="seldon">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="empire galactique" target="trantor">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="han pritcher" target="ii">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="han pritcher" target="mulet">
+      <data key="d4">12</data>
+    </edge>
+    <edge source="han pritcher" target="seconde fondation">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="hari seldon" target="homir munn">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="kalgan">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="hari seldon" target="pelleas anthor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="plan">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="hari seldon" target="plan seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="seconde fondation">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="hari seldon" target="seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="hari seldon" target="trantor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="homir" target="homir munn">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="homir" target="ii">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="homir" target="kalgan">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="homir" target="mulet">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="homir" target="munn">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="homir" target="pelleas anthor">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="homir" target="seconde fondation">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="homir" target="stettin">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="homir" target="trantor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="homir munn" target="kalgan">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="homir munn" target="kleise">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="homir munn" target="mulet">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="homir munn" target="pelleas anthor">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="homir munn" target="plan seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="homir munn" target="seconde fondation">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="homir munn" target="seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="homir munn" target="stettin">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="hortnir munn" target="maman">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ii" target="kalgan">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ii" target="maman">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ii" target="montrez-moi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ii" target="mulet">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="ii" target="munn">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ii" target="papa">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ii" target="pelleas anthor">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="ii" target="plan">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ii" target="plan seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ii" target="preem palver">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ii" target="premier orateur">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="ii" target="propre plan">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ii" target="seconde fondation">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="ii" target="seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ii" target="trantor">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ii" target="turbor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="kalgan" target="maman">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="kalgan" target="mulet">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="kalgan" target="munn">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="kalgan" target="pelleas anthor">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="kalgan" target="plan seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="kalgan" target="premier orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="kalgan" target="seconde fondation">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="kalgan" target="stettin">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="kalgan" target="trantor">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="kalgan" target="turbor">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="kleise" target="mulet">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="kleise" target="munn">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="kleise" target="pelleas anthor">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="kleise" target="seconde fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="kleise" target="turbor">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="lev meirus" target="premier orateur">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="lev meirus" target="stettin">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="maman" target="montrez-moi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="maman" target="papa">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="maman" target="preem palver">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="maman" target="premier orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="maman" target="seconde fondation">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="maman" target="trantor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="montrez-moi" target="papa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="montrez-moi" target="premier orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="mulet" target="munn">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="mulet" target="oncle homir">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="mulet" target="partie bail channis">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="mulet" target="pelleas anthor">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="mulet" target="plan">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="mulet" target="plan seldon">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="mulet" target="premier orateur">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="mulet" target="seconde fondation">
+      <data key="d4">37</data>
+    </edge>
+    <edge source="mulet" target="stettin">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="mulet" target="trantor">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="munn" target="pelleas anthor">
+      <data key="d4">14</data>
+    </edge>
+    <edge source="munn" target="plan">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="munn" target="seconde fondation">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="munn" target="stettin">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="munn" target="trantor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="munn" target="turbor">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="papa" target="preem palver">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="papa" target="seconde fondation">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="papa" target="trantor">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="partie bail channis" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="pelleas anthor" target="seconde fondation">
+      <data key="d4">14</data>
+    </edge>
+    <edge source="pelleas anthor" target="seldon">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="pelleas anthor" target="trantor">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="pelleas anthor" target="turbor">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="plan" target="plan seldon">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="plan" target="premier orateur">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="plan" target="seconde fondation">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="plan" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="plan" target="trantor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="plan sel" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="plan seldon" target="premier orateur">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="plan seldon" target="seconde fondation">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="plan seldon" target="seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="preem palver" target="premier orateur">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="preem palver" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="premier orateur" target="propre plan">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="premier orateur" target="seconde fondation">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="premier orateur" target="stettin">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="premier orateur" target="trantor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="seconde fondation" target="seldon">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="seconde fondation" target="stettin">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="seconde fondation" target="trantor">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="seconde fondation" target="turbor">
+      <data key="d4">6</data>
+    </edge>
+    <data key="d0">120</data>
+    <data key="d1">1214</data>
+    <data key="d2">Seconde_Fondation_impaires.pdf</data>
+  </graph>
+</graphml>

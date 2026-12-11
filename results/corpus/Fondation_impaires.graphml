@@ -1,0 +1,796 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d3" for="node" attr.name="names" attr.type="string" />
+  <key id="d2" for="graph" attr.name="source" attr.type="string" />
+  <key id="d1" for="graph" attr.name="occurrences" attr.type="long" />
+  <key id="d0" for="graph" attr.name="pages_source" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="ankor jael">
+      <data key="d3">Ankor Jael;Jael</data>
+    </node>
+    <node id="anselme haut rodric">
+      <data key="d3">Anselme Haut Rodric</data>
+    </node>
+    <node id="aporat">
+      <data key="d3">Aporat</data>
+    </node>
+    <node id="attendez">
+      <data key="d3">Attendez</data>
+    </node>
+    <node id="building hardin">
+      <data key="d3">Building Hardin</data>
+    </node>
+    <node id="cassandre seldon">
+      <data key="d3">Cassandre;Cassandre Seldon</data>
+    </node>
+    <node id="celui-ci">
+      <data key="d3">Celui-ci</data>
+    </node>
+    <node id="commodore asper">
+      <data key="d3">Asper;Commodore;Commodore Asper</data>
+    </node>
+    <node id="dorwin">
+      <data key="d3">Dorwin</data>
+    </node>
+    <node id="empire galactique">
+      <data key="d3">Empire;Empire Galactique</data>
+    </node>
+    <node id="ere galactique">
+      <data key="d3">Ere;Ere Galactique</data>
+    </node>
+    <node id="eskel gorov">
+      <data key="d3">Eskel Gorov;Gorov</data>
+    </node>
+    <node id="espace">
+      <data key="d3">Espace</data>
+    </node>
+    <node id="esprit galactique">
+      <data key="d3">Esprit;Esprit Galactique</data>
+    </node>
+    <node id="fondation">
+      <data key="d3">Fondation</data>
+    </node>
+    <node id="gaal dornick">
+      <data key="d3">Dornick;Gaal;Gaal Dornick</data>
+    </node>
+    <node id="gorm">
+      <data key="d3">Gorm</data>
+    </node>
+    <node id="hardin">
+      <data key="d3">Hardin;Maire Hardin</data>
+    </node>
+    <node id="hari seldon">
+      <data key="d3">HARI SELDON;Hari Seldon</data>
+    </node>
+    <node id="haut rodric">
+      <data key="d3">Haut Rodric</data>
+    </node>
+    <node id="hober mallow">
+      <data key="d3">Hober Mallow;Mallow</data>
+    </node>
+    <node id="ii">
+      <data key="d3">II</data>
+    </node>
+    <node id="jaim twer">
+      <data key="d3">Jaim;Jaim Twer;Twer</data>
+    </node>
+    <node id="jorane sutt">
+      <data key="d3">Jorane Sutt</data>
+    </node>
+    <node id="jord fara">
+      <data key="d3">Fara;Jord Fara</data>
+    </node>
+    <node id="jord parma">
+      <data key="d3">Jord Parma;Parma</data>
+    </node>
+    <node id="korell">
+      <data key="d3">Korell</data>
+    </node>
+    <node id="lefkin">
+      <data key="d3">Lefkin</data>
+    </node>
+    <node id="lepold ier">
+      <data key="d3">Ier;Lepold;Lepold Ier</data>
+    </node>
+    <node id="lewis bort">
+      <data key="d3">Bort;Lewis Bort</data>
+    </node>
+    <node id="lewis pirenne">
+      <data key="d3">Lewis Pirenne;Pirenne</data>
+    </node>
+    <node id="limmar ponyets">
+      <data key="d3">Limmar Ponyets;Ponyets</data>
+    </node>
+    <node id="marchand eskel">
+      <data key="d3">Marchand;Maître Marchand;Maître Marchand Eskel</data>
+    </node>
+    <node id="onum barr">
+      <data key="d3">Barr;Onum Barr</data>
+    </node>
+    <node id="parfait">
+      <data key="d3">Parfait</data>
+    </node>
+    <node id="quatre royaumes">
+      <data key="d3">QUATRE ROYAUMES;Quatre Royaumes;Royaumes</data>
+    </node>
+    <node id="restez">
+      <data key="d3">Restez</data>
+    </node>
+    <node id="salvor hardin">
+      <data key="d3">Salvor Hardin</data>
+    </node>
+    <node id="sef sermak">
+      <data key="d3">Sef Sermak;Sermak</data>
+    </node>
+    <node id="seldon">
+      <data key="d3">Docteur Seldon;SELDON;Seldon</data>
+    </node>
+    <node id="sutt">
+      <data key="d3">Sutt</data>
+    </node>
+    <node id="tenez">
+      <data key="d3">Tenez</data>
+    </node>
+    <node id="tinter">
+      <data key="d3">Tinter</data>
+    </node>
+    <node id="tomas sutt">
+      <data key="d3">Tomas Sutt</data>
+    </node>
+    <node id="verisof">
+      <data key="d3">Verisof</data>
+    </node>
+    <node id="wienis">
+      <data key="d3">Wienis</data>
+    </node>
+    <node id="yohan lee">
+      <data key="d3">Lee;Yohan Lee</data>
+    </node>
+    <edge source="ankor jael" target="empire galactique">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ankor jael" target="fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ankor jael" target="hober mallow">
+      <data key="d4">14</data>
+    </edge>
+    <edge source="ankor jael" target="ii">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ankor jael" target="jorane sutt">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ankor jael" target="korell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ankor jael" target="seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ankor jael" target="sutt">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ankor jael" target="tenez">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="anselme haut rodric" target="hardin">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="anselme haut rodric" target="lewis pirenne">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="aporat" target="espace">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="aporat" target="esprit galactique">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="aporat" target="lefkin">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="aporat" target="wienis">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="attendez" target="empire galactique">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="attendez" target="fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="attendez" target="hardin">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="attendez" target="hober mallow">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="attendez" target="ii">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="attendez" target="lewis bort">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="attendez" target="marchand eskel">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="attendez" target="sef sermak">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="attendez" target="seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="attendez" target="wienis">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="building hardin" target="ii">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="building hardin" target="jorane sutt">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="building hardin" target="sutt">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="cassandre seldon" target="gaal dornick">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="cassandre seldon" target="hari seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="cassandre seldon" target="ii">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="cassandre seldon" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="celui-ci" target="ii">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="celui-ci" target="limmar ponyets">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="celui-ci" target="sef sermak">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="commodore asper" target="empire galactique">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="commodore asper" target="fondation">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="commodore asper" target="hober mallow">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="commodore asper" target="ii">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="commodore asper" target="jaim twer">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="commodore asper" target="korell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="commodore asper" target="marchand eskel">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="commodore asper" target="sutt">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="commodore asper" target="tenez">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dorwin" target="empire galactique">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="dorwin" target="hardin">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="dorwin" target="ii">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dorwin" target="lewis pirenne">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="dorwin" target="sutt">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dorwin" target="tomas sutt">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="ere galactique">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="eskel gorov">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="espace">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="fondation">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="empire galactique" target="gaal dornick">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire galactique" target="hardin">
+      <data key="d4">14</data>
+    </edge>
+    <edge source="empire galactique" target="hari seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire galactique" target="hober mallow">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire galactique" target="ii">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="korell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="lepold ier">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="empire galactique" target="lewis pirenne">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="empire galactique" target="limmar ponyets">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="quatre royaumes">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="empire galactique" target="sutt">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="empire galactique" target="verisof">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ere galactique" target="fondation">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ere galactique" target="hari seldon">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="eskel gorov" target="fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="eskel gorov" target="ii">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="eskel gorov" target="limmar ponyets">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="eskel gorov" target="marchand eskel">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="espace" target="fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="espace" target="hardin">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="espace" target="hari seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="espace" target="lefkin">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="espace" target="lewis pirenne">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="espace" target="limmar ponyets">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="espace" target="parfait">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="espace" target="sef sermak">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="espace" target="verisof">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="espace" target="wienis">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="espace" target="yohan lee">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="esprit galactique" target="fondation">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="esprit galactique" target="hober mallow">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="esprit galactique" target="jaim twer">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="esprit galactique" target="jord parma">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="esprit galactique" target="lepold ier">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="esprit galactique" target="limmar ponyets">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="esprit galactique" target="verisof">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="esprit galactique" target="wienis">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation" target="gorm">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation" target="hardin">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="fondation" target="hari seldon">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="fondation" target="haut rodric">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="hober mallow">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="fondation" target="ii">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fondation" target="jord fara">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation" target="jord parma">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation" target="korell">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="fondation" target="lepold ier">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="fondation" target="lewis bort">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="lewis pirenne">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fondation" target="limmar ponyets">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation" target="marchand eskel">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="fondation" target="parfait">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="quatre royaumes">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation" target="salvor hardin">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation" target="sef sermak">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation" target="seldon">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="fondation" target="sutt">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation" target="wienis">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="fondation" target="yohan lee">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="gaal dornick" target="hari seldon">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="gaal dornick" target="ii">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="gaal dornick" target="lepold ier">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="gaal dornick" target="seldon">
+      <data key="d4">27</data>
+    </edge>
+    <edge source="gorm" target="limmar ponyets">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="gorm" target="marchand eskel">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hardin" target="hari seldon">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="hardin" target="haut rodric">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hardin" target="hober mallow">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hardin" target="ii">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="hardin" target="jaim twer">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hardin" target="jord fara">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="hardin" target="lepold ier">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="hardin" target="lewis bort">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="hardin" target="lewis pirenne">
+      <data key="d4">20</data>
+    </edge>
+    <edge source="hardin" target="parfait">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hardin" target="quatre royaumes">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hardin" target="salvor hardin">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="hardin" target="sef sermak">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="hardin" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hardin" target="sutt">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hardin" target="tenez">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="hardin" target="verisof">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="hardin" target="wienis">
+      <data key="d4">14</data>
+    </edge>
+    <edge source="hardin" target="yohan lee">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="hari seldon" target="hober mallow">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="ii">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="jord fara">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="korell">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="lepold ier">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="salvor hardin">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="seldon">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="hari seldon" target="sutt">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="wienis">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hari seldon" target="yohan lee">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="haut rodric" target="lewis pirenne">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="haut rodric" target="tenez">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hober mallow" target="jaim twer">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="hober mallow" target="jorane sutt">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="hober mallow" target="jord parma">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="hober mallow" target="korell">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="hober mallow" target="marchand eskel">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="hober mallow" target="onum barr">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="hober mallow" target="parfait">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="hober mallow" target="quatre royaumes">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hober mallow" target="restez">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hober mallow" target="salvor hardin">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hober mallow" target="seldon">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="hober mallow" target="sutt">
+      <data key="d4">24</data>
+    </edge>
+    <edge source="hober mallow" target="tenez">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="hober mallow" target="tinter">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ii" target="jaim twer">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ii" target="jorane sutt">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ii" target="jord fara">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ii" target="limmar ponyets">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ii" target="marchand eskel">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ii" target="sef sermak">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ii" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ii" target="sutt">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ii" target="yohan lee">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="jaim twer" target="jord parma">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="jaim twer" target="marchand eskel">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="jaim twer" target="seldon">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="jaim twer" target="sutt">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="jaim twer" target="tinter">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="jaim twer" target="verisof">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="jorane sutt" target="sutt">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="jord fara" target="lewis pirenne">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="korell" target="salvor hardin">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="korell" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="korell" target="sutt">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="korell" target="tenez">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="lefkin" target="wienis">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="lepold ier" target="verisof">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="lepold ier" target="wienis">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="lewis bort" target="salvor hardin">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="lewis bort" target="sef sermak">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="lewis pirenne" target="salvor hardin">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="limmar ponyets" target="marchand eskel">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="limmar ponyets" target="salvor hardin">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="limmar ponyets" target="tenez">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="marchand eskel" target="parfait">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="marchand eskel" target="sutt">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="marchand eskel" target="tinter">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="onum barr" target="parfait">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="parfait" target="sutt">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="parfait" target="yohan lee">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="quatre royaumes" target="salvor hardin">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="quatre royaumes" target="sef sermak">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="quatre royaumes" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="salvor hardin" target="sef sermak">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="salvor hardin" target="yohan lee">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="sef sermak" target="seldon">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="sef sermak" target="yohan lee">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="seldon" target="sutt">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="seldon" target="yohan lee">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="tenez" target="verisof">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="tenez" target="wienis">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="verisof" target="wienis">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="verisof" target="yohan lee">
+      <data key="d4">2</data>
+    </edge>
+    <data key="d0">108</data>
+    <data key="d1">1033</data>
+    <data key="d2">Fondation_impaires.pdf</data>
+  </graph>
+</graphml>

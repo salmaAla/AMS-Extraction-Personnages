@@ -40,11 +40,9 @@ Dans la deuxième version, j'ai ajouté un référentiel par livre pour retrouve
 | src/pipeline.py | Enchaînement des étapes de traitement |
 | src/referentiel.py | Construction du référentiel de personnages par livre |
 | src/validation.py | Vérification des positions et de la cohérence des données |
-| generer_json.py | Script utilisé lors de la première version |
 | generer_json_v2.py | Génération des résultats de la deuxième version |
 | ressources/antidictionnaire.txt | Liste des mots à exclure |
 
-Le fichier main.py correspond au travail réalisé précédemment sur les n-grammes.
 
 ## Format intermédiaire
 
@@ -71,7 +69,7 @@ Depuis la racine du projet, il faut exécuter la commande suivante :
 
 Les 37 fichiers JSON sont générés dans le dossier intermediate_v2.
 
-Les résultats de la première version sont conservés dans le dossier intermediate. Le code ayant évolué depuis leur génération, ces fichiers servent de référence pour la comparaison.
+Les résultats de la première version servent de référence pour la comparaison. Les fichiers de cette version ne sont pas inclus dans ce dépôt.
 
 ## Résultats
 

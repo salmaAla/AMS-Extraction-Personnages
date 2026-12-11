@@ -1,0 +1,946 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d4" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d3" for="node" attr.name="names" attr.type="string" />
+  <key id="d2" for="graph" attr.name="source" attr.type="string" />
+  <key id="d1" for="graph" attr.name="occurrences" attr.type="long" />
+  <key id="d0" for="graph" attr.name="pages_source" attr.type="long" />
+  <graph edgedefault="undirected">
+    <node id="absolument">
+      <data key="d3">Absolument</data>
+    </node>
+    <node id="ancien">
+      <data key="d3">Ancien</data>
+    </node>
+    <node id="attendez">
+      <data key="d3">Attendez</data>
+    </node>
+    <node id="bander">
+      <data key="d3">Bander;Maître Bander</data>
+    </node>
+    <node id="comporellon ii">
+      <data key="d3">Comporellon;Comporellon II;II</data>
+    </node>
+    <node id="conseiller">
+      <data key="d3">Conseiller</data>
+    </node>
+    <node id="conseiller golan trevize">
+      <data key="d3">Conseiller Golan Trevize</data>
+    </node>
+    <node id="conseiller trevize">
+      <data key="d3">Conseiller Trevize</data>
+    </node>
+    <node id="daneel">
+      <data key="d3">Daneel</data>
+    </node>
+    <node id="dom">
+      <data key="d3">Dom</data>
+    </node>
+    <node id="ecoutez">
+      <data key="d3">Ecoutez</data>
+    </node>
+    <node id="empire galactique">
+      <data key="d3">Empire;Empire Galactique</data>
+    </node>
+    <node id="etes-vous">
+      <data key="d3">Etes-vous</data>
+    </node>
+    <node id="evidemment">
+      <data key="d3">Evidemment</data>
+    </node>
+    <node id="fallom">
+      <data key="d3">Fallom;Maître Fallom</data>
+    </node>
+    <node id="far star">
+      <data key="d3">Far Star</data>
+    </node>
+    <node id="fondation">
+      <data key="d3">FONDATION;Fondation</data>
+    </node>
+    <node id="fondation cinquième partie">
+      <data key="d3">FONDATION CINQUIÈME PARTIE</data>
+    </node>
+    <node id="fondation foundation">
+      <data key="d3">FONDATION Foundation</data>
+    </node>
+    <node id="fondation pelorat">
+      <data key="d3">FONDATION Pelorat</data>
+    </node>
+    <node id="fondation trevize">
+      <data key="d3">FONDATION Trevize</data>
+    </node>
+    <node id="galaxia">
+      <data key="d3">Galaxia</data>
+    </node>
+    <node id="gaïa">
+      <data key="d3">Gaïa</data>
+    </node>
+    <node id="golan">
+      <data key="d3">Golan</data>
+    </node>
+    <node id="golan trevize">
+      <data key="d3">Golan Trevize</data>
+    </node>
+    <node id="harlan branno">
+      <data key="d3">Branno;Harlan Branno</data>
+    </node>
+    <node id="hiroko">
+      <data key="d3">Hiroko;Mademoiselle Hiroko</data>
+    </node>
+    <node id="important">
+      <data key="d3">Important</data>
+    </node>
+    <node id="isolats">
+      <data key="d3">Isolats</data>
+    </node>
+    <node id="janov pelorat">
+      <data key="d3">Janov;Janov Pelorat</data>
+    </node>
+    <node id="jemby">
+      <data key="d3">Jemby</data>
+    </node>
+    <node id="joie">
+      <data key="d3">Joie</data>
+    </node>
+    <node id="kendray">
+      <data key="d3">Kendray;Monsieur Kendray</data>
+    </node>
+    <node id="laissez-moi">
+      <data key="d3">Laissez-moi</data>
+    </node>
+    <node id="madame joie">
+      <data key="d3">Madame Joie</data>
+    </node>
+    <node id="mademoiselle joie">
+      <data key="d3">Mademoiselle Joie</data>
+    </node>
+    <node id="mitza lizalor">
+      <data key="d3">Lizalor;Mitza;Mitza Lizalor</data>
+    </node>
+    <node id="oh">
+      <data key="d3">Oh</data>
+    </node>
+    <node id="partie">
+      <data key="d3">PARTIE</data>
+    </node>
+    <node id="partie gaïa">
+      <data key="d3">PARTIE GAÏA</data>
+    </node>
+    <node id="pel">
+      <data key="d3">Pel</data>
+    </node>
+    <node id="pelorat">
+      <data key="d3">Docteur Pelorat;Pelorat</data>
+    </node>
+    <node id="possède-t-elle">
+      <data key="d3">Possède-t-elle</data>
+    </node>
+    <node id="quinze">
+      <data key="d3">Quinze</data>
+    </node>
+    <node id="seconde fondation">
+      <data key="d3">Seconde;Seconde Fondation</data>
+    </node>
+    <node id="solarien">
+      <data key="d3">Solarien</data>
+    </node>
+    <node id="trevize">
+      <data key="d3">Trevize</data>
+    </node>
+    <node id="trevize gaïa">
+      <data key="d3">Trevize Gaïa</data>
+    </node>
+    <node id="vasil deniador">
+      <data key="d3">Deniador;Vasil Deniador</data>
+    </node>
+    <node id="voyez-vous">
+      <data key="d3">Voyez-vous</data>
+    </node>
+    <edge source="absolument" target="daneel">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="absolument" target="etes-vous">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="absolument" target="fallom">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="absolument" target="fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="absolument" target="gaïa">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="absolument" target="janov pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="absolument" target="joie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="absolument" target="mitza lizalor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="absolument" target="pel">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="absolument" target="pelorat">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="absolument" target="trevize">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="ancien" target="comporellon ii">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ancien" target="dom">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ancien" target="fondation">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="ancien" target="gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ancien" target="golan trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ancien" target="janov pelorat">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ancien" target="mitza lizalor">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ancien" target="pelorat">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ancien" target="trevize">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="ancien" target="vasil deniador">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="attendez" target="fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="attendez" target="gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="attendez" target="janov pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="attendez" target="joie">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="attendez" target="pelorat">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="attendez" target="trevize">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="bander" target="comporellon ii">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="bander" target="fallom">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="bander" target="fondation">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="bander" target="fondation trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bander" target="golan">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bander" target="jemby">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="bander" target="joie">
+      <data key="d4">27</data>
+    </edge>
+    <edge source="bander" target="pel">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="bander" target="pelorat">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="bander" target="solarien">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="bander" target="trevize">
+      <data key="d4">40</data>
+    </edge>
+    <edge source="comporellon ii" target="conseiller">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="comporellon ii" target="daneel">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="comporellon ii" target="empire galactique">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="comporellon ii" target="evidemment">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="comporellon ii" target="fallom">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="comporellon ii" target="far star">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="comporellon ii" target="fondation">
+      <data key="d4">16</data>
+    </edge>
+    <edge source="comporellon ii" target="fondation trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="comporellon ii" target="gaïa">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="comporellon ii" target="golan">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="comporellon ii" target="harlan branno">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="comporellon ii" target="hiroko">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="comporellon ii" target="important">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="comporellon ii" target="janov pelorat">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="comporellon ii" target="jemby">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="comporellon ii" target="joie">
+      <data key="d4">29</data>
+    </edge>
+    <edge source="comporellon ii" target="kendray">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="comporellon ii" target="mitza lizalor">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="comporellon ii" target="pel">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="comporellon ii" target="pelorat">
+      <data key="d4">21</data>
+    </edge>
+    <edge source="comporellon ii" target="solarien">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="comporellon ii" target="trevize">
+      <data key="d4">45</data>
+    </edge>
+    <edge source="comporellon ii" target="vasil deniador">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="comporellon ii" target="voyez-vous">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="conseiller" target="conseiller golan trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="conseiller" target="fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="conseiller" target="fondation trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="conseiller" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="conseiller" target="vasil deniador">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="conseiller golan trevize" target="fondation">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="conseiller golan trevize" target="trevize">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="conseiller trevize" target="fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="daneel" target="etes-vous">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="daneel" target="fallom">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="daneel" target="fondation">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="daneel" target="galaxia">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="daneel" target="gaïa">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="daneel" target="golan trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="daneel" target="jemby">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="daneel" target="joie">
+      <data key="d4">14</data>
+    </edge>
+    <edge source="daneel" target="oh">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="daneel" target="pelorat">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="daneel" target="trevize">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="dom" target="fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dom" target="gaïa">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="dom" target="joie">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="dom" target="pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="dom" target="trevize">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="ecoutez" target="fallom">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="ecoutez" target="fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ecoutez" target="gaïa">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ecoutez" target="golan">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ecoutez" target="jemby">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ecoutez" target="joie">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="ecoutez" target="kendray">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="ecoutez" target="pelorat">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="ecoutez" target="trevize">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="empire galactique" target="far star">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="fondation">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="empire galactique" target="galaxia">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="empire galactique" target="golan">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="joie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="empire galactique" target="trevize">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="empire galactique" target="voyez-vous">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="etes-vous" target="fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="etes-vous" target="gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="etes-vous" target="joie">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="etes-vous" target="pelorat">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="etes-vous" target="trevize">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="etes-vous" target="vasil deniador">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="evidemment" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="evidemment" target="vasil deniador">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fallom" target="fondation">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="fallom" target="galaxia">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fallom" target="gaïa">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fallom" target="golan">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fallom" target="golan trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fallom" target="hiroko">
+      <data key="d4">22</data>
+    </edge>
+    <edge source="fallom" target="janov pelorat">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="fallom" target="jemby">
+      <data key="d4">13</data>
+    </edge>
+    <edge source="fallom" target="joie">
+      <data key="d4">122</data>
+    </edge>
+    <edge source="fallom" target="laissez-moi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fallom" target="oh">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fallom" target="pel">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="fallom" target="pelorat">
+      <data key="d4">29</data>
+    </edge>
+    <edge source="fallom" target="solarien">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fallom" target="trevize">
+      <data key="d4">59</data>
+    </edge>
+    <edge source="far star" target="fondation">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="far star" target="gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="far star" target="joie">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="far star" target="kendray">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="far star" target="partie">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="far star" target="pelorat">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="far star" target="trevize">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="fondation" target="fondation trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="galaxia">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fondation" target="gaïa">
+      <data key="d4">22</data>
+    </edge>
+    <edge source="fondation" target="golan">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="fondation" target="harlan branno">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation" target="hiroko">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="fondation" target="isolats">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="janov pelorat">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="fondation" target="jemby">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="fondation" target="joie">
+      <data key="d4">49</data>
+    </edge>
+    <edge source="fondation" target="kendray">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="fondation" target="laissez-moi">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="fondation" target="mademoiselle joie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="mitza lizalor">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="fondation" target="oh">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="partie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="pel">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="fondation" target="pelorat">
+      <data key="d4">36</data>
+    </edge>
+    <edge source="fondation" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="solarien">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="trevize">
+      <data key="d4">77</data>
+    </edge>
+    <edge source="fondation" target="trevize gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation" target="vasil deniador">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="fondation foundation" target="partie gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation pelorat" target="gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation pelorat" target="joie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="fondation trevize" target="trevize">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="galaxia" target="gaïa">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="galaxia" target="golan">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="galaxia" target="janov pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="galaxia" target="joie">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="galaxia" target="laissez-moi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="galaxia" target="pelorat">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="galaxia" target="trevize">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="gaïa" target="golan">
+      <data key="d4">12</data>
+    </edge>
+    <edge source="gaïa" target="golan trevize">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="gaïa" target="harlan branno">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="gaïa" target="isolats">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="gaïa" target="janov pelorat">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="gaïa" target="joie">
+      <data key="d4">80</data>
+    </edge>
+    <edge source="gaïa" target="laissez-moi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="gaïa" target="oh">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="gaïa" target="partie gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="gaïa" target="pel">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="gaïa" target="pelorat">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="gaïa" target="quinze">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="gaïa" target="seconde fondation">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="gaïa" target="trevize">
+      <data key="d4">81</data>
+    </edge>
+    <edge source="golan" target="janov pelorat">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="golan" target="joie">
+      <data key="d4">23</data>
+    </edge>
+    <edge source="golan" target="laissez-moi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="golan" target="mitza lizalor">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="golan" target="oh">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="golan" target="partie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="golan" target="pelorat">
+      <data key="d4">42</data>
+    </edge>
+    <edge source="golan" target="trevize">
+      <data key="d4">25</data>
+    </edge>
+    <edge source="golan" target="voyez-vous">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="golan trevize" target="harlan branno">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="golan trevize" target="janov pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="golan trevize" target="joie">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="golan trevize" target="partie gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="golan trevize" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="harlan branno" target="joie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="harlan branno" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hiroko" target="janov pelorat">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="hiroko" target="joie">
+      <data key="d4">19</data>
+    </edge>
+    <edge source="hiroko" target="madame joie">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="hiroko" target="pel">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="hiroko" target="pelorat">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="hiroko" target="trevize">
+      <data key="d4">18</data>
+    </edge>
+    <edge source="important" target="joie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="important" target="vasil deniador">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="isolats" target="joie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="isolats" target="trevize">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="janov pelorat" target="joie">
+      <data key="d4">27</data>
+    </edge>
+    <edge source="janov pelorat" target="laissez-moi">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="janov pelorat" target="oh">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="janov pelorat" target="partie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="janov pelorat" target="pel">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="janov pelorat" target="pelorat">
+      <data key="d4">36</data>
+    </edge>
+    <edge source="janov pelorat" target="trevize">
+      <data key="d4">42</data>
+    </edge>
+    <edge source="janov pelorat" target="vasil deniador">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="janov pelorat" target="voyez-vous">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="jemby" target="joie">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="jemby" target="oh">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="jemby" target="pel">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="jemby" target="pelorat">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="jemby" target="trevize">
+      <data key="d4">7</data>
+    </edge>
+    <edge source="joie" target="kendray">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="joie" target="laissez-moi">
+      <data key="d4">3</data>
+    </edge>
+    <edge source="joie" target="mitza lizalor">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="joie" target="oh">
+      <data key="d4">5</data>
+    </edge>
+    <edge source="joie" target="partie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="joie" target="pel">
+      <data key="d4">28</data>
+    </edge>
+    <edge source="joie" target="pelorat">
+      <data key="d4">117</data>
+    </edge>
+    <edge source="joie" target="quinze">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="joie" target="solarien">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="joie" target="trevize">
+      <data key="d4">220</data>
+    </edge>
+    <edge source="joie" target="trevize gaïa">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="joie" target="vasil deniador">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="joie" target="voyez-vous">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="kendray" target="mademoiselle joie">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="kendray" target="pelorat">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="kendray" target="trevize">
+      <data key="d4">10</data>
+    </edge>
+    <edge source="laissez-moi" target="pelorat">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="laissez-moi" target="trevize">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="madame joie" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="mitza lizalor" target="pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="mitza lizalor" target="trevize">
+      <data key="d4">15</data>
+    </edge>
+    <edge source="oh" target="pel">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="oh" target="pelorat">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="oh" target="possède-t-elle">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="oh" target="trevize">
+      <data key="d4">4</data>
+    </edge>
+    <edge source="partie" target="pelorat">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="partie" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="pel" target="pelorat">
+      <data key="d4">11</data>
+    </edge>
+    <edge source="pel" target="trevize">
+      <data key="d4">17</data>
+    </edge>
+    <edge source="pelorat" target="possède-t-elle">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="pelorat" target="solarien">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="pelorat" target="trevize">
+      <data key="d4">169</data>
+    </edge>
+    <edge source="pelorat" target="vasil deniador">
+      <data key="d4">6</data>
+    </edge>
+    <edge source="pelorat" target="voyez-vous">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="possède-t-elle" target="trevize">
+      <data key="d4">2</data>
+    </edge>
+    <edge source="quinze" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="seconde fondation" target="trevize">
+      <data key="d4">1</data>
+    </edge>
+    <edge source="solarien" target="trevize">
+      <data key="d4">9</data>
+    </edge>
+    <edge source="trevize" target="vasil deniador">
+      <data key="d4">8</data>
+    </edge>
+    <edge source="trevize" target="voyez-vous">
+      <data key="d4">2</data>
+    </edge>
+    <data key="d0">246</data>
+    <data key="d1">2666</data>
+    <data key="d2">Terre_et_Fondation_impaires.pdf</data>
+  </graph>
+</graphml>

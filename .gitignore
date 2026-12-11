@@ -4,5 +4,5 @@ __MACOSX/
 .venv_ancien/
 __pycache__/
 *.pyc
-corpus/
+/corpus/
 reseaux-de-personnages-de-fondation-session-4/
