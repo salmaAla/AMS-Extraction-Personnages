@@ -17,7 +17,7 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 ```
 
-Les versions de NetworkX et pypdf sont fixées dans `requirements.txt`. La V10 a été vérifiée sous Python 3.13.5 ; les 25 tests de la V6 avaient aussi été exécutés sous Python 3.14.7 sur le Mac de Sabrina.
+Les versions de NetworkX et pypdf sont fixées dans `requirements.txt`. La V10 a été vérifiée sous Python 3.13.5 ; les 25 tests de la V6 avaient aussi été exécutés sous Python 3.14.7.
 
 ## Données d'entrée
 
