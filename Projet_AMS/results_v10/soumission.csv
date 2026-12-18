@@ -1,0 +1,2239 @@
+ID,graphml
+paf0,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""alban wellis"">
+      <data key=""d0"">Lieutenant Alban Wellis;Wellis</data>
+    </node>
+    <node id=""chetter hummin"">
+      <data key=""d0"">Demerzel;Eto Demerzel;Hummin</data>
+    </node>
+    <node id=""cl&#233;on"">
+      <data key=""d0"">CL&#201;ON Ier;Cl&#233;on;L&#8217;Empereur;Sire;empereur Cl&#233;on;l&#8217;Empereur</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari Seldon;Seldon</data>
+    </node>
+    <edge source=""alban wellis"" target=""chetter hummin"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""alban wellis"" target=""cl&#233;on"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""alban wellis"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""cl&#233;on"">
+      <data key=""d1"">13</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""hari seldon"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""hari seldon"">
+      <data key=""d1"">18</data>
+    </edge>
+  </graph>
+</graphml>"
+paf1,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""alem"">
+      <data key=""d0"">Alem</data>
+    </node>
+    <node id=""chetter hummin"">
+      <data key=""d0"">Demerzel;Hummin</data>
+    </node>
+    <node id=""cl&#233;on"">
+      <data key=""d0"">Cl&#233;on Ier;l&#8217;Empereur</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari Seldon;Seldon</data>
+    </node>
+    <node id=""marbie"">
+      <data key=""d0"">Marbie</data>
+    </node>
+    <edge source=""alem"" target=""chetter hummin"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""alem"" target=""hari seldon"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""alem"" target=""marbie"">
+      <data key=""d1"">9</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""cl&#233;on"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""hari seldon"">
+      <data key=""d1"">17</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""marbie"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""hari seldon"" target=""marbie"">
+      <data key=""d1"">1</data>
+    </edge>
+  </graph>
+</graphml>"
+paf2,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""chetter hummin"">
+      <data key=""d0"">Chetter Hummin;Demerzel;Hummin</data>
+    </node>
+    <node id=""cl&#233;on"">
+      <data key=""d0"">L&#8217;Empereur;l&#8217;Empereur</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari Seldon;Seldon</data>
+    </node>
+    <edge source=""chetter hummin"" target=""cl&#233;on"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""hari seldon"">
+      <data key=""d1"">9</data>
+    </edge>
+  </graph>
+</graphml>"
+paf3,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""chetter hummin"">
+      <data key=""d0"">Chetter;Chetter Hummin;Demerzel;Hummin</data>
+    </node>
+    <node id=""cl&#233;on"">
+      <data key=""d0"">Cl&#233;on;L&#8217;Empereur;Sire;l&#8217;Empereur</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">DORS;Dors;Dors Venabili;VENABILI;professeur Venabili</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari;Hari Seldon;Seldon;docteur Seldon</data>
+    </node>
+    <node id=""mannix iv"">
+      <data key=""d0"">Le Maire de Kan</data>
+    </node>
+    <edge source=""chetter hummin"" target=""cl&#233;on"">
+      <data key=""d1"">11</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""dors venabili"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""hari seldon"">
+      <data key=""d1"">13</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""mannix iv"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""mannix iv"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">6</data>
+    </edge>
+  </graph>
+</graphml>"
+paf4,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""chetter hummin"">
+      <data key=""d0"">Hummin</data>
+    </node>
+    <node id=""clowzia"">
+      <data key=""d0"">Clowzia</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors;Dors Venabili</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari;Hari Seldon;Seldon</data>
+    </node>
+    <node id=""jenarr leggen"">
+      <data key=""d0"">Jenarr Leggen;Leggen;docteur Leggen</data>
+    </node>
+    <node id=""kiangtow randa"">
+      <data key=""d0"">Kiangtow Randa</data>
+    </node>
+    <node id=""lisung randa"">
+      <data key=""d0"">Lisung;Lisung Randa;Randa</data>
+    </node>
+    <edge source=""chetter hummin"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""clowzia"" target=""hari seldon"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""clowzia"" target=""jenarr leggen"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""dors venabili"" target=""lisung randa"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""hari seldon"" target=""jenarr leggen"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""hari seldon"" target=""kiangtow randa"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""hari seldon"" target=""lisung randa"">
+      <data key=""d1"">6</data>
+    </edge>
+  </graph>
+</graphml>"
+paf5,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""benastra"">
+      <data key=""d0"">Benastra;docteur Benastra</data>
+    </node>
+    <node id=""clowzia"">
+      <data key=""d0"">Clowzia</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Docteur Venabili;Dors;Dors Venabili;docteur Venabili</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari;Hari Seldon;Seldon;docteur Hari Seldon;docteur Seldon</data>
+    </node>
+    <node id=""jenarr leggen"">
+      <data key=""d0"">JENARR;Jenarr;Jenarr Leggen;LEGGEN;Leggen;docteur Leggen</data>
+    </node>
+    <edge source=""benastra"" target=""dors venabili"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""benastra"" target=""hari seldon"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""benastra"" target=""jenarr leggen"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""clowzia"" target=""dors venabili"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""clowzia"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""clowzia"" target=""jenarr leggen"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">8</data>
+    </edge>
+    <edge source=""dors venabili"" target=""jenarr leggen"">
+      <data key=""d1"">8</data>
+    </edge>
+    <edge source=""hari seldon"" target=""jenarr leggen"">
+      <data key=""d1"">6</data>
+    </edge>
+  </graph>
+</graphml>"
+paf6,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""chetter hummin"">
+      <data key=""d0"">Demerzel;Eto Demerzel;Hummin</data>
+    </node>
+    <node id=""cl&#233;on"">
+      <data key=""d0"">Cl&#233;on</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors;Dors Venabili</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari;Hari Seldon;Seldon</data>
+    </node>
+    <node id=""jenarr leggen"">
+      <data key=""d0"">Leggen;docteur Leggen</data>
+    </node>
+    <node id=""mannix iv"">
+      <data key=""d0"">le Maire de Kan</data>
+    </node>
+    <node id=""randa"">
+      <data key=""d0"">Randa</data>
+    </node>
+    <edge source=""chetter hummin"" target=""dors venabili"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""hari seldon"">
+      <data key=""d1"">12</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""jenarr leggen"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""randa"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""mannix iv"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">15</data>
+    </edge>
+    <edge source=""dors venabili"" target=""jenarr leggen"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""hari seldon"" target=""jenarr leggen"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""hari seldon"" target=""mannix iv"">
+      <data key=""d1"">2</data>
+    </edge>
+  </graph>
+</graphml>"
+paf7,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""chetter hummin"">
+      <data key=""d0"">Hummin;barbare Chetter Hummin</data>
+    </node>
+    <node id=""clowzia"">
+      <data key=""d0"">Clowzia</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors;Dors Venabili</data>
+    </node>
+    <node id=""goutte-de-pluie"">
+      <data key=""d0"">Goutte-de- Pluie</data>
+    </node>
+    <node id=""goutte-de-pluie quarante-cinq"">
+      <data key=""d0"">Goutte-de-Pluie Quarante- cinq;Goutte-de-Pluie Quarante-cinq;Quarante-cinq</data>
+    </node>
+    <node id=""goutte-de-pluie quarante-trois"">
+      <data key=""d0"">Goutte-de-Pluie Quarante-trois;Quarante-trois</data>
+    </node>
+    <node id=""grisnuage"">
+      <data key=""d0"">Grisnuage</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari;Hari Seldon;Seldon;barbare Seldon</data>
+    </node>
+    <node id=""levanian"">
+      <data key=""d0"">Endor Levanian;monsieur Levanian</data>
+    </node>
+    <node id=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d0"">MA&#206;TRE-DU-SOLEIL QUATORZE;Ma&#238;tre- du-Soleil;Ma&#238;tre-du- Soleil;Ma&#238;tre-du-Soleil;Ma&#238;tre-du-Soleil Quatorze</data>
+    </node>
+    <edge source=""chetter hummin"" target=""levanian"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""clowzia"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""goutte-de-pluie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""goutte-de-pluie quarante-cinq"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""goutte-de-pluie quarante-trois"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""grisnuage"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">14</data>
+    </edge>
+    <edge source=""dors venabili"" target=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""goutte-de-pluie"" target=""goutte-de-pluie quarante-trois"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""goutte-de-pluie quarante-cinq"" target=""goutte-de-pluie quarante-trois"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""goutte-de-pluie quarante-cinq"" target=""hari seldon"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""goutte-de-pluie quarante-trois"" target=""hari seldon"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""grisnuage"" target=""hari seldon"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""grisnuage"" target=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""hari seldon"" target=""levanian"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""hari seldon"" target=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d1"">5</data>
+    </edge>
+  </graph>
+</graphml>"
+paf8,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""chetter hummin"">
+      <data key=""d0"">Chetter Hummin;Hummin</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors</data>
+    </node>
+    <node id=""goutte-de-pluie quarante-cinq"">
+      <data key=""d0"">Goutte-de-Pluie Quarante-cinq</data>
+    </node>
+    <node id=""goutte-de-pluie quarante-trois"">
+      <data key=""d0"">Goutte- de-Pluie Quarante-trois;Goutte-de-Pluie Quarante-trois</data>
+    </node>
+    <node id=""grisnuage"">
+      <data key=""d0"">Grisnuage</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari;Hari Seldon;Seldon</data>
+    </node>
+    <node id=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d0"">Ma&#238;tre-du-Soleil Quatorze</data>
+    </node>
+    <edge source=""chetter hummin"" target=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""goutte-de-pluie quarante-cinq"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""goutte-de-pluie quarante-trois"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""dors venabili"" target=""grisnuage"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">16</data>
+    </edge>
+    <edge source=""goutte-de-pluie quarante-cinq"" target=""goutte-de-pluie quarante-trois"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""goutte-de-pluie quarante-cinq"" target=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""goutte-de-pluie quarante-trois"" target=""hari seldon"">
+      <data key=""d1"">8</data>
+    </edge>
+    <edge source=""goutte-de-pluie quarante-trois"" target=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""grisnuage"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+  </graph>
+</graphml>"
+paf9,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors;Dors Venabili</data>
+    </node>
+    <node id=""goutte-de-pluie"">
+      <data key=""d0"">Goutte-de-Pluie</data>
+    </node>
+    <node id=""goutte-de-pluie quarante-cinq"">
+      <data key=""d0"">Goutte-de-Pluie Quarante-cinq</data>
+    </node>
+    <node id=""goutte-de-pluie quarante-trois"">
+      <data key=""d0"">Goutte-de-Pluie Quarante-trois</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari;Hari Seldon;Seldon</data>
+    </node>
+    <edge source=""dors venabili"" target=""goutte-de-pluie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""goutte-de-pluie quarante-cinq"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""goutte-de-pluie"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""goutte-de-pluie quarante-trois"" target=""hari seldon"">
+      <data key=""d1"">5</data>
+    </edge>
+  </graph>
+</graphml>"
+paf10,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""bande-c&#233;leste deux"">
+      <data key=""d0"">Bande-c&#233;leste Deux</data>
+    </node>
+    <node id=""chetter hummin"">
+      <data key=""d0"">Hummin</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors;Dors Venabili</data>
+    </node>
+    <node id=""goutte-de-pluie"">
+      <data key=""d0"">Goutte-de-Pluie</data>
+    </node>
+    <node id=""goutte-de-pluie quarante-cinq"">
+      <data key=""d0"">Goutte-de-Pluie Quarante- cinq;Goutte-de-Pluie Quarante-cinq</data>
+    </node>
+    <node id=""goutte-de-pluie quarante-trois"">
+      <data key=""d0"">Goutte-de-Pluie Quarante-trois</data>
+    </node>
+    <node id=""grand ancien"">
+      <data key=""d0"">le Grand Ancien</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari;Hari Seldon;Seldon</data>
+    </node>
+    <node id=""lissauer"">
+      <data key=""d0"">Lissauer</data>
+    </node>
+    <node id=""mentone"">
+      <data key=""d0"">Mentone</data>
+    </node>
+    <node id=""myc&#233;lium soixante-douze"">
+      <data key=""d0"">Myc&#233;lium;Myc&#233;lium Soixante-douze</data>
+    </node>
+    <node id=""novigor"">
+      <data key=""d0"">Novigor</data>
+    </node>
+    <edge source=""dors venabili"" target=""goutte-de-pluie"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""dors venabili"" target=""goutte-de-pluie quarante-trois"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""dors venabili"" target=""grand ancien"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">13</data>
+    </edge>
+    <edge source=""dors venabili"" target=""myc&#233;lium soixante-douze"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""goutte-de-pluie"" target=""goutte-de-pluie quarante-cinq"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""goutte-de-pluie"" target=""goutte-de-pluie quarante-trois"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""goutte-de-pluie quarante-cinq"" target=""goutte-de-pluie quarante-trois"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""goutte-de-pluie quarante-trois"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""grand ancien"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""hari seldon"" target=""myc&#233;lium soixante-douze"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""lissauer"" target=""mentone"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""lissauer"" target=""novigor"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""mentone"" target=""novigor"">
+      <data key=""d1"">1</data>
+    </edge>
+  </graph>
+</graphml>"
+paf11,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""bande-c&#233;leste deux"">
+      <data key=""d0"">Bande-c&#233;leste Deux</data>
+    </node>
+    <node id=""bendar"">
+      <data key=""d0"">Bendar</data>
+    </node>
+    <node id=""chetter hummin"">
+      <data key=""d0"">Chetter;Demerzel;Eto Demerzel;Hummin;barbare Hummin</data>
+    </node>
+    <node id=""cl&#233;on"">
+      <data key=""d0"">l&#8217;Empereur</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors;Dors Venabili;barbare Venabili;docteur Venabili</data>
+    </node>
+    <node id=""grand ancien"">
+      <data key=""d0"">Grand Ancien;Le Grand Ancien</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Barbare Seldon;Hari;Hari Seldon;Seldon;barbare Seldon</data>
+    </node>
+    <node id=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d0"">Ma&#238;tre-du-Soleil;Ma&#238;tre-du-Soleil Quatorze</data>
+    </node>
+    <node id=""myc&#233;lium soixante-douze"">
+      <data key=""d0"">Myc&#233;lium Soixante-douze</data>
+    </node>
+    <edge source=""bande-c&#233;leste deux"" target=""dors venabili"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""cl&#233;on"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""dors venabili"">
+      <data key=""d1"">7</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""grand ancien"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""hari seldon"">
+      <data key=""d1"">11</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""dors venabili"" target=""grand ancien"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">19</data>
+    </edge>
+    <edge source=""dors venabili"" target=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""myc&#233;lium soixante-douze"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""hari seldon"" target=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d1"">6</data>
+    </edge>
+    <edge source=""hari seldon"" target=""myc&#233;lium soixante-douze"">
+      <data key=""d1"">2</data>
+    </edge>
+  </graph>
+</graphml>"
+paf12,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""amaryl"">
+      <data key=""d0"">AMARYL;Amaryl;YUGO</data>
+    </node>
+    <node id=""anat bigell"">
+      <data key=""d0"">Anat Bigell</data>
+    </node>
+    <node id=""casilia tisalver"">
+      <data key=""d0"">Casilia;Casilia Tisalver;Ma&#238;tresse Tisalver</data>
+    </node>
+    <node id=""chetter hummin"">
+      <data key=""d0"">Demerzel;Hummin;Ma&#238;tre Hummin</data>
+    </node>
+    <node id=""cl&#233;on"">
+      <data key=""d0"">Cl&#233;on;L&#8217;Empereur;Sire;l&#8217;Empereur</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors;Dors Venabili;Ma&#238;tresse Venabili;docteur Venabili</data>
+    </node>
+    <node id=""goutte-de-pluie quarante-trois"">
+      <data key=""d0"">Goutte-de-Pluie Quarante-trois</data>
+    </node>
+    <node id=""grand ancien"">
+      <data key=""d0"">Le Grand Ancien;le Grand Ancien;le Maire de Mycog&#232;ne</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari;Hari Seldon;Ma&#238;tre Seldon;Seldon;docteur Seldon</data>
+    </node>
+    <node id=""jirad"">
+      <data key=""d0"">Jirad</data>
+    </node>
+    <node id=""lindor"">
+      <data key=""d0"">Hano Lindor;Lindor</data>
+    </node>
+    <node id=""mannix iv"">
+      <data key=""d0"">Le Maire de Kan</data>
+    </node>
+    <node id=""ma&#238;tre tisalver"">
+      <data key=""d0"">Tisalver</data>
+    </node>
+    <node id=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d0"">Ma&#238;tre-du-Soleil Quatorze</data>
+    </node>
+    <node id=""rittah"">
+      <data key=""d0"">M&#232;re Rittah</data>
+    </node>
+    <node id=""tisalver"">
+      <data key=""d0"">Tisalver</data>
+    </node>
+    <edge source=""amaryl"" target=""dors venabili"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""amaryl"" target=""hari seldon"">
+      <data key=""d1"">8</data>
+    </edge>
+    <edge source=""anat bigell"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""casilia tisalver"" target=""dors venabili"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""casilia tisalver"" target=""hari seldon"">
+      <data key=""d1"">12</data>
+    </edge>
+    <edge source=""casilia tisalver"" target=""jirad"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""casilia tisalver"" target=""ma&#238;tre tisalver"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""cl&#233;on"">
+      <data key=""d1"">15</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""hari seldon"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""dors venabili"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""grand ancien"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""hari seldon"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""mannix iv"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""tisalver"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">10</data>
+    </edge>
+    <edge source=""dors venabili"" target=""lindor"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""dors venabili"" target=""ma&#238;tre tisalver"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""dors venabili"" target=""tisalver"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""grand ancien"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""hari seldon"" target=""lindor"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""hari seldon"" target=""ma&#238;tre tisalver"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""hari seldon"" target=""tisalver"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""lindor"" target=""ma&#238;tre tisalver"">
+      <data key=""d1"">3</data>
+    </edge>
+  </graph>
+</graphml>"
+paf13,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""amaryl"">
+      <data key=""d0"">Yugo Amaryl</data>
+    </node>
+    <node id=""ba-lee"">
+      <data key=""d0"">Ba-Lee</data>
+    </node>
+    <node id=""casilia tisalver"">
+      <data key=""d0"">Casilia</data>
+    </node>
+    <node id=""chetter hummin"">
+      <data key=""d0"">Chetter Hummin;Demerzel;Hummin</data>
+    </node>
+    <node id=""cl&#233;on"">
+      <data key=""d0"">l&#8217;Empereur</data>
+    </node>
+    <node id=""da-nee"">
+      <data key=""d0"">Da-Nee</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors;Dors Venabili;Ma&#238;tresse Venabili</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari;Hari Seldon;Ma&#238;tre Seldon;Seldon</data>
+    </node>
+    <node id=""marron"">
+      <data key=""d0"">Marron</data>
+    </node>
+    <node id=""ma&#238;tre tisalver"">
+      <data key=""d0"">Tisalver</data>
+    </node>
+    <node id=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d0"">Ma&#238;tre-du-Soleil Quatorze</data>
+    </node>
+    <node id=""raych"">
+      <data key=""d0"">Raych</data>
+    </node>
+    <node id=""rittah"">
+      <data key=""d0"">M&#232;re Rittah</data>
+    </node>
+    <edge source=""ba-lee"" target=""da-nee"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""casilia tisalver"" target=""dors venabili"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""casilia tisalver"" target=""ma&#238;tre tisalver"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""cl&#233;on"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""dors venabili"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">19</data>
+    </edge>
+    <edge source=""dors venabili"" target=""marron"">
+      <data key=""d1"">6</data>
+    </edge>
+    <edge source=""dors venabili"" target=""ma&#238;tre tisalver"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""dors venabili"" target=""rittah"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""hari seldon"" target=""marron"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""hari seldon"" target=""ma&#238;tre tisalver"">
+      <data key=""d1"">6</data>
+    </edge>
+    <edge source=""hari seldon"" target=""raych"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""hari seldon"" target=""rittah"">
+      <data key=""d1"">8</data>
+    </edge>
+    <edge source=""raych"" target=""rittah"">
+      <data key=""d1"">2</data>
+    </edge>
+  </graph>
+</graphml>"
+paf14,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""amaryl"">
+      <data key=""d0"">Amaryl;Yugo Amaryl</data>
+    </node>
+    <node id=""casilia tisalver"">
+      <data key=""d0"">Ma&#238;tresse Tisalver</data>
+    </node>
+    <node id=""chetter hummin"">
+      <data key=""d0"">Demerzel;Hummin</data>
+    </node>
+    <node id=""cl&#233;on"">
+      <data key=""d0"">l&#8217;Empereur</data>
+    </node>
+    <node id=""davan"">
+      <data key=""d0"">DAVAN;Davan;Ma&#238;tre Davan</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors;Dors Venabili;Ma&#238;tresse Venabili</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari Seldon;Seldon</data>
+    </node>
+    <node id=""marlo tanto"">
+      <data key=""d0"">Marlo Tanto</data>
+    </node>
+    <node id=""marron"">
+      <data key=""d0"">Marron</data>
+    </node>
+    <node id=""ma&#238;tre tisalver"">
+      <data key=""d0"">Ma&#238;tre Tisalver;Tisalver</data>
+    </node>
+    <node id=""raych"">
+      <data key=""d0"">Raych</data>
+    </node>
+    <node id=""tisalver"">
+      <data key=""d0"">Tisalver</data>
+    </node>
+    <edge source=""amaryl"" target=""davan"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""amaryl"" target=""hari seldon"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""casilia tisalver"" target=""dors venabili"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""cl&#233;on"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""davan"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""davan"" target=""dors venabili"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""davan"" target=""hari seldon"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""davan"" target=""raych"">
+      <data key=""d1"">6</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">9</data>
+    </edge>
+    <edge source=""dors venabili"" target=""marlo tanto"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""marron"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""ma&#238;tre tisalver"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""dors venabili"" target=""raych"">
+      <data key=""d1"">8</data>
+    </edge>
+    <edge source=""hari seldon"" target=""ma&#238;tre tisalver"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""hari seldon"" target=""raych"">
+      <data key=""d1"">6</data>
+    </edge>
+    <edge source=""hari seldon"" target=""tisalver"">
+      <data key=""d1"">1</data>
+    </edge>
+  </graph>
+</graphml>"
+paf15,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""casilia tisalver"">
+      <data key=""d0"">Casilia Tisalver;Ma&#238;tresse Tisalver</data>
+    </node>
+    <node id=""chetter hummin"">
+      <data key=""d0"">Demerzel;Hummin</data>
+    </node>
+    <node id=""cl&#233;on"">
+      <data key=""d0"">L&#8217;Empereur;l&#8217;Empereur</data>
+    </node>
+    <node id=""davan"">
+      <data key=""d0"">Davan</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors;Dors Venabili</data>
+    </node>
+    <node id=""gebore astinwald"">
+      <data key=""d0"">Astinwald;Gebore Astinwald</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari;Hari Seldon;Ma&#238;tre Seldon;Seldon;docteur Seldon</data>
+    </node>
+    <node id=""maire dahl"">
+      <data key=""d0"">Maire de Dahl</data>
+    </node>
+    <node id=""mannix iv"">
+      <data key=""d0"">Maire de Kan;le Maire de Kan</data>
+    </node>
+    <node id=""marron"">
+      <data key=""d0"">Elgin Marron;Marron;sieur Marron</data>
+    </node>
+    <node id=""ma&#238;tre tisalver"">
+      <data key=""d0"">Tisalver</data>
+    </node>
+    <node id=""raych"">
+      <data key=""d0"">RAYCH;Raych</data>
+    </node>
+    <node id=""russ"">
+      <data key=""d0"">Lanel Russ;Russ</data>
+    </node>
+    <node id=""tisalver"">
+      <data key=""d0"">Tisalver</data>
+    </node>
+    <edge source=""casilia tisalver"" target=""dors venabili"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""casilia tisalver"" target=""russ"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""cl&#233;on"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""dors venabili"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""dors venabili"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""hari seldon"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""mannix iv"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""raych"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""davan"" target=""hari seldon"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""dors venabili"" target=""gebore astinwald"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">9</data>
+    </edge>
+    <edge source=""dors venabili"" target=""marron"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""dors venabili"" target=""raych"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""dors venabili"" target=""russ"">
+      <data key=""d1"">6</data>
+    </edge>
+    <edge source=""gebore astinwald"" target=""hari seldon"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""gebore astinwald"" target=""raych"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""gebore astinwald"" target=""russ"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""hari seldon"" target=""maire dahl"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""hari seldon"" target=""ma&#238;tre tisalver"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""hari seldon"" target=""raych"">
+      <data key=""d1"">8</data>
+    </edge>
+    <edge source=""hari seldon"" target=""russ"">
+      <data key=""d1"">9</data>
+    </edge>
+    <edge source=""ma&#238;tre tisalver"" target=""raych"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""raych"" target=""russ"">
+      <data key=""d1"">3</data>
+    </edge>
+  </graph>
+</graphml>"
+paf16,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""amaryl"">
+      <data key=""d0"">Yugo Amaryl</data>
+    </node>
+    <node id=""chetter hummin"">
+      <data key=""d0"">Chetter Hummin;Demerzel;Hummin</data>
+    </node>
+    <node id=""cl&#233;on"">
+      <data key=""d0"">l&#8217;Empereur</data>
+    </node>
+    <node id=""davan"">
+      <data key=""d0"">Davan</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors;dame Venabili;docteur Dors Venabili;docteur Venabili</data>
+    </node>
+    <node id=""emmer thalus"">
+      <data key=""d0"">Emmer Thalus;Thalus</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari;Hari Seldon;Ma&#238;tre Seldon;Seldon;docteur Hari Seldon;docteur Seldon</data>
+    </node>
+    <node id=""mannix iv"">
+      <data key=""d0"">Mannix;Mannix IV;le Maire</data>
+    </node>
+    <node id=""rachelle"">
+      <data key=""d0"">Rachelle</data>
+    </node>
+    <node id=""raych"">
+      <data key=""d0"">Raych</data>
+    </node>
+    <edge source=""amaryl"" target=""emmer thalus"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""dors venabili"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""hari seldon"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""rachelle"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""dors venabili"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""rachelle"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""davan"" target=""hari seldon"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""davan"" target=""raych"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""dors venabili"" target=""emmer thalus"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">17</data>
+    </edge>
+    <edge source=""dors venabili"" target=""mannix iv"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""dors venabili"" target=""rachelle"">
+      <data key=""d1"">8</data>
+    </edge>
+    <edge source=""dors venabili"" target=""raych"">
+      <data key=""d1"">15</data>
+    </edge>
+    <edge source=""emmer thalus"" target=""hari seldon"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""emmer thalus"" target=""raych"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""hari seldon"" target=""mannix iv"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""hari seldon"" target=""rachelle"">
+      <data key=""d1"">11</data>
+    </edge>
+    <edge source=""hari seldon"" target=""raych"">
+      <data key=""d1"">13</data>
+    </edge>
+    <edge source=""mannix iv"" target=""rachelle"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""rachelle"" target=""raych"">
+      <data key=""d1"">6</data>
+    </edge>
+  </graph>
+</graphml>"
+paf17,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""chetter hummin"">
+      <data key=""d0"">Chetter Hummin;Demerzel;Hummin</data>
+    </node>
+    <node id=""cl&#233;on"">
+      <data key=""d0"">Cl&#233;on;l&#8217;Empereur</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors;Dors Venabili;Venabili;dame Venabili;docteur Venabili</data>
+    </node>
+    <node id=""emmer thalus"">
+      <data key=""d0"">EMMER;THALUS;Thalus</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">Hari;Ma&#238;tre Seldon;Seldon;docteur Seldon</data>
+    </node>
+    <node id=""mannix iv"">
+      <data key=""d0"">Maire Mannix IV;Mannix;Mannix IV;le Maire</data>
+    </node>
+    <node id=""rachelle"">
+      <data key=""d0"">Rachelle;Rachelle Ire</data>
+    </node>
+    <node id=""raych"">
+      <data key=""d0"">Raych</data>
+    </node>
+    <edge source=""chetter hummin"" target=""cl&#233;on"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""dors venabili"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""hari seldon"">
+      <data key=""d1"">9</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""rachelle"">
+      <data key=""d1"">6</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""hari seldon"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""cl&#233;on"" target=""rachelle"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">11</data>
+    </edge>
+    <edge source=""dors venabili"" target=""mannix iv"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""dors venabili"" target=""rachelle"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""dors venabili"" target=""raych"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""hari seldon"" target=""mannix iv"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""hari seldon"" target=""rachelle"">
+      <data key=""d1"">8</data>
+    </edge>
+    <edge source=""hari seldon"" target=""raych"">
+      <data key=""d1"">6</data>
+    </edge>
+    <edge source=""mannix iv"" target=""rachelle"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""mannix iv"" target=""raych"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""rachelle"" target=""raych"">
+      <data key=""d1"">4</data>
+    </edge>
+  </graph>
+</graphml>"
+paf18,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""amaryl"">
+      <data key=""d0"">Yugo Amaryl</data>
+    </node>
+    <node id=""chetter hummin"">
+      <data key=""d0"">Daneel;Demerzel;Hummin</data>
+    </node>
+    <node id=""cl&#233;on"">
+      <data key=""d0"">Cl&#233;on</data>
+    </node>
+    <node id=""dors venabili"">
+      <data key=""d0"">Dors</data>
+    </node>
+    <node id=""hari seldon"">
+      <data key=""d0"">HARI;Hari;Hari Seldon;SELDON;Seldon</data>
+    </node>
+    <node id=""mannix iv"">
+      <data key=""d0"">Mannix;Mannix IV</data>
+    </node>
+    <node id=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d0"">Ma&#238;tre-du-Soleil Quatorze</data>
+    </node>
+    <node id=""rachelle"">
+      <data key=""d0"">Rachelle</data>
+    </node>
+    <node id=""raych"">
+      <data key=""d0"">Raych</data>
+    </node>
+    <node id=""rittah"">
+      <data key=""d0"">M&#232;re Rittah</data>
+    </node>
+    <node id=""tisalver"">
+      <data key=""d0"">Tisalver</data>
+    </node>
+    <edge source=""amaryl"" target=""raych"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""dors venabili"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""chetter hummin"" target=""hari seldon"">
+      <data key=""d1"">13</data>
+    </edge>
+    <edge source=""dors venabili"" target=""hari seldon"">
+      <data key=""d1"">10</data>
+    </edge>
+    <edge source=""dors venabili"" target=""raych"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""hari seldon"" target=""ma&#238;tre-du-soleil quatorze"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""hari seldon"" target=""raych"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""mannix iv"" target=""rachelle"">
+      <data key=""d1"">1</data>
+    </edge>
+  </graph>
+</graphml>"
+lca0,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel Olivaw</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Lije</data>
+    </node>
+    <node id=""jessie"">
+      <data key=""d0"">Jessie</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">Enderby;JULIUS ENDERBY;Julius</data>
+    </node>
+    <node id=""paul gerhard"">
+      <data key=""d0"">Paul</data>
+    </node>
+    <node id=""sammy"">
+      <data key=""d0"">R. Sammy</data>
+    </node>
+    <node id=""sarton"">
+      <data key=""d0"">Roj Nemennuh Sarton</data>
+    </node>
+    <node id=""simpson"">
+      <data key=""d0"">Simpson</data>
+    </node>
+    <node id=""vince barrett"">
+      <data key=""d0"">Vince;Vince Barrett</data>
+    </node>
+    <edge source=""elijah baley"" target=""julius enderby"">
+      <data key=""d1"">7</data>
+    </edge>
+    <edge source=""elijah baley"" target=""paul gerhard"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""sammy"" target=""simpson"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""sammy"" target=""vince barrett"">
+      <data key=""d1"">1</data>
+    </edge>
+  </graph>
+</graphml>"
+lca1,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel;R. Daneel Olivaw;monsieur Olivaw</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Elijah Baley</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">Enderby;Julius Enderby</data>
+    </node>
+    <node id=""sammy"">
+      <data key=""d0"">R. Sammy</data>
+    </node>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">8</data>
+    </edge>
+    <edge source=""elijah baley"" target=""julius enderby"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""elijah baley"" target=""sammy"">
+      <data key=""d1"">1</data>
+    </edge>
+  </graph>
+</graphml>"
+lca2,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""boris"">
+      <data key=""d0"">oncle Boris</data>
+    </node>
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Lije</data>
+    </node>
+    <edge source=""boris"" target=""elijah baley"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">3</data>
+    </edge>
+  </graph>
+</graphml>"
+lca3,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""ahab"">
+      <data key=""d0"">Ahab;roi Ahab</data>
+    </node>
+    <node id=""bentley baley"">
+      <data key=""d0"">Ben;Bentley;Bentley Baley</data>
+    </node>
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;Daneel Olivaw;Olivaw;R. Daneel;monsieur Olivaw</data>
+    </node>
+    <node id=""elie"">
+      <data key=""d0"">Elie</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Lije;Lije Baley</data>
+    </node>
+    <node id=""jessie"">
+      <data key=""d0"">Jessie</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">Julius Enderby</data>
+    </node>
+    <node id=""j&#233;horam"">
+      <data key=""d0"">J&#233;horam</data>
+    </node>
+    <node id=""j&#233;hu"">
+      <data key=""d0"">J&#233;hu</data>
+    </node>
+    <node id=""j&#233;zabel"">
+      <data key=""d0"">J&#233;zabel</data>
+    </node>
+    <node id=""naboth"">
+      <data key=""d0"">Naboth</data>
+    </node>
+    <node id=""papa"">
+      <data key=""d0"">Papa</data>
+    </node>
+    <edge source=""ahab"" target=""j&#233;horam"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""ahab"" target=""j&#233;zabel"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""bentley baley"" target=""daneel olivaw"">
+      <data key=""d1"">10</data>
+    </edge>
+    <edge source=""bentley baley"" target=""elijah baley"">
+      <data key=""d1"">12</data>
+    </edge>
+    <edge source=""bentley baley"" target=""jessie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""bentley baley"" target=""papa"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">9</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""jessie"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""papa"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elie"" target=""elijah baley"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""elie"" target=""j&#233;zabel"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""elijah baley"" target=""jessie"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""elijah baley"" target=""julius enderby"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""j&#233;zabel"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""elijah baley"" target=""naboth"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""papa"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""jessie"" target=""julius enderby"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""jessie"" target=""naboth"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""j&#233;horam"" target=""j&#233;hu"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""j&#233;horam"" target=""j&#233;zabel"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""j&#233;hu"" target=""j&#233;zabel"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""j&#233;zabel"" target=""naboth"">
+      <data key=""d1"">2</data>
+    </edge>
+  </graph>
+</graphml>"
+lca4,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""bentley baley"">
+      <data key=""d0"">Ben</data>
+    </node>
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel;monsieur Olivaw</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Lije</data>
+    </node>
+    <node id=""jessie"">
+      <data key=""d0"">Jessie</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">Enderby;Julius;Julius Enderby;commissaire Enderby</data>
+    </node>
+    <node id=""sarton"">
+      <data key=""d0"">Dr Sarton</data>
+    </node>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""jessie"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""julius enderby"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""sarton"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""elijah baley"" target=""jessie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""julius enderby"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""elijah baley"" target=""sarton"">
+      <data key=""d1"">2</data>
+    </edge>
+  </graph>
+</graphml>"
+lca5,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""bentley baley"">
+      <data key=""d0"">Bentley</data>
+    </node>
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel Olivaw</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah Baley;Lije</data>
+    </node>
+    <node id=""jessie"">
+      <data key=""d0"">Jessie</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">Enderby;Julius Enderby</data>
+    </node>
+    <edge source=""bentley baley"" target=""jessie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""jessie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""jessie"">
+      <data key=""d1"">6</data>
+    </edge>
+    <edge source=""elijah baley"" target=""julius enderby"">
+      <data key=""d1"">8</data>
+    </edge>
+  </graph>
+</graphml>"
+lca6,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel;R. Daneel Olivaw</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Lije;monsieur Baley</data>
+    </node>
+    <node id=""han fastolfe"">
+      <data key=""d0"">Dr Fastolfe;Dr Han Fastolfe;Fastolfe</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">Enderby</data>
+    </node>
+    <node id=""sammy"">
+      <data key=""d0"">R. Sammy</data>
+    </node>
+    <node id=""sarton"">
+      <data key=""d0"">Dr Sarton</data>
+    </node>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">11</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""han fastolfe"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""julius enderby"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""elijah baley"" target=""han fastolfe"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""elijah baley"" target=""julius enderby"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""elijah baley"" target=""sarton"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""han fastolfe"" target=""julius enderby"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""julius enderby"" target=""sarton"">
+      <data key=""d1"">2</data>
+    </edge>
+  </graph>
+</graphml>"
+lca7,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;Daneel Olivaw;R. Daneel</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Lije;monsieur Baley</data>
+    </node>
+    <node id=""han fastolfe"">
+      <data key=""d0"">Dr Fastolfe;Fastolfe;docteur Fastolfe</data>
+    </node>
+    <node id=""jessie"">
+      <data key=""d0"">Jessie</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">Enderby;Julius;commissaire Enderby</data>
+    </node>
+    <node id=""sarton"">
+      <data key=""d0"">Dr Sarton</data>
+    </node>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">11</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""han fastolfe"">
+      <data key=""d1"">6</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""jessie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""julius enderby"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""sarton"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""elijah baley"" target=""han fastolfe"">
+      <data key=""d1"">7</data>
+    </edge>
+    <edge source=""elijah baley"" target=""jessie"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""elijah baley"" target=""julius enderby"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""elijah baley"" target=""sarton"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""han fastolfe"" target=""julius enderby"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""han fastolfe"" target=""sarton"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""julius enderby"" target=""sarton"">
+      <data key=""d1"">5</data>
+    </edge>
+  </graph>
+</graphml>"
+lca8,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Lije;Monsieur Baley;monsieur Baley</data>
+    </node>
+    <node id=""han fastolfe"">
+      <data key=""d0"">Dr Fastolfe;Fastolfe;docteur Fastolfe</data>
+    </node>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""han fastolfe"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""han fastolfe"">
+      <data key=""d1"">6</data>
+    </edge>
+  </graph>
+</graphml>"
+lca9,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""bentley baley"">
+      <data key=""d0"">Bentley</data>
+    </node>
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Lije</data>
+    </node>
+    <node id=""han fastolfe"">
+      <data key=""d0"">Dr Fastolfe;Fastolfe</data>
+    </node>
+    <node id=""jessie"">
+      <data key=""d0"">Jessie</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">Enderby;Julius;commissaire Enderby</data>
+    </node>
+    <node id=""sarton"">
+      <data key=""d0"">Dr Sarton</data>
+    </node>
+    <edge source=""bentley baley"" target=""han fastolfe"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">8</data>
+    </edge>
+    <edge source=""elijah baley"" target=""han fastolfe"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""elijah baley"" target=""sarton"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""julius enderby"" target=""sarton"">
+      <data key=""d1"">1</data>
+    </edge>
+  </graph>
+</graphml>"
+lca10,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""bentley baley"">
+      <data key=""d0"">Ben</data>
+    </node>
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Elijah Baley;Lije</data>
+    </node>
+    <node id=""jessie"">
+      <data key=""d0"">Jessie</data>
+    </node>
+    <edge source=""bentley baley"" target=""elijah baley"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""bentley baley"" target=""jessie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">11</data>
+    </edge>
+    <edge source=""elijah baley"" target=""jessie"">
+      <data key=""d1"">3</data>
+    </edge>
+  </graph>
+</graphml>"
+lca11,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Lije;monsieur Baley</data>
+    </node>
+    <node id=""francis clousarr"">
+      <data key=""d0"">Francis Clousarr</data>
+    </node>
+    <node id=""gerrigel"">
+      <data key=""d0"">Dr Gerrigel;Gerrigel</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">Enderby;Julius</data>
+    </node>
+    <node id=""paul gerhard"">
+      <data key=""d0"">Paul Gerhard</data>
+    </node>
+    <node id=""sammy"">
+      <data key=""d0"">R. Sammy</data>
+    </node>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""gerrigel"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""elijah baley"" target=""francis clousarr"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""gerrigel"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""elijah baley"" target=""julius enderby"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""elijah baley"" target=""paul gerhard"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""elijah baley"" target=""sammy"">
+      <data key=""d1"">1</data>
+    </edge>
+  </graph>
+</graphml>"
+lca12,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""bentley baley"">
+      <data key=""d0"">Bentley</data>
+    </node>
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Lije;monsieur Baley</data>
+    </node>
+    <node id=""gerrigel"">
+      <data key=""d0"">Dr Gerrigel;docteur Gerrigel</data>
+    </node>
+    <node id=""han fastolfe"">
+      <data key=""d0"">Dr Fastolfe</data>
+    </node>
+    <node id=""jessie"">
+      <data key=""d0"">Jessie</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">Enderby;Julius Enderby;commissaire Enderby</data>
+    </node>
+    <node id=""norris"">
+      <data key=""d0"">Norris</data>
+    </node>
+    <node id=""sammy"">
+      <data key=""d0"">R. Sammy</data>
+    </node>
+    <node id=""sarton"">
+      <data key=""d0"">Dr Sarton</data>
+    </node>
+    <node id=""vince barrett"">
+      <data key=""d0"">Barrett;Vince Barrett</data>
+    </node>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""gerrigel"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""han fastolfe"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""jessie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""julius enderby"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""elijah baley"" target=""gerrigel"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""jessie"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""elijah baley"" target=""julius enderby"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""elijah baley"" target=""norris"">
+      <data key=""d1"">6</data>
+    </edge>
+    <edge source=""elijah baley"" target=""sammy"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""vince barrett"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""han fastolfe"" target=""julius enderby"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""julius enderby"" target=""sarton"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""norris"" target=""sammy"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""norris"" target=""vince barrett"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""sammy"" target=""vince barrett"">
+      <data key=""d1"">1</data>
+    </edge>
+  </graph>
+</graphml>"
+lca13,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""bentley baley"">
+      <data key=""d0"">Bentley</data>
+    </node>
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Lije</data>
+    </node>
+    <node id=""elisabeth"">
+      <data key=""d0"">Elisabeth</data>
+    </node>
+    <node id=""francis clousarr"">
+      <data key=""d0"">Francis Clousarr</data>
+    </node>
+    <node id=""jane myers"">
+      <data key=""d0"">Jane Myers</data>
+    </node>
+    <node id=""jessie"">
+      <data key=""d0"">Jessie</data>
+    </node>
+    <node id=""joseph klemin"">
+      <data key=""d0"">Joseph Klemin;Klemin</data>
+    </node>
+    <node id=""j&#233;zabel"">
+      <data key=""d0"">J&#233;zabel</data>
+    </node>
+    <edge source=""bentley baley"" target=""elijah baley"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">7</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""francis clousarr"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""jessie"">
+      <data key=""d1"">8</data>
+    </edge>
+    <edge source=""elijah baley"" target=""francis clousarr"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""jessie"">
+      <data key=""d1"">14</data>
+    </edge>
+    <edge source=""elijah baley"" target=""j&#233;zabel"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elisabeth"" target=""jane myers"">
+      <data key=""d1"">1</data>
+    </edge>
+  </graph>
+</graphml>"
+lca14,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""boris"">
+      <data key=""d0"">oncle Boris</data>
+    </node>
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah</data>
+    </node>
+    <node id=""francis clousarr"">
+      <data key=""d0"">Clousarr;Francis Clousarr</data>
+    </node>
+    <node id=""han fastolfe"">
+      <data key=""d0"">Dr Fastolfe</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">commissaire Enderby</data>
+    </node>
+    <node id=""sammy"">
+      <data key=""d0"">R. Sammy</data>
+    </node>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">9</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""francis clousarr"">
+      <data key=""d1"">9</data>
+    </edge>
+    <edge source=""elijah baley"" target=""francis clousarr"">
+      <data key=""d1"">14</data>
+    </edge>
+    <edge source=""elijah baley"" target=""han fastolfe"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""julius enderby"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""elijah baley"" target=""sammy"">
+      <data key=""d1"">3</data>
+    </edge>
+  </graph>
+</graphml>"
+lca15,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;monsieur Baley</data>
+    </node>
+    <node id=""francis clousarr"">
+      <data key=""d0"">Clousarr;Francis;monsieur Clousarr</data>
+    </node>
+    <node id=""gerrigel"">
+      <data key=""d0"">Docteur Gerrigel;Gerrigel;docteur Gerrigel</data>
+    </node>
+    <node id=""han fastolfe"">
+      <data key=""d0"">Fastolfe</data>
+    </node>
+    <node id=""jessie"">
+      <data key=""d0"">Jessie</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">Enderby;Julius</data>
+    </node>
+    <node id=""sammy"">
+      <data key=""d0"">R. Sammy</data>
+    </node>
+    <node id=""vince barrett"">
+      <data key=""d0"">Vince Barrett</data>
+    </node>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">13</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""francis clousarr"">
+      <data key=""d1"">9</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""julius enderby"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""sammy"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""francis clousarr"">
+      <data key=""d1"">7</data>
+    </edge>
+    <edge source=""elijah baley"" target=""gerrigel"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""han fastolfe"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""elijah baley"" target=""jessie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""julius enderby"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""elijah baley"" target=""sammy"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""julius enderby"" target=""sammy"">
+      <data key=""d1"">1</data>
+    </edge>
+  </graph>
+</graphml>"
+lca16,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Elijah Baley;Lije</data>
+    </node>
+    <node id=""francis clousarr"">
+      <data key=""d0"">Clousarr;Francis Clousarr</data>
+    </node>
+    <node id=""han fastolfe"">
+      <data key=""d0"">Dr Fastolfe</data>
+    </node>
+    <node id=""jessie"">
+      <data key=""d0"">Jessie</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">Enderby</data>
+    </node>
+    <node id=""sammy"">
+      <data key=""d0"">R. Sammy</data>
+    </node>
+    <node id=""sarton"">
+      <data key=""d0"">Dr Sarton;Sarton</data>
+    </node>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">7</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""julius enderby"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""sammy"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""jessie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""julius enderby"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""elijah baley"" target=""sammy"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""sarton"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""francis clousarr"" target=""jessie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""francis clousarr"" target=""sammy"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""jessie"" target=""sammy"">
+      <data key=""d1"">2</data>
+    </edge>
+  </graph>
+</graphml>"
+lca17,"<graphml xmlns=""http://graphml.graphdrawing.org/xmlns"" xmlns:xsi=""http://www.w3.org/2001/XMLSchema-instance"" xsi:schemaLocation=""http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"">
+  <key id=""d1"" for=""edge"" attr.name=""weight"" attr.type=""long"" />
+  <key id=""d0"" for=""node"" attr.name=""names"" attr.type=""string"" />
+  <graph edgedefault=""undirected"">
+    <node id=""bentley baley"">
+      <data key=""d0"">Bentley</data>
+    </node>
+    <node id=""daneel olivaw"">
+      <data key=""d0"">Daneel;R. Daneel</data>
+    </node>
+    <node id=""elijah baley"">
+      <data key=""d0"">Baley;Elijah;Lije</data>
+    </node>
+    <node id=""francis clousarr"">
+      <data key=""d0"">Clousarr</data>
+    </node>
+    <node id=""gerrigel"">
+      <data key=""d0"">Dr Gerrigel</data>
+    </node>
+    <node id=""han fastolfe"">
+      <data key=""d0"">Dr Fastolfe</data>
+    </node>
+    <node id=""jessie"">
+      <data key=""d0"">Jessie</data>
+    </node>
+    <node id=""julius enderby"">
+      <data key=""d0"">Enderby;Julius Enderby</data>
+    </node>
+    <node id=""j&#233;zabel"">
+      <data key=""d0"">J&#233;zabel</data>
+    </node>
+    <node id=""sammy"">
+      <data key=""d0"">R. Sammy</data>
+    </node>
+    <node id=""sarton"">
+      <data key=""d0"">Dr Sarton;Sarton</data>
+    </node>
+    <edge source=""daneel olivaw"" target=""elijah baley"">
+      <data key=""d1"">6</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""gerrigel"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""han fastolfe"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""jessie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""julius enderby"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""sammy"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""daneel olivaw"" target=""sarton"">
+      <data key=""d1"">9</data>
+    </edge>
+    <edge source=""elijah baley"" target=""francis clousarr"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""elijah baley"" target=""jessie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""julius enderby"">
+      <data key=""d1"">4</data>
+    </edge>
+    <edge source=""elijah baley"" target=""sammy"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""elijah baley"" target=""sarton"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""francis clousarr"" target=""jessie"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""francis clousarr"" target=""julius enderby"">
+      <data key=""d1"">3</data>
+    </edge>
+    <edge source=""francis clousarr"" target=""sarton"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""jessie"" target=""j&#233;zabel"">
+      <data key=""d1"">1</data>
+    </edge>
+    <edge source=""julius enderby"" target=""sammy"">
+      <data key=""d1"">2</data>
+    </edge>
+    <edge source=""julius enderby"" target=""sarton"">
+      <data key=""d1"">5</data>
+    </edge>
+    <edge source=""sammy"" target=""sarton"">
+      <data key=""d1"">4</data>
+    </edge>
+  </graph>
+</graphml>"

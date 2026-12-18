@@ -1,0 +1,224 @@
+\documentclass[a4paper]{article}
+\usepackage{INTERSPEECH_v2}
+\usepackage[font=small,textfont=it]{caption}
+\usepackage[hidelinks]{hyperref}
+\usepackage[T1]{fontenc}
+\usepackage[english]{babel}
+\title{Automatic Character Network Extraction in the \textit{Foundation} Cycle}
+\name{\mbox{}}
+\address{\mbox{}}
+\email{}
+\AtBeginDocument{\hypersetup{pdftitle={Automatic Character Network Extraction in the Foundation Cycle},pdfauthor={}}}
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extract fictional character networks using lexical and contextual rules, alias resolution and token positions. Two distinct characters are connected when their mentions occur within a distance of 25 tokens. We compare extraction rules and two tokenization conventions on 37 chapters from two novels. The selected version reaches a Kaggle score of 0.74517, compared with 0.53832 for our initial submission. We also build five book-level graphs from a separate corpus of odd-numbered PDF pages using the base extraction method. We examine the errors caused by ambiguous titles, false character mentions, alias resolution and missing pages.
+\end{abstract}
+\noindent\textbf{Index Terms:} character networks, alias resolution, co-occurrence, graph extraction
+
+\section{Introduction}
+A fictional character can be referred to by a full name, a surname, a nickname or a title. For instance, Hari Seldon and Seldon may refer to the same person. Constructing a character network therefore involves detecting mentions, grouping those that refer to the same character, and identifying relations between characters. Labatut and Bost \cite{labatut} survey the extraction and analysis of fictional character networks. Vala et al. \cite{vala} illustrate the difficulty of identifying characters in literary texts, where names are not the only way of referring to people.
+
+The challenge \cite{sujet} requires chapter-level graphs for an evaluation corpus and book-level graphs for a separate corpus. We use a rule-based approach rather than training a named entity recognition model. Its advantage is that each stage can be inspected and its errors traced back to the text. Its main limitation is that rules based on names or local context do not always distinguish people from other entities.
+
+Our pipeline separates character extraction from graph construction through an intermediate JSON format. This separation allows us to compare recognition rules and distance conventions independently. We evaluate successive versions using the competition score and verify graph construction independently. We also examine the five book-level graphs qualitatively.
+
+\subsection{Data}
+The evaluation corpus comprises 19 chapters of \textit{Prelude to Foundation} and 18 chapters of \textit{The Caves of Steel}, supplied as preprocessed French texts. The other corpus consists of five French PDFs from the Foundation cycle, containing odd-numbered pages only. We use the base extraction and alias method for these PDFs and V6 recognition followed by V10 tokenization for the chapter-level evaluation.
+
+\newpage
+\subsection{Interpretation of a relation}
+Our graph represents the proximity of explicit mentions, not a confirmed social interaction. A character can be mentioned in a conversation without being present. We therefore interpret the edge weights as textual co-occurrences rather than a measure of friendship or hostility.
+
+\section{Character identification}
+\subsection{Tokenization and candidate selection}
+We retain the tokenization approach used in our preliminary n-gram work. The text is split into sentences using strong punctuation and then into tokens. Apostrophes separate tokens, while hyphens inside words are preserved. The candidate extraction examines sequences of one to three tokens beginning with an uppercase letter. A stop list excludes common words.
+
+The remaining candidates receive scores based on lexical and contextual evidence. Titles, speech verbs, pronouns and frequency are used to identify likely character names. A recurring name found in a human context receives stronger support than a capitalized word alone. The process can nevertheless miss rare characters and select institutions, geographical names or words at the beginning of sentences.
+
+\subsection{Alias resolution and the book-level lexicon}
+The initial recognition method normalizes case and processes titles. A short name can be attached to a longer name when the correspondence is unique. If several names share a component, they are kept separate to reduce incorrect merges. In V2, names found throughout a book are collected into a shared lexicon. This lexicon is reused in each chapter to recover occurrences in passages with fewer contextual clues. It can also propagate an erroneous candidate across chapters.
+
+Each detected character receives an identifier and a set of observed aliases. An occurrence stores the identifier, the surface form, and the zero-based indices of its first and last tokens. Overlapping mentions are removed. A validator checks that positions are in range and that the recorded alias corresponds to the tokens at those positions. A separate JSON file is produced for every chapter.
+
+\clearpage
+\section{Improving recognition}
+\subsection{Successive extensions}
+Our initial submission used V2. In V3 we corrected corpus-specific errors: New York and Section Q were removed from the lexicon of \textit{The Caves of Steel}; variants of Elijah Baley were grouped. These exceptions are specific to the books studied and are not a general named entity recognition method.
+
+Further versions used explicit naming expressions, human contexts and dialogue patterns to extend the book-level lexicon. They also restored titles such as the robot prefix R., completed some compound names, and recovered names split at line breaks. When the text explicitly identifies different names as one person, the aliases can be merged. These choices aim to improve both node identification and the edges built from the mentions.
+
+V6 extends these rules with evidence for rare names, numbered names and longer forms of known names. A diminutive can be linked to a known first name when the correspondence is unique and the context provides evidence of a person. For example, Ben can be associated with Bentley Baley. A qualified title such as a mayor of a particular place is distinguished from other holders of the same role. The method also filters imperative forms and some titles of works. These rules are implemented as heuristics; the presence of a title or a shared surname does not by itself establish identity.
+
+\subsection{Selection of the final method}
+Table~\ref{tab:scores} reports the observed scores. The Kaggle file named \texttt{soumission\_V5.csv} corresponds to the V6 code. Its score was not improved by the next three recognition variants. V10 returns to V6 recognition and changes only the distance tokenization. We retain V10 because it gives the highest observed score.
+
+\begin{center}
+\begin{minipage}{\columnwidth}\centering
+\captionof{table}{Observed Kaggle submissions (15 December 2026).}
+\label{tab:scores}
+\begin{tabular}{lr}
+\toprule
+Submission filename & Score \\
+\midrule
+\texttt{soumission.csv} & 0.53832 \\
+\texttt{soumission\_V3.csv} & 0.60181 \\
+\texttt{soumission\_V4.csv} & 0.68485 \\
+\texttt{soumission\_V5.csv} (code V6) & 0.72336 \\
+\texttt{soumission\_V6.csv} & 0.69116 \\
+\texttt{soumission\_V7.csv} & 0.70860 \\
+\texttt{soumission\_V8.csv} & 0.68500 \\
+V10 (latest submission) & \textbf{0.74517} \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{center}
+The gain over the first submission is 0.20685 (20.69 percentage points, or 38.4\% relative). V10 ranked fourth on 15 December 2026; this is a snapshot, not the final rank.
+
+\newpage
+\section{Co-occurrences and graph construction}
+\subsection{Distance and weight}
+The task specifies a maximum distance of 25 tokens \cite{sujet}. To handle compound names, we measure the distance from the end of the earlier mention $e_i$ to the start of the later mention $s_j$:
+\begin{equation}
+d(i,j)=s_j-e_i.
+\end{equation}
+The indices are inclusive, so two adjacent mentions have a distance of one. A pair at distance 25 is counted; a pair at 26 is not. This makes our convention explicit rather than assuming that the number of intervening tokens and the index difference are identical.
+
+V2 and V6 count lexical tokens. V10 keeps the same mentions and aliases but reindexes their boundaries in the original text using words, numbers and individual non-whitespace punctuation characters as tokens. Internal hyphens remain part of words. This increases the distance for some pairs without changing the threshold.
+
+We sort occurrences by their starting position and scan later mentions until the distance exceeds 25. For the current occurrence, every later starting position is then also outside the window. A pair is counted once. Mentions with the same character identifier are excluded. The identifiers of a valid pair are sorted to ensure that A--B and B--A contribute to the same edge. Every valid pair adds one to the weight.
+
+\subsection{Graph and submission format}
+We use NetworkX to build undirected weighted graphs. All detected characters are included, even if they have no edges. The \texttt{names} attribute contains the observed aliases, separated by semicolons as in the submission example. The CSV contains two columns, \texttt{ID} and \texttt{graphml}. Each line represents one chapter and contains its serialized GraphML graph. The 37 chapter identifiers run from \texttt{paf0} to \texttt{paf18} and \texttt{lca0} to \texttt{lca17}.
+
+The two evaluation books can also be represented as combined graphs by offsetting the chapter positions. For the five PDFs, we instead count pairs within each available page. Two consecutive pages in the supplied PDF are separated by a missing page in the novel. We add a gap to their token indices so that the graph cannot contain a false link across that gap. This avoids inventing proximity but necessarily loses some interactions around missing pages.
+
+\clearpage
+\section{Results on evaluation chapters}
+\subsection{Comparing the outputs}
+Table~\ref{tab:outputs} compares V2, V6 and V10. The number of nodes is a sum across chapters, not the number of distinct characters in the two books. For example, a character present in five chapters contributes five nodes to this total. The number of edges is also summed across chapters; the total weight counts individual pairs of mentions.
+
+\begin{center}
+\begin{minipage}{\columnwidth}\centering
+\captionof{table}{Chapter-level output and competition score.}
+\label{tab:outputs}
+\begin{tabular}{lrrr}
+\toprule
+Indicator & V2 & V6 & V10 \\
+\midrule
+Chapters & 37 & 37 & 37 \\
+Nodes & 287 & 290 & 290 \\
+Mentions & 2794 & 3003 & 3003 \\
+Edges & 417 & 429 & 382 \\
+Total weight & 1582 & 1778 & 1364 \\
+Isolated nodes & 21 & 16 & 24 \\
+Kaggle score & 0.53832 & 0.72336 & 0.74517 \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{center}
+
+The change from V6 to V10 removes 47 edges while keeping all nodes and aliases. The combined score increases by 0.02181. This suggests that the revised distance convention improves edge matching on this corpus. Without the reference annotations, we cannot identify which removed links were incorrect or report separate F1 values.
+
+\begin{center}
+\begin{minipage}{\columnwidth}\centering
+\captionof{table}{V10 results by evaluation book.}
+\label{tab:chap}
+\begin{tabular}{lrrrr}
+\toprule
+Book & Chap. & Ment. & Edges & Weight \\
+\midrule
+Prelude & 19 & 1878 & 230 & 871 \\
+Caves & 18 & 1125 & 152 & 493 \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{center}
+
+\subsection{Example: the first chapter}
+In \texttt{paf0}, V6 detects four character nodes and 100 mentions. In V2, the same chapter had five nodes and 76 mentions. The identities Hummin and Demerzel are now represented by one node because the book explicitly connects them. The links with Cl\'eon and Hari Seldon are therefore grouped differently. With V10, the largest edge is Cl\'eon--Hari Seldon (18 instead of 24). The six edges remain, but their total weight decreases from 46 to 39. Figure~\ref{fig:weights} shows the new weights.
+
+\begin{center}
+\begin{minipage}{\columnwidth}\centering
+\small
+\begin{tabular}{@{}l@{\hspace{4pt}}l r@{}}
+Cl\'eon--Seldon & \rule{36pt}{3pt} & 18\\
+Hummin--Cl\'eon & \rule{26pt}{3pt} & 13\\
+Hummin--Seldon & \rule{10pt}{3pt} & 5\\
+Wellis--Hummin & \rule{2pt}{3pt} & 1\\
+Wellis--Cl\'eon & \rule{2pt}{3pt} & 1\\
+Wellis--Seldon & \rule{2pt}{3pt} & 1\\
+\end{tabular}
+\captionof{figure}{Weights of the six V10 edges in \texttt{paf0}. Short names are used for readability.}
+\label{fig:weights}
+\end{minipage}
+\end{center}
+
+\newpage
+\subsection{Verification}
+The 29 automated tests cover the original recognition and distance cases plus four tests of V10 reindexing, including punctuation, numbers and compound names. Independently of the optimized scan, we enumerated all unordered mention pairs on the 37 V10 chapters. The resulting edge weights agree with those in the GraphML and the CSV; the node aliases also agree with the JSON files. The selected CSV is reproducible from the provided input texts and code. These checks verify the implementation, but they do not prove that the names themselves are correct.
+
+\section{Five book-level networks}
+The five PDF graphs use base extraction and lexical-token distances, not the V6 recognition or V10 tokenization extensions. Table~\ref{tab:books} reports the graphs produced with fixed library versions. The threshold is also 25 tokens.
+
+\begin{center}
+\begin{minipage}{\columnwidth}\centering
+\captionof{table}{Networks from the available PDF pages.}
+\label{tab:books}
+\begin{tabular}{lrrrr}
+\toprule
+Book & Pages & Nodes & Edges & Weight \\
+\midrule
+Fondation & 108 & 54 & 209 & 563 \\
+Fondation et Empire & 116 & 42 & 165 & 602 \\
+Fondation foudroy\'ee & 231 & 77 & 513 & 1873 \\
+Seconde Fondation & 120 & 50 & 220 & 785 \\
+Terre et Fondation & 246 & 56 & 284 & 2144 \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{center}
+
+\subsection{Qualitative observations}
+In \textit{Fondation et Empire}, Bayta--Toran is the strongest edge (44). Bayta is also connected to Magnifico (25). Pelorat and Trevize appear close together 66 times in \textit{Fondation foudroy\'ee} and 145 times in \textit{Terre et Fondation}. The latter graph also contains a strong Joie--Trevize edge (194). Such links show which characters are frequently mentioned in the same passages.
+
+In \textit{Fondation}, the links Gaal Dornick--Seldon (28), Hober Mallow--Sutt (21) and Hardin--Lewis Pirenne (17) illustrate different groups within one novel. In \textit{Seconde Fondation}, Channis and the Mule have an edge of weight 22. These examples support a qualitative reading of the graphs, but do not validate every node.
+
+The number of available pages varies considerably, from 108 to 246. More pages give more opportunities for detecting mentions and interactions. We therefore compare the strongest links within each book rather than treating raw total weights as comparable measures of social activity across books. The aggregate graph also loses the ordering of events.
+
+\clearpage
+\section{Error analysis and limitations}
+\subsection{False characters and missing mentions}
+A false character creates not only an incorrect node but potentially several incorrect edges. In the initial evaluation output, New York was recognized as a person in several chapters, although it is a place. This motivated the explicit filtering introduced in V3. The final lexicon also uses contextual evidence to recover rare names, but a general rule can still be mistaken when a non-person entity is introduced in a similar context.
+
+The separate PDF experiment illustrates this problem. In \textit{Seconde Fondation}, the institution of the same name is a node connected to the Mule with weight 30. The distance algorithm correctly counts the mentions supplied to it, but the node is not a character. In \textit{Fondation foudroy\'ee}, Ga\"ia has a link of weight 36 with Trevize; the name is ambiguous because it can denote a planet or a collective entity. A lexical filter alone cannot resolve such cases reliably.
+
+Characters referred to only by a pronoun or a descriptive phrase may also be missed. The rules for rare names and human contexts improve coverage, but they cannot recover all indirect references. The number of mentions is therefore not a substitute for an annotated evaluation.
+
+\subsection{Incorrect alias merges and splits}
+When several characters share a family name or a title, an alias can be assigned to the wrong person. A split distributes the interactions of one character over several nodes; a wrong merge combines interactions that belong to distinct people. Elijah Baley and his nickname Lije illustrate a beneficial merge, while the separate identity of Bentley Baley illustrates why a common surname is insufficient evidence. The V6 diminutive and qualified-title rules reduce some ambiguities, but assume that a unique match in the lexicon is the correct one in the current passage.
+
+Three recognition variants after V6 produced lower Kaggle scores. This supports retaining V6 recognition in V10 rather than adding rules merely because they generate more mentions. An ablation study on independent annotated development data would help identify the effects of individual rules.
+
+\subsection{Limits of co-occurrence}
+Two close mentions may refer to a dialogue, a remembered character or people who never meet in the scene. The weights do not indicate whether a relation is positive or negative. The definition of distance also affects the links at the boundary: counting only strictly intervening tokens would admit one more position than our index-gap rule. V10 changes which tokens are counted, but retains the same index-gap formula and threshold. Missing pages in the PDF corpus additionally prevent links across some potentially close mentions.
+
+\newpage
+\subsection{Scope of the evaluation}
+The competition score is based on the F1 scores of nodes and edges, using the alias sets for node matching and alignment for edge comparison \cite{sujet}. It is not a direct measure of the accuracy of edge weights. We report the observed combined score and the graph counts separately. The official reference graphs are not available to us; consequently the local tests evaluate the correctness of the implementation, not the overall recognition accuracy. Corpus-specific exceptions also limit the generalizability of the method to other novels.
+
+\subsection{Reproducing the results}
+The project includes the code, the 37 V6 JSON files, the graphs, the CSV, the tests and the execution instructions. The original texts must be obtained from the competition and the teacher. With the dependencies fixed in the README, the command \texttt{python generer\_json\_v6.py} creates the intermediate files. The command \texttt{python -m src.graphes\_ponctuation} writes the selected results to \texttt{results\_v10/}. The tests are run with \texttt{python -m unittest discover -s tests}. The separate command \texttt{python -m src.graphes\_corpus} regenerates the five PDF graphs with the base method. Their counts differ from those in the earlier report when regenerated in the verification environment; the precise cause was not isolated. The figures in Table~\ref{tab:books} correspond to the newly delivered graphs.
+
+\section{Conclusion}
+We developed a pipeline from named character mentions to weighted undirected graphs. Separating extraction from graph construction allowed us to improve name recognition and alias resolution, then compare two distance tokenizations with the same counting algorithm. The selected version reaches 0.74517 on Kaggle, compared with 0.53832 for the initial submission. We also generated and analyzed five graphs from the available odd-numbered PDF pages.
+
+Our method remains limited by ambiguous names and roles, false characters, missing mentions and incomplete source texts. A future study could compare individual rules against annotated development data, incorporate contextual coreference resolution, and examine how networks evolve over the course of a novel. A signed network could also represent the polarity of relationships; neither polarity nor temporal evolution is inferred in the present work.
+
+\begin{thebibliography}{3}
+\bibitem{labatut} V. Labatut and X. Bost, ``Extraction and Analysis of Fictional Character Networks: A Survey,'' \textit{ACM Computing Surveys}, vol. 52, 2019, doi: 10.1145/3344548.
+\bibitem{sujet} J.-M. Torres and A. Amalvy, \textit{Extraction automatique de r\'eseaux de personnages : Fondation d'Asimov (V2)}, challenge specification, 15 November 2023.
+\bibitem{vala} H. Vala, D. Jurgens, A. Piper, and D. Ruths, ``Mr. Bennet, his coachman, and the Archbishop walk into a bar but only one of them gets recognized: On the Difficulty of Detecting Characters in Literary Texts,'' \textit{Proc. EMNLP}, pp. 769--774, 2015, doi: 10.18653/v1/D15-1088.
+\end{thebibliography}
+\end{document}

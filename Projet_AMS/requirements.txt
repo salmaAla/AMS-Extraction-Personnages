@@ -1,0 +1,2 @@
+networkx==3.6.1
+pypdf==5.9.0

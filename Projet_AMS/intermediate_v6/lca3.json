@@ -1,0 +1,695 @@
+{
+    "chapter_id": "lca3",
+    "characters": [
+        {
+            "id": "ahab",
+            "names": [
+                "Ahab",
+                "roi Ahab"
+            ]
+        },
+        {
+            "id": "bentley baley",
+            "names": [
+                "Ben",
+                "Bentley",
+                "Bentley Baley"
+            ]
+        },
+        {
+            "id": "daneel olivaw",
+            "names": [
+                "Daneel",
+                "Daneel Olivaw",
+                "Olivaw",
+                "R. Daneel",
+                "monsieur Olivaw"
+            ]
+        },
+        {
+            "id": "elie",
+            "names": [
+                "Elie"
+            ]
+        },
+        {
+            "id": "elijah baley",
+            "names": [
+                "Baley",
+                "Elijah",
+                "Lije",
+                "Lije Baley"
+            ]
+        },
+        {
+            "id": "jessie",
+            "names": [
+                "Jessie"
+            ]
+        },
+        {
+            "id": "julius enderby",
+            "names": [
+                "Julius Enderby"
+            ]
+        },
+        {
+            "id": "jéhoram",
+            "names": [
+                "Jéhoram"
+            ]
+        },
+        {
+            "id": "jéhu",
+            "names": [
+                "Jéhu"
+            ]
+        },
+        {
+            "id": "jézabel",
+            "names": [
+                "Jézabel"
+            ]
+        },
+        {
+            "id": "naboth",
+            "names": [
+                "Naboth"
+            ]
+        },
+        {
+            "id": "papa",
+            "names": [
+                "Papa"
+            ]
+        }
+    ],
+    "occurrences": [
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 19,
+            "end_token": 19
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 102,
+            "end_token": 102
+        },
+        {
+            "character_id": "jézabel",
+            "alias": "Jézabel",
+            "start_token": 160,
+            "end_token": 160
+        },
+        {
+            "character_id": "jézabel",
+            "alias": "Jézabel",
+            "start_token": 193,
+            "end_token": 193
+        },
+        {
+            "character_id": "jézabel",
+            "alias": "Jézabel",
+            "start_token": 225,
+            "end_token": 225
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 230,
+            "end_token": 230
+        },
+        {
+            "character_id": "elie",
+            "alias": "Elie",
+            "start_token": 237,
+            "end_token": 237
+        },
+        {
+            "character_id": "elie",
+            "alias": "Elie",
+            "start_token": 251,
+            "end_token": 251
+        },
+        {
+            "character_id": "jézabel",
+            "alias": "Jézabel",
+            "start_token": 257,
+            "end_token": 257
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Elijah",
+            "start_token": 297,
+            "end_token": 297
+        },
+        {
+            "character_id": "elie",
+            "alias": "Elie",
+            "start_token": 298,
+            "end_token": 298
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 314,
+            "end_token": 314
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Lije Baley",
+            "start_token": 348,
+            "end_token": 349
+        },
+        {
+            "character_id": "julius enderby",
+            "alias": "Julius Enderby",
+            "start_token": 384,
+            "end_token": 385
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 389,
+            "end_token": 389
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 403,
+            "end_token": 403
+        },
+        {
+            "character_id": "jézabel",
+            "alias": "Jézabel",
+            "start_token": 429,
+            "end_token": 429
+        },
+        {
+            "character_id": "jézabel",
+            "alias": "Jézabel",
+            "start_token": 490,
+            "end_token": 490
+        },
+        {
+            "character_id": "jézabel",
+            "alias": "Jézabel",
+            "start_token": 522,
+            "end_token": 522
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 564,
+            "end_token": 564
+        },
+        {
+            "character_id": "jézabel",
+            "alias": "Jézabel",
+            "start_token": 585,
+            "end_token": 585
+        },
+        {
+            "character_id": "ahab",
+            "alias": "roi Ahab",
+            "start_token": 605,
+            "end_token": 606
+        },
+        {
+            "character_id": "jézabel",
+            "alias": "Jézabel",
+            "start_token": 609,
+            "end_token": 609
+        },
+        {
+            "character_id": "jéhoram",
+            "alias": "Jéhoram",
+            "start_token": 612,
+            "end_token": 612
+        },
+        {
+            "character_id": "jéhu",
+            "alias": "Jéhu",
+            "start_token": 624,
+            "end_token": 624
+        },
+        {
+            "character_id": "jéhu",
+            "alias": "Jéhu",
+            "start_token": 633,
+            "end_token": 633
+        },
+        {
+            "character_id": "jézabel",
+            "alias": "Jézabel",
+            "start_token": 645,
+            "end_token": 645
+        },
+        {
+            "character_id": "jézabel",
+            "alias": "Jézabel",
+            "start_token": 725,
+            "end_token": 725
+        },
+        {
+            "character_id": "elie",
+            "alias": "Elie",
+            "start_token": 776,
+            "end_token": 776
+        },
+        {
+            "character_id": "elie",
+            "alias": "Elie",
+            "start_token": 806,
+            "end_token": 806
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 830,
+            "end_token": 830
+        },
+        {
+            "character_id": "naboth",
+            "alias": "Naboth",
+            "start_token": 847,
+            "end_token": 847
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Lije",
+            "start_token": 848,
+            "end_token": 848
+        },
+        {
+            "character_id": "jézabel",
+            "alias": "Jézabel",
+            "start_token": 866,
+            "end_token": 866
+        },
+        {
+            "character_id": "naboth",
+            "alias": "Naboth",
+            "start_token": 877,
+            "end_token": 877
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 903,
+            "end_token": 903
+        },
+        {
+            "character_id": "naboth",
+            "alias": "Naboth",
+            "start_token": 936,
+            "end_token": 936
+        },
+        {
+            "character_id": "naboth",
+            "alias": "Naboth",
+            "start_token": 955,
+            "end_token": 955
+        },
+        {
+            "character_id": "ahab",
+            "alias": "roi Ahab",
+            "start_token": 981,
+            "end_token": 982
+        },
+        {
+            "character_id": "jézabel",
+            "alias": "Jézabel",
+            "start_token": 996,
+            "end_token": 996
+        },
+        {
+            "character_id": "ahab",
+            "alias": "Ahab",
+            "start_token": 1004,
+            "end_token": 1004
+        },
+        {
+            "character_id": "naboth",
+            "alias": "Naboth",
+            "start_token": 1030,
+            "end_token": 1030
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 1052,
+            "end_token": 1052
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 1079,
+            "end_token": 1079
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 1123,
+            "end_token": 1123
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 1126,
+            "end_token": 1126
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley Baley",
+            "start_token": 1134,
+            "end_token": 1135
+        },
+        {
+            "character_id": "elie",
+            "alias": "Elie",
+            "start_token": 1194,
+            "end_token": 1194
+        },
+        {
+            "character_id": "elie",
+            "alias": "Elie",
+            "start_token": 1224,
+            "end_token": 1224
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 1258,
+            "end_token": 1258
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 1287,
+            "end_token": 1287
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel Olivaw",
+            "start_token": 1309,
+            "end_token": 1310
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 1325,
+            "end_token": 1325
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 1339,
+            "end_token": 1339
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 1450,
+            "end_token": 1450
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 1572,
+            "end_token": 1572
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1582,
+            "end_token": 1582
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 1756,
+            "end_token": 1756
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Lije Baley",
+            "start_token": 1824,
+            "end_token": 1825
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 1960,
+            "end_token": 1960
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 1985,
+            "end_token": 1985
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "monsieur Olivaw",
+            "start_token": 1997,
+            "end_token": 1998
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Lije",
+            "start_token": 2001,
+            "end_token": 2001
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 2018,
+            "end_token": 2018
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 2033,
+            "end_token": 2033
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "monsieur Olivaw",
+            "start_token": 2077,
+            "end_token": 2078
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Lije",
+            "start_token": 2087,
+            "end_token": 2087
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 2088,
+            "end_token": 2088
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 2103,
+            "end_token": 2103
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "R. Daneel",
+            "start_token": 2143,
+            "end_token": 2144
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 2163,
+            "end_token": 2163
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 2185,
+            "end_token": 2185
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 2214,
+            "end_token": 2214
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 2246,
+            "end_token": 2246
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 2263,
+            "end_token": 2263
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "R. Daneel",
+            "start_token": 2282,
+            "end_token": 2283
+        },
+        {
+            "character_id": "papa",
+            "alias": "Papa",
+            "start_token": 2291,
+            "end_token": 2291
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 2297,
+            "end_token": 2297
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Lije",
+            "start_token": 2299,
+            "end_token": 2299
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Ben",
+            "start_token": 2305,
+            "end_token": 2305
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel Olivaw",
+            "start_token": 2311,
+            "end_token": 2312
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "monsieur Olivaw",
+            "start_token": 2320,
+            "end_token": 2321
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Ben",
+            "start_token": 2357,
+            "end_token": 2357
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 2360,
+            "end_token": 2360
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 2361,
+            "end_token": 2361
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 2389,
+            "end_token": 2389
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 2448,
+            "end_token": 2448
+        },
+        {
+            "character_id": "jessie",
+            "alias": "Jessie",
+            "start_token": 2486,
+            "end_token": 2486
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 2500,
+            "end_token": 2500
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 2552,
+            "end_token": 2552
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Lije",
+            "start_token": 2554,
+            "end_token": 2554
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 2567,
+            "end_token": 2567
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "R. Daneel",
+            "start_token": 2585,
+            "end_token": 2586
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 2617,
+            "end_token": 2617
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "R. Daneel",
+            "start_token": 2676,
+            "end_token": 2677
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "monsieur Olivaw",
+            "start_token": 2687,
+            "end_token": 2688
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 2689,
+            "end_token": 2689
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 2701,
+            "end_token": 2701
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "R. Daneel",
+            "start_token": 2703,
+            "end_token": 2704
+        },
+        {
+            "character_id": "bentley baley",
+            "alias": "Bentley",
+            "start_token": 2760,
+            "end_token": 2760
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Olivaw",
+            "start_token": 2770,
+            "end_token": 2770
+        }
+    ]
+}

@@ -1,0 +1,154 @@
+{
+    "chapter_id": "lca2",
+    "characters": [
+        {
+            "id": "boris",
+            "names": [
+                "oncle Boris"
+            ]
+        },
+        {
+            "id": "daneel olivaw",
+            "names": [
+                "Daneel",
+                "R. Daneel"
+            ]
+        },
+        {
+            "id": "elijah baley",
+            "names": [
+                "Baley",
+                "Elijah",
+                "Lije"
+            ]
+        }
+    ],
+    "occurrences": [
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 16,
+            "end_token": 16
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "R. Daneel",
+            "start_token": 35,
+            "end_token": 36
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 55,
+            "end_token": 55
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 138,
+            "end_token": 138
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Lije",
+            "start_token": 422,
+            "end_token": 422
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 438,
+            "end_token": 438
+        },
+        {
+            "character_id": "boris",
+            "alias": "oncle Boris",
+            "start_token": 459,
+            "end_token": 460
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 705,
+            "end_token": 705
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "R. Daneel",
+            "start_token": 790,
+            "end_token": 791
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 863,
+            "end_token": 863
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "R. Daneel",
+            "start_token": 1125,
+            "end_token": 1126
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "R. Daneel",
+            "start_token": 1185,
+            "end_token": 1186
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "Daneel",
+            "start_token": 1285,
+            "end_token": 1285
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 1308,
+            "end_token": 1308
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "R. Daneel",
+            "start_token": 1392,
+            "end_token": 1393
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "R. Daneel",
+            "start_token": 1438,
+            "end_token": 1439
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Elijah",
+            "start_token": 1531,
+            "end_token": 1531
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "R. Daneel",
+            "start_token": 1649,
+            "end_token": 1650
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 1800,
+            "end_token": 1800
+        },
+        {
+            "character_id": "elijah baley",
+            "alias": "Baley",
+            "start_token": 1866,
+            "end_token": 1866
+        },
+        {
+            "character_id": "daneel olivaw",
+            "alias": "R. Daneel",
+            "start_token": 1876,
+            "end_token": 1877
+        }
+    ]
+}

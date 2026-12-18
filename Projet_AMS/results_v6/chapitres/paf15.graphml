@@ -1,0 +1,123 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="names" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="casilia tisalver">
+      <data key="d0">Casilia Tisalver;Ma&#238;tresse Tisalver</data>
+    </node>
+    <node id="chetter hummin">
+      <data key="d0">Demerzel;Hummin</data>
+    </node>
+    <node id="cl&#233;on">
+      <data key="d0">L&#8217;Empereur;l&#8217;Empereur</data>
+    </node>
+    <node id="davan">
+      <data key="d0">Davan</data>
+    </node>
+    <node id="dors venabili">
+      <data key="d0">Dors;Dors Venabili</data>
+    </node>
+    <node id="gebore astinwald">
+      <data key="d0">Astinwald;Gebore Astinwald</data>
+    </node>
+    <node id="hari seldon">
+      <data key="d0">Hari;Hari Seldon;Ma&#238;tre Seldon;Seldon;docteur Seldon</data>
+    </node>
+    <node id="maire dahl">
+      <data key="d0">Maire de Dahl</data>
+    </node>
+    <node id="mannix iv">
+      <data key="d0">Maire de Kan;le Maire de Kan</data>
+    </node>
+    <node id="marron">
+      <data key="d0">Elgin Marron;Marron;sieur Marron</data>
+    </node>
+    <node id="ma&#238;tre tisalver">
+      <data key="d0">Tisalver</data>
+    </node>
+    <node id="raych">
+      <data key="d0">RAYCH;Raych</data>
+    </node>
+    <node id="russ">
+      <data key="d0">Lanel Russ;Russ</data>
+    </node>
+    <node id="tisalver">
+      <data key="d0">Tisalver</data>
+    </node>
+    <edge source="casilia tisalver" target="dors venabili">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="casilia tisalver" target="russ">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="casilia tisalver" target="tisalver">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="chetter hummin" target="cl&#233;on">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="chetter hummin" target="dors venabili">
+      <data key="d1">4</data>
+    </edge>
+    <edge source="cl&#233;on" target="dors venabili">
+      <data key="d1">5</data>
+    </edge>
+    <edge source="cl&#233;on" target="hari seldon">
+      <data key="d1">4</data>
+    </edge>
+    <edge source="cl&#233;on" target="mannix iv">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="cl&#233;on" target="raych">
+      <data key="d1">3</data>
+    </edge>
+    <edge source="davan" target="dors venabili">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="davan" target="hari seldon">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="dors venabili" target="gebore astinwald">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="dors venabili" target="hari seldon">
+      <data key="d1">12</data>
+    </edge>
+    <edge source="dors venabili" target="marron">
+      <data key="d1">3</data>
+    </edge>
+    <edge source="dors venabili" target="raych">
+      <data key="d1">4</data>
+    </edge>
+    <edge source="dors venabili" target="russ">
+      <data key="d1">6</data>
+    </edge>
+    <edge source="gebore astinwald" target="hari seldon">
+      <data key="d1">4</data>
+    </edge>
+    <edge source="gebore astinwald" target="raych">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="gebore astinwald" target="russ">
+      <data key="d1">5</data>
+    </edge>
+    <edge source="hari seldon" target="maire dahl">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="hari seldon" target="ma&#238;tre tisalver">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="hari seldon" target="raych">
+      <data key="d1">8</data>
+    </edge>
+    <edge source="hari seldon" target="russ">
+      <data key="d1">12</data>
+    </edge>
+    <edge source="ma&#238;tre tisalver" target="raych">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="raych" target="russ">
+      <data key="d1">3</data>
+    </edge>
+  </graph>
+</graphml>

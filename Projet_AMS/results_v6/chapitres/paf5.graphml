@@ -1,0 +1,48 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="names" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="benastra">
+      <data key="d0">Benastra;docteur Benastra</data>
+    </node>
+    <node id="clowzia">
+      <data key="d0">Clowzia</data>
+    </node>
+    <node id="dors venabili">
+      <data key="d0">Docteur Venabili;Dors;Dors Venabili;docteur Venabili</data>
+    </node>
+    <node id="hari seldon">
+      <data key="d0">Hari;Hari Seldon;Seldon;docteur Hari Seldon;docteur Seldon</data>
+    </node>
+    <node id="jenarr leggen">
+      <data key="d0">JENARR;Jenarr;Jenarr Leggen;LEGGEN;Leggen;docteur Leggen</data>
+    </node>
+    <edge source="benastra" target="dors venabili">
+      <data key="d1">7</data>
+    </edge>
+    <edge source="benastra" target="hari seldon">
+      <data key="d1">3</data>
+    </edge>
+    <edge source="benastra" target="jenarr leggen">
+      <data key="d1">4</data>
+    </edge>
+    <edge source="clowzia" target="dors venabili">
+      <data key="d1">3</data>
+    </edge>
+    <edge source="clowzia" target="hari seldon">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="clowzia" target="jenarr leggen">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="dors venabili" target="hari seldon">
+      <data key="d1">11</data>
+    </edge>
+    <edge source="dors venabili" target="jenarr leggen">
+      <data key="d1">11</data>
+    </edge>
+    <edge source="hari seldon" target="jenarr leggen">
+      <data key="d1">12</data>
+    </edge>
+  </graph>
+</graphml>

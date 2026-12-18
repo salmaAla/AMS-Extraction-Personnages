@@ -1,0 +1,60 @@
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+  <key id="d1" for="edge" attr.name="weight" attr.type="long" />
+  <key id="d0" for="node" attr.name="names" attr.type="string" />
+  <graph edgedefault="undirected">
+    <node id="daneel olivaw">
+      <data key="d0">Daneel;R. Daneel</data>
+    </node>
+    <node id="elijah baley">
+      <data key="d0">Baley;Elijah;Elijah Baley;Lije</data>
+    </node>
+    <node id="francis clousarr">
+      <data key="d0">Clousarr;Francis Clousarr</data>
+    </node>
+    <node id="han fastolfe">
+      <data key="d0">Dr Fastolfe</data>
+    </node>
+    <node id="jessie">
+      <data key="d0">Jessie</data>
+    </node>
+    <node id="julius enderby">
+      <data key="d0">Enderby</data>
+    </node>
+    <node id="sammy">
+      <data key="d0">R. Sammy</data>
+    </node>
+    <node id="sarton">
+      <data key="d0">Dr Sarton;Sarton</data>
+    </node>
+    <edge source="daneel olivaw" target="elijah baley">
+      <data key="d1">7</data>
+    </edge>
+    <edge source="daneel olivaw" target="julius enderby">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="daneel olivaw" target="sammy">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="elijah baley" target="jessie">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="elijah baley" target="julius enderby">
+      <data key="d1">2</data>
+    </edge>
+    <edge source="elijah baley" target="sammy">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="elijah baley" target="sarton">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="francis clousarr" target="jessie">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="francis clousarr" target="sammy">
+      <data key="d1">1</data>
+    </edge>
+    <edge source="jessie" target="sammy">
+      <data key="d1">2</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,526 @@
+<?xml version='1.0' encoding='utf-8'?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd"><key id="d1" for="edge" attr.name="weight" attr.type="long"/>
+<key id="d0" for="node" attr.name="names" attr.type="string"/>
+<graph edgedefault="undirected"><node id="alban wellis">
+  <data key="d0">Lieutenant Alban Wellis;Wellis</data>
+</node>
+<node id="alem">
+  <data key="d0">Alem</data>
+</node>
+<node id="amaryl">
+  <data key="d0">AMARYL;Amaryl;YUGO;Yugo Amaryl</data>
+</node>
+<node id="anat bigell">
+  <data key="d0">Anat Bigell</data>
+</node>
+<node id="ba-lee">
+  <data key="d0">Ba-Lee</data>
+</node>
+<node id="bande-céleste deux">
+  <data key="d0">Bande-céleste Deux</data>
+</node>
+<node id="benastra">
+  <data key="d0">Benastra;docteur Benastra</data>
+</node>
+<node id="bendar">
+  <data key="d0">Bendar</data>
+</node>
+<node id="casilia tisalver">
+  <data key="d0">Casilia;Casilia Tisalver;Maîtresse Tisalver</data>
+</node>
+<node id="chetter hummin">
+  <data key="d0">Chetter;Chetter Hummin;Daneel;Demerzel;Eto Demerzel;Hummin;Maître Hummin;barbare Chetter Hummin;barbare Hummin</data>
+</node>
+<node id="clowzia">
+  <data key="d0">Clowzia</data>
+</node>
+<node id="cléon">
+  <data key="d0">CLÉON Ier;Cléon;Cléon Ier;L’Empereur;Sire;empereur Cléon;l’Empereur</data>
+</node>
+<node id="da-nee">
+  <data key="d0">Da-Nee</data>
+</node>
+<node id="davan">
+  <data key="d0">DAVAN;Davan;Maître Davan</data>
+</node>
+<node id="dors venabili">
+  <data key="d0">DORS;Docteur Venabili;Dors;Dors Venabili;Maîtresse Venabili;VENABILI;Venabili;barbare Venabili;dame Venabili;docteur Dors Venabili;docteur Venabili;professeur Venabili</data>
+</node>
+<node id="emmer thalus">
+  <data key="d0">EMMER;Emmer Thalus;THALUS;Thalus</data>
+</node>
+<node id="gebore astinwald">
+  <data key="d0">Astinwald;Gebore Astinwald</data>
+</node>
+<node id="goutte-de-pluie">
+  <data key="d0">Goutte-de- Pluie;Goutte-de-Pluie</data>
+</node>
+<node id="goutte-de-pluie quarante-cinq">
+  <data key="d0">Goutte-de-Pluie Quarante- cinq;Goutte-de-Pluie Quarante-cinq;Quarante-cinq</data>
+</node>
+<node id="goutte-de-pluie quarante-trois">
+  <data key="d0">Goutte- de-Pluie Quarante-trois;Goutte-de-Pluie Quarante-trois;Quarante-trois</data>
+</node>
+<node id="grand ancien">
+  <data key="d0">Grand Ancien;Le Grand Ancien;le Grand Ancien;le Maire de Mycogène</data>
+</node>
+<node id="grisnuage">
+  <data key="d0">Grisnuage</data>
+</node>
+<node id="hari seldon">
+  <data key="d0">Barbare Seldon;HARI;Hari;Hari Seldon;Maître Seldon;SELDON;Seldon;barbare Seldon;docteur Hari Seldon;docteur Seldon</data>
+</node>
+<node id="jenarr leggen">
+  <data key="d0">JENARR;Jenarr;Jenarr Leggen;LEGGEN;Leggen;docteur Leggen</data>
+</node>
+<node id="jirad">
+  <data key="d0">Jirad</data>
+</node>
+<node id="kiangtow randa">
+  <data key="d0">Kiangtow Randa</data>
+</node>
+<node id="levanian">
+  <data key="d0">Endor Levanian;monsieur Levanian</data>
+</node>
+<node id="lindor">
+  <data key="d0">Hano Lindor;Lindor</data>
+</node>
+<node id="lissauer">
+  <data key="d0">Lissauer</data>
+</node>
+<node id="lisung randa">
+  <data key="d0">Lisung;Lisung Randa;Randa</data>
+</node>
+<node id="maire dahl">
+  <data key="d0">Maire de Dahl</data>
+</node>
+<node id="mannix iv">
+  <data key="d0">Le Maire de Kan;Maire Mannix IV;Maire de Kan;Mannix;Mannix IV;le Maire;le Maire de Kan</data>
+</node>
+<node id="marbie">
+  <data key="d0">Marbie</data>
+</node>
+<node id="marlo tanto">
+  <data key="d0">Marlo Tanto</data>
+</node>
+<node id="marron">
+  <data key="d0">Elgin Marron;Marron;sieur Marron</data>
+</node>
+<node id="maître tisalver">
+  <data key="d0">Maître Tisalver;Tisalver</data>
+</node>
+<node id="maître-du-soleil quatorze">
+  <data key="d0">MAÎTRE-DU-SOLEIL QUATORZE;Maître- du-Soleil;Maître-du- Soleil;Maître-du-Soleil;Maître-du-Soleil Quatorze</data>
+</node>
+<node id="mentone">
+  <data key="d0">Mentone</data>
+</node>
+<node id="mycélium soixante-douze">
+  <data key="d0">Mycélium;Mycélium Soixante-douze</data>
+</node>
+<node id="novigor">
+  <data key="d0">Novigor</data>
+</node>
+<node id="rachelle">
+  <data key="d0">Rachelle;Rachelle Ire</data>
+</node>
+<node id="randa">
+  <data key="d0">Randa</data>
+</node>
+<node id="raych">
+  <data key="d0">RAYCH;Raych</data>
+</node>
+<node id="rittah">
+  <data key="d0">Mère Rittah</data>
+</node>
+<node id="russ">
+  <data key="d0">Lanel Russ;Russ</data>
+</node>
+<node id="tisalver">
+  <data key="d0">Tisalver</data>
+</node>
+<edge source="alban wellis" target="chetter hummin">
+  <data key="d1">1</data>
+</edge>
+<edge source="alban wellis" target="cléon">
+  <data key="d1">1</data>
+</edge>
+<edge source="alban wellis" target="hari seldon">
+  <data key="d1">1</data>
+</edge>
+<edge source="alem" target="chetter hummin">
+  <data key="d1">8</data>
+</edge>
+<edge source="alem" target="hari seldon">
+  <data key="d1">7</data>
+</edge>
+<edge source="alem" target="marbie">
+  <data key="d1">13</data>
+</edge>
+<edge source="amaryl" target="chetter hummin">
+  <data key="d1">1</data>
+</edge>
+<edge source="amaryl" target="cléon">
+  <data key="d1">1</data>
+</edge>
+<edge source="amaryl" target="davan">
+  <data key="d1">2</data>
+</edge>
+<edge source="amaryl" target="dors venabili">
+  <data key="d1">2</data>
+</edge>
+<edge source="amaryl" target="emmer thalus">
+  <data key="d1">1</data>
+</edge>
+<edge source="amaryl" target="hari seldon">
+  <data key="d1">14</data>
+</edge>
+<edge source="amaryl" target="raych">
+  <data key="d1">2</data>
+</edge>
+<edge source="amaryl" target="rittah">
+  <data key="d1">1</data>
+</edge>
+<edge source="anat bigell" target="hari seldon">
+  <data key="d1">1</data>
+</edge>
+<edge source="ba-lee" target="da-nee">
+  <data key="d1">1</data>
+</edge>
+<edge source="bande-céleste deux" target="dors venabili">
+  <data key="d1">1</data>
+</edge>
+<edge source="benastra" target="dors venabili">
+  <data key="d1">7</data>
+</edge>
+<edge source="benastra" target="hari seldon">
+  <data key="d1">3</data>
+</edge>
+<edge source="benastra" target="jenarr leggen">
+  <data key="d1">4</data>
+</edge>
+<edge source="bendar" target="dors venabili">
+  <data key="d1">1</data>
+</edge>
+<edge source="casilia tisalver" target="dors venabili">
+  <data key="d1">7</data>
+</edge>
+<edge source="casilia tisalver" target="hari seldon">
+  <data key="d1">18</data>
+</edge>
+<edge source="casilia tisalver" target="jirad">
+  <data key="d1">3</data>
+</edge>
+<edge source="casilia tisalver" target="maître tisalver">
+  <data key="d1">3</data>
+</edge>
+<edge source="casilia tisalver" target="russ">
+  <data key="d1">2</data>
+</edge>
+<edge source="casilia tisalver" target="tisalver">
+  <data key="d1">1</data>
+</edge>
+<edge source="chetter hummin" target="cléon">
+  <data key="d1">60</data>
+</edge>
+<edge source="chetter hummin" target="davan">
+  <data key="d1">1</data>
+</edge>
+<edge source="chetter hummin" target="dors venabili">
+  <data key="d1">35</data>
+</edge>
+<edge source="chetter hummin" target="grand ancien">
+  <data key="d1">2</data>
+</edge>
+<edge source="chetter hummin" target="hari seldon">
+  <data key="d1">123</data>
+</edge>
+<edge source="chetter hummin" target="jenarr leggen">
+  <data key="d1">1</data>
+</edge>
+<edge source="chetter hummin" target="levanian">
+  <data key="d1">1</data>
+</edge>
+<edge source="chetter hummin" target="mannix iv">
+  <data key="d1">1</data>
+</edge>
+<edge source="chetter hummin" target="marbie">
+  <data key="d1">3</data>
+</edge>
+<edge source="chetter hummin" target="maître-du-soleil quatorze">
+  <data key="d1">8</data>
+</edge>
+<edge source="chetter hummin" target="rachelle">
+  <data key="d1">8</data>
+</edge>
+<edge source="chetter hummin" target="randa">
+  <data key="d1">1</data>
+</edge>
+<edge source="chetter hummin" target="raych">
+  <data key="d1">1</data>
+</edge>
+<edge source="clowzia" target="dors venabili">
+  <data key="d1">3</data>
+</edge>
+<edge source="clowzia" target="hari seldon">
+  <data key="d1">7</data>
+</edge>
+<edge source="clowzia" target="jenarr leggen">
+  <data key="d1">2</data>
+</edge>
+<edge source="cléon" target="dors venabili">
+  <data key="d1">8</data>
+</edge>
+<edge source="cléon" target="grand ancien">
+  <data key="d1">6</data>
+</edge>
+<edge source="cléon" target="hari seldon">
+  <data key="d1">36</data>
+</edge>
+<edge source="cléon" target="mannix iv">
+  <data key="d1">9</data>
+</edge>
+<edge source="cléon" target="maître-du-soleil quatorze">
+  <data key="d1">1</data>
+</edge>
+<edge source="cléon" target="rachelle">
+  <data key="d1">3</data>
+</edge>
+<edge source="cléon" target="raych">
+  <data key="d1">3</data>
+</edge>
+<edge source="cléon" target="tisalver">
+  <data key="d1">1</data>
+</edge>
+<edge source="davan" target="dors venabili">
+  <data key="d1">8</data>
+</edge>
+<edge source="davan" target="hari seldon">
+  <data key="d1">15</data>
+</edge>
+<edge source="davan" target="raych">
+  <data key="d1">9</data>
+</edge>
+<edge source="dors venabili" target="emmer thalus">
+  <data key="d1">2</data>
+</edge>
+<edge source="dors venabili" target="gebore astinwald">
+  <data key="d1">1</data>
+</edge>
+<edge source="dors venabili" target="goutte-de-pluie">
+  <data key="d1">5</data>
+</edge>
+<edge source="dors venabili" target="goutte-de-pluie quarante-cinq">
+  <data key="d1">4</data>
+</edge>
+<edge source="dors venabili" target="goutte-de-pluie quarante-trois">
+  <data key="d1">10</data>
+</edge>
+<edge source="dors venabili" target="grand ancien">
+  <data key="d1">3</data>
+</edge>
+<edge source="dors venabili" target="grisnuage">
+  <data key="d1">4</data>
+</edge>
+<edge source="dors venabili" target="hari seldon">
+  <data key="d1">237</data>
+</edge>
+<edge source="dors venabili" target="jenarr leggen">
+  <data key="d1">13</data>
+</edge>
+<edge source="dors venabili" target="levanian">
+  <data key="d1">2</data>
+</edge>
+<edge source="dors venabili" target="lindor">
+  <data key="d1">4</data>
+</edge>
+<edge source="dors venabili" target="lissauer">
+  <data key="d1">1</data>
+</edge>
+<edge source="dors venabili" target="lisung randa">
+  <data key="d1">2</data>
+</edge>
+<edge source="dors venabili" target="mannix iv">
+  <data key="d1">6</data>
+</edge>
+<edge source="dors venabili" target="marlo tanto">
+  <data key="d1">1</data>
+</edge>
+<edge source="dors venabili" target="marron">
+  <data key="d1">10</data>
+</edge>
+<edge source="dors venabili" target="maître tisalver">
+  <data key="d1">10</data>
+</edge>
+<edge source="dors venabili" target="maître-du-soleil quatorze">
+  <data key="d1">7</data>
+</edge>
+<edge source="dors venabili" target="mentone">
+  <data key="d1">1</data>
+</edge>
+<edge source="dors venabili" target="mycélium soixante-douze">
+  <data key="d1">3</data>
+</edge>
+<edge source="dors venabili" target="novigor">
+  <data key="d1">1</data>
+</edge>
+<edge source="dors venabili" target="rachelle">
+  <data key="d1">17</data>
+</edge>
+<edge source="dors venabili" target="raych">
+  <data key="d1">42</data>
+</edge>
+<edge source="dors venabili" target="rittah">
+  <data key="d1">4</data>
+</edge>
+<edge source="dors venabili" target="russ">
+  <data key="d1">6</data>
+</edge>
+<edge source="dors venabili" target="tisalver">
+  <data key="d1">1</data>
+</edge>
+<edge source="emmer thalus" target="hari seldon">
+  <data key="d1">9</data>
+</edge>
+<edge source="emmer thalus" target="mannix iv">
+  <data key="d1">1</data>
+</edge>
+<edge source="emmer thalus" target="raych">
+  <data key="d1">2</data>
+</edge>
+<edge source="gebore astinwald" target="hari seldon">
+  <data key="d1">4</data>
+</edge>
+<edge source="gebore astinwald" target="raych">
+  <data key="d1">2</data>
+</edge>
+<edge source="gebore astinwald" target="russ">
+  <data key="d1">5</data>
+</edge>
+<edge source="goutte-de-pluie" target="goutte-de-pluie quarante-cinq">
+  <data key="d1">1</data>
+</edge>
+<edge source="goutte-de-pluie" target="goutte-de-pluie quarante-trois">
+  <data key="d1">3</data>
+</edge>
+<edge source="goutte-de-pluie" target="hari seldon">
+  <data key="d1">2</data>
+</edge>
+<edge source="goutte-de-pluie quarante-cinq" target="goutte-de-pluie quarante-trois">
+  <data key="d1">7</data>
+</edge>
+<edge source="goutte-de-pluie quarante-cinq" target="hari seldon">
+  <data key="d1">3</data>
+</edge>
+<edge source="goutte-de-pluie quarante-cinq" target="maître-du-soleil quatorze">
+  <data key="d1">2</data>
+</edge>
+<edge source="goutte-de-pluie quarante-trois" target="hari seldon">
+  <data key="d1">21</data>
+</edge>
+<edge source="goutte-de-pluie quarante-trois" target="maître-du-soleil quatorze">
+  <data key="d1">1</data>
+</edge>
+<edge source="grand ancien" target="hari seldon">
+  <data key="d1">4</data>
+</edge>
+<edge source="grisnuage" target="hari seldon">
+  <data key="d1">3</data>
+</edge>
+<edge source="grisnuage" target="maître-du-soleil quatorze">
+  <data key="d1">2</data>
+</edge>
+<edge source="hari seldon" target="jenarr leggen">
+  <data key="d1">22</data>
+</edge>
+<edge source="hari seldon" target="jirad">
+  <data key="d1">2</data>
+</edge>
+<edge source="hari seldon" target="kiangtow randa">
+  <data key="d1">1</data>
+</edge>
+<edge source="hari seldon" target="levanian">
+  <data key="d1">2</data>
+</edge>
+<edge source="hari seldon" target="lindor">
+  <data key="d1">2</data>
+</edge>
+<edge source="hari seldon" target="lisung randa">
+  <data key="d1">6</data>
+</edge>
+<edge source="hari seldon" target="maire dahl">
+  <data key="d1">2</data>
+</edge>
+<edge source="hari seldon" target="mannix iv">
+  <data key="d1">11</data>
+</edge>
+<edge source="hari seldon" target="marbie">
+  <data key="d1">3</data>
+</edge>
+<edge source="hari seldon" target="marron">
+  <data key="d1">5</data>
+</edge>
+<edge source="hari seldon" target="maître tisalver">
+  <data key="d1">18</data>
+</edge>
+<edge source="hari seldon" target="maître-du-soleil quatorze">
+  <data key="d1">17</data>
+</edge>
+<edge source="hari seldon" target="mycélium soixante-douze">
+  <data key="d1">5</data>
+</edge>
+<edge source="hari seldon" target="rachelle">
+  <data key="d1">22</data>
+</edge>
+<edge source="hari seldon" target="raych">
+  <data key="d1">47</data>
+</edge>
+<edge source="hari seldon" target="rittah">
+  <data key="d1">9</data>
+</edge>
+<edge source="hari seldon" target="russ">
+  <data key="d1">12</data>
+</edge>
+<edge source="hari seldon" target="tisalver">
+  <data key="d1">2</data>
+</edge>
+<edge source="lindor" target="maître tisalver">
+  <data key="d1">3</data>
+</edge>
+<edge source="lissauer" target="mentone">
+  <data key="d1">1</data>
+</edge>
+<edge source="lissauer" target="mycélium soixante-douze">
+  <data key="d1">1</data>
+</edge>
+<edge source="lissauer" target="novigor">
+  <data key="d1">1</data>
+</edge>
+<edge source="mannix iv" target="rachelle">
+  <data key="d1">5</data>
+</edge>
+<edge source="mannix iv" target="raych">
+  <data key="d1">1</data>
+</edge>
+<edge source="maître tisalver" target="raych">
+  <data key="d1">1</data>
+</edge>
+<edge source="mentone" target="mycélium soixante-douze">
+  <data key="d1">1</data>
+</edge>
+<edge source="mentone" target="novigor">
+  <data key="d1">1</data>
+</edge>
+<edge source="mycélium soixante-douze" target="novigor">
+  <data key="d1">1</data>
+</edge>
+<edge source="rachelle" target="raych">
+  <data key="d1">12</data>
+</edge>
+<edge source="raych" target="rittah">
+  <data key="d1">3</data>
+</edge>
+<edge source="raych" target="russ">
+  <data key="d1">3</data>
+</edge>
+</graph></graphml>

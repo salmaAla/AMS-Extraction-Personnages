@@ -1,0 +1,10 @@
+# Environnements et fichiers locaux
+.venv/
+.venv_ancien/
+__pycache__/
+*.py[cod]
+.DS_Store
+__MACOSX/
+# Les textes sont à récupérer auprès de leurs fournisseurs.
+/corpus/
+/reseaux-de-personnages-de-fondation-session-4/
