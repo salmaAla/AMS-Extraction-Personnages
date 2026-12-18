@@ -2,7 +2,7 @@
 
 Sabrina Rahaoui et Salma Alaoui — M1 ILSEN, 2026–2027.
 
-Le programme identifie les personnages, regroupe leurs alias puis construit des graphes de co-occurrences dans des textes littéraires. Sabrina s'est occupée principalement de l'extraction et des alias ; Salma, du calcul des co-occurrences, des graphes et de l'export.
+Le programme identifie les personnages, regroupe leurs alias puis construit des graphes de co-occurrences dans des textes littéraires.
 
 **Version finale : V10**, score Kaggle **0,74517**, quatrième place observée le 15 décembre 2026. La V10 conserve les personnages et les alias de V6 (0,72336) et modifie uniquement la tokenisation utilisée pour calculer la distance de 25 tokens. Le fichier final est `results_v10/soumission.csv`.
 
